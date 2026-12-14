@@ -1,0 +1,661 @@
+{
+  "titulo": "Funções de Liderança",
+  "ancora": "funcoes-de-lideranca",
+  "regrasGerais": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Todos os reinos possuem líderes que ocupam funções cuidando da economia, da defesa e da saúde de seus cidadãos. Cada função concede diferentes benefícios ao reino, contanto que um personagem — seja um PJ ou um PdM — assuma o manto de servir nessa função. Um personagem só pode ocupar uma função de liderança por vez, mas é importante ter todas as oito funções preenchidas, pois, quando um reino fica sem um líder, problemas surgem."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Se eventos inesperados (como a morte de um personagem) removerem um líder de uma função de liderança, a atividade de reino [Nova Liderança](#nova-lideranca) pode ser usada imediatamente para designar um novo líder a essa função — mesmo fora de um turno de Reino."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Cada personagem em uma função de liderança (seja PJ ou PdM) deve passar uma semana de atividade de recesso por mês cumprindo seus deveres (embora esses sete dias não precisem ser consecutivos). Este recesso funciona exatamente da mesma forma que o tempo gasto para retreinar um talento ou perícia; um personagem pode realizar várias atividades de recesso no decorrer de um mês conforme o tempo permitir. Um personagem pode cumprir seus deveres mesmo que assuma uma atividade de recesso com um requisito de tempo mais longo (como retreinar uma característica de classe, que exige pelo menos um mês); nesse caso, basta dividir o tempo necessário para essa atividade mais longa ao longo de meses consecutivos, deixando sete dias durante cada mês para as atividades de liderança."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Presume-se que PdMs designados para funções de liderança cumpram automaticamente o requisito de recesso, a menos que os PJs deliberadamente os afastem do trabalho (provavelmente para acompanhá-los em aventuras). Se um personagem não gastar esse recesso, no início da [Fase de Manutenção](#fase-de-manutencao) do próximo turno de Reino ele sofre a penalidade de desocupação de sua função (veja abaixo) ou perde uma de suas ações naquele turno."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Há uma vantagem em designar uma função de liderança a um PJ em vez de a um PdM. Cada evento de reino especifica um líder e, se esse líder for um PJ que não esteja sofrendo uma penalidade de desocupação, o reino recebe um bônus no teste de reino que determina o resultado do evento."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Alguns benefícios exigem que cada líder tenha um certo nível de competência e paixão pela sua função. Para PJs, isto ocorre na forma de obter graduações de proficiência nas perícias associadas à sua função. Um PJ que seja treinado em duas ou mais das perícias relevantes listadas em sua função adiciona um **Bônus de Liderança** de +1 a todos os testes de perícia de Reino que realizar. Conforme suas graduações de proficiência nas perícias relevantes aumentam, este Bônus de Liderança também aumenta. O MJ pode escolher permitir que uma perícia de Saber não listada no bloco de estatísticas da função de liderança conte como uma perícia relevante, caso considere apropriado. Um líder pode contar apenas uma perícia de Saber para as duas necessárias ao seu Bônus de Liderança."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Para líderes PdMs, há dois patamares diferentes: líderes PdMs altamente motivados e líderes PdMs padrão. Um **líder PdM altamente motivado** é qualquer companheiro do *Guia de Companheiros de Kingmaker* em uma de suas funções de liderança preferidas, ou qualquer líder PdM que o MJ considere altamente motivado a ser um bom líder. Um líder PdM altamente motivado possui um Bônus de Liderança de +1 do 1º ao 3º nível, +2 do 4º ao 7º nível, +3 do 8º ao 15º nível e +4 do 16º ao 20º nível; já um **líder PdM padrão** possui um Bônus de Liderança de +1 do 1º ao 5º nível, +2 do 6º ao 9º nível e +3 do 10º ao 20º nível (use o nível do reino se este for maior)."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "Por fim, cada função de liderança desempenha melhor tarefas dentro de sua alçada. Se um líder tentar um teste usando uma perícia de Reino listada em sua entrada de **Perícias Especializadas**, ele adiciona seu Bônus de Liderança completo ao teste, conforme descrito acima. Para todos os demais testes de perícia de Reino, os líderes devem gastar uma ação adicional ao realizar o teste como parte de uma atividade de reino e adicionam apenas metade do seu Bônus de Liderança normal (nota: a atividade de reino [Atenção Focada](#atencao-focada) é uma exceção e sempre adiciona o Bônus de Liderança completo). Líderes PJs (mas não líderes PdMs) podem escolher uma perícia de Reino adicional para ser uma perícia especializada quando assumem sua função."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "As estatísticas para funções de liderança são apresentadas no formato a seguir."
+    }
+  ],
+  "formatoFuncao": {
+    "id": "nome-da-funcao-de-lideranca",
+    "titulo": "Nome da Função de Liderança",
+    "descricao": "Uma descrição do papel do líder é fornecida aqui.",
+    "penalidadeDesocupacao": "No início de cada turno de Reino, se algum líder não tiver passado a semana necessária de recesso naquela função (veja acima) desde o final do último turno de Reino, ele deve ceder uma das atividades que realizaria durante a etapa Atividades de Reino da fase de Atividade ou aplicar esta penalidade até o início do próximo turno de Reino. (Quando a penalidade de desocupação termina, qualquer Desordem gerada pela desocupação permanece em vigor e deve ser amenizada da maneira normal.) Penalidades de desocupação também se aplicam a funções de liderança que não estejam designadas.",
+    "periciasRelevantes": "Cada função de liderança exige talentos e conjuntos de perícias diferentes, e esta entrada lista quais perícias estão associadas à função. Um PJ que ocupe esta função recebe um Bônus de Liderança de +1 em todos os testes de perícia de Reino se for treinado ou superior em duas ou mais destas perícias, conforme mencionado acima. Este bônus aumenta para +2 se for pelo menos especialista em duas ou mais perícias relevantes, +3 se for mestre e +4 se for lendário.",
+    "periciasEspecializadas": "Esta entrada lista as perícias de Reino que se encontram na área de especialidade da função e às quais se aplica o Bônus de Liderança completo do líder.",
+    "linhaInicio": 571,
+    "linhaFim": 582
+  },
+  "tabelaPericiasRelevantes": {
+    "id": "pericias-relevantes-por-funcao-de-lideranca",
+    "titulo": "Perícias Relevantes por Função de Liderança",
+    "ancora": "pericias-relevantes-por-funcao-de-lideranca",
+    "colunas": [
+      "Perícia",
+      "Governante",
+      "Conselheiro",
+      "Emissário",
+      "General",
+      "Magista",
+      "Tesoureiro",
+      "Vice-Rei",
+      "Protetor"
+    ],
+    "alinhamentos": [
+      "left",
+      "center",
+      "center",
+      "center",
+      "center",
+      "center",
+      "center",
+      "center",
+      "center"
+    ],
+    "linhas": [
+      [
+        "Arcanismo",
+        "",
+        "",
+        "",
+        "",
+        "●",
+        "",
+        ""
+      ],
+      [
+        "Atletismo",
+        "",
+        "",
+        "",
+        "●",
+        "",
+        "",
+        "",
+        "●"
+      ],
+      [
+        "Diplomacia",
+        "●",
+        "●",
+        "●",
+        "●",
+        "●",
+        "●",
+        "●",
+        "●"
+      ],
+      [
+        "Enganação",
+        "●",
+        "●",
+        "●",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Furtividade",
+        "",
+        "",
+        "●",
+        "",
+        "",
+        "",
+        "",
+        "●"
+      ],
+      [
+        "Intimidação",
+        "●",
+        "",
+        "●",
+        "●",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Ladroagem",
+        "",
+        "",
+        "●",
+        "",
+        "",
+        "●",
+        ""
+      ],
+      [
+        "Manufatura",
+        "",
+        "",
+        "",
+        "●",
+        "",
+        "●",
+        "●"
+      ],
+      [
+        "Medicina",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "●",
+        "●"
+      ],
+      [
+        "Natureza",
+        "",
+        "",
+        "",
+        "",
+        "●",
+        "",
+        "●",
+        "●"
+      ],
+      [
+        "Ocultismo",
+        "",
+        "",
+        "",
+        "",
+        "●",
+        "",
+        ""
+      ],
+      [
+        "Performance",
+        "●",
+        "●",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Religião",
+        "",
+        "●",
+        "",
+        "",
+        "●",
+        "",
+        ""
+      ],
+      [
+        "Sobrevivência",
+        "",
+        "",
+        "",
+        "●",
+        "",
+        "",
+        "",
+        "●"
+      ],
+      [
+        "Sociedade",
+        "●",
+        "●",
+        "",
+        "",
+        "",
+        "●",
+        ""
+      ]
+    ],
+    "rodape": null,
+    "linhaInicio": 589,
+    "linhaFim": 605
+  },
+  "tabelaPericiasEspecializadas": {
+    "id": "pericias-especializadas-por-funcao-de-lideranca",
+    "titulo": "Perícias Especializadas de Reino por Função de Liderança",
+    "ancora": "pericias-especializadas-por-funcao-de-lideranca",
+    "colunas": [
+      "Perícia de Reino",
+      "Governante",
+      "Conselheiro",
+      "Emissário",
+      "General",
+      "Magista",
+      "Tesoureiro",
+      "Vice-Rei",
+      "Protetor"
+    ],
+    "alinhamentos": [
+      "left",
+      "center",
+      "center",
+      "center",
+      "center",
+      "center",
+      "center",
+      "center",
+      "center"
+    ],
+    "linhas": [
+      [
+        "Agricultura",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "●",
+        "●"
+      ],
+      [
+        "Artes",
+        "",
+        "●",
+        "",
+        "",
+        "",
+        "●",
+        ""
+      ],
+      [
+        "Artes Bélicas",
+        "●",
+        "",
+        "",
+        "●",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Comércio",
+        "",
+        "●",
+        "●",
+        "",
+        "",
+        "●",
+        ""
+      ],
+      [
+        "Defesa",
+        "",
+        "",
+        "",
+        "●",
+        "●",
+        "",
+        "",
+        "●"
+      ],
+      [
+        "Ecossistema",
+        "",
+        "",
+        "",
+        "",
+        "●",
+        "",
+        "●",
+        "●"
+      ],
+      [
+        "Engenharia",
+        "",
+        "",
+        "",
+        "●",
+        "",
+        "",
+        "●"
+      ],
+      [
+        "Erudição",
+        "",
+        "●",
+        "",
+        "",
+        "●",
+        "",
+        "●"
+      ],
+      [
+        "Exploração",
+        "",
+        "",
+        "",
+        "●",
+        "",
+        "",
+        "",
+        "●"
+      ],
+      [
+        "Folclore",
+        "",
+        "●",
+        "",
+        "",
+        "●",
+        "",
+        ""
+      ],
+      [
+        "Governança",
+        "●",
+        "",
+        "●",
+        "",
+        "",
+        "",
+        ""
+      ],
+      [
+        "Indústria",
+        "●",
+        "",
+        "",
+        "",
+        "",
+        "●",
+        "●"
+      ],
+      [
+        "Intriga",
+        "●",
+        "",
+        "●",
+        "",
+        "",
+        "●",
+        ""
+      ],
+      [
+        "Magia",
+        "",
+        "",
+        "●",
+        "",
+        "●",
+        "",
+        ""
+      ],
+      [
+        "Náutica",
+        "",
+        "",
+        "",
+        "●",
+        "",
+        "●",
+        "",
+        "●"
+      ],
+      [
+        "Política",
+        "●",
+        "●",
+        "●",
+        "",
+        "",
+        "",
+        ""
+      ]
+    ],
+    "rodape": null,
+    "linhaInicio": 608,
+    "linhaFim": 625
+  },
+  "funcoes": [
+    {
+      "id": "governante",
+      "slug": "governante",
+      "nome": "Governante",
+      "subtitulo": "Função de Liderança",
+      "ancora": "governante",
+      "descricao": "O Governante realiza as cerimônias mais importantes do reino, é o principal oficial diplomático do reino, serve como signatário de todas as leis que afetam o reino inteiro, perdoa criminosos quando apropriado e é responsável por nomear personagens para todos os outros altos cargos no governo do reino.",
+      "penalidadeDesocupacao": "-1 em todos os testes (isto se acumula com qualquer outra penalidade de desocupação); recebe 1d4 de Desordem no início do turno de Reino; CD de Controle aumenta em 2",
+      "periciasRelevantes": "Diplomacia, Enganação, Intimidação, Performance, Sociedade, Saber de Heráldica / de Política / de Governante",
+      "periciasRelevantesLista": [
+        "Diplomacia",
+        "Enganação",
+        "Intimidação",
+        "Performance",
+        "Sociedade",
+        "Saber de Heráldica / de Política / de Governante"
+      ],
+      "periciasEspecializadas": "Artes Bélicas, Governança, Indústria, Intriga, Política",
+      "periciasEspecializadasLista": [
+        "Artes Bélicas",
+        "Governança",
+        "Indústria",
+        "Intriga",
+        "Política"
+      ],
+      "linhaInicio": 631,
+      "linhaFim": 643
+    },
+    {
+      "id": "conselheiro",
+      "slug": "conselheiro",
+      "nome": "Conselheiro",
+      "subtitulo": "Função de Liderança",
+      "ancora": "conselheiro",
+      "descricao": "O Conselheiro é um intermediário entre o governo e os cidadãos. Ele estuda questões com análise acadêmica, mas também interpreta os desejos da população e apresenta proclamações ao povo de maneiras compreensíveis. Ele também serve como consultor para os outros líderes, particularmente para o Governante.",
+      "penalidadeDesocupacao": "-1 em todos os testes baseados em Cultura",
+      "periciasRelevantes": "Diplomacia, Enganação, Performance, Religião, Sociedade, Saber Acadêmico / de Arte / de Conselheiro",
+      "periciasRelevantesLista": [
+        "Diplomacia",
+        "Enganação",
+        "Performance",
+        "Religião",
+        "Sociedade",
+        "Saber Acadêmico / de Arte / de Conselheiro"
+      ],
+      "periciasEspecializadas": "Artes, Comércio, Erudição, Folclore, Política",
+      "periciasEspecializadasLista": [
+        "Artes",
+        "Comércio",
+        "Erudição",
+        "Folclore",
+        "Política"
+      ],
+      "linhaInicio": 645,
+      "linhaFim": 657
+    },
+    {
+      "id": "emissario",
+      "slug": "emissario",
+      "nome": "Emissário",
+      "subtitulo": "Função de Liderança",
+      "ancora": "emissario",
+      "descricao": "O Emissário guarda segredos de estado, supervisiona intrigas clandestinas e lida com elementos criminosos dentro do reino. Ele gerencia a política externa e as interações com outros reinos, bem como as interações de organizações políticas e grupos de influência em âmbito interno. Quer seu emissário seja uma figura pública ou alguém que manipule eventos nos bastidores, o papel dele no reino permanece o mesmo.",
+      "penalidadeDesocupacao": "-1 em todos os testes baseados em Lealdade",
+      "periciasRelevantes": "Diplomacia, Enganação, Furtividade, Intimidação, Ladroagem, Saber de Política / do Submundo / de Emissário",
+      "periciasRelevantesLista": [
+        "Diplomacia",
+        "Enganação",
+        "Furtividade",
+        "Intimidação",
+        "Ladroagem",
+        "Saber de Política / do Submundo / de Emissário"
+      ],
+      "periciasEspecializadas": "Comércio, Governança, Intriga, Magia, Política",
+      "periciasEspecializadasLista": [
+        "Comércio",
+        "Governança",
+        "Intriga",
+        "Magia",
+        "Política"
+      ],
+      "linhaInicio": 659,
+      "linhaFim": 671
+    },
+    {
+      "id": "general",
+      "slug": "general",
+      "nome": "General",
+      "subtitulo": "Função de Liderança",
+      "ancora": "general",
+      "descricao": "O General lidera as forças armadas do reino, chefiando seus exércitos e gerenciando comandantes militares subordinados. O General é responsável por cuidar das necessidades das forças armadas do reino e dirigi-las em tempos de guerra.",
+      "penalidadeDesocupacao": "-4 em todas as atividades de Artes Bélicas",
+      "periciasRelevantes": "Atletismo, Diplomacia, Intimidação, Manufatura, Sobrevivência, Saber de Batedoria / de Guerra / de General",
+      "periciasRelevantesLista": [
+        "Atletismo",
+        "Diplomacia",
+        "Intimidação",
+        "Manufatura",
+        "Sobrevivência",
+        "Saber de Batedoria / de Guerra / de General"
+      ],
+      "periciasEspecializadas": "Artes Bélicas, Defesa, Engenharia, Exploração, Náutica",
+      "periciasEspecializadasLista": [
+        "Artes Bélicas",
+        "Defesa",
+        "Engenharia",
+        "Exploração",
+        "Náutica"
+      ],
+      "linhaInicio": 673,
+      "linhaFim": 685
+    },
+    {
+      "id": "magista",
+      "slug": "magista",
+      "nome": "Magista",
+      "subtitulo": "Função de Liderança",
+      "ancora": "magista",
+      "descricao": "O Magista é responsável por todas as questões mágicas no reino, cuidando de como o sobrenatural afeta os cidadãos comuns. Ele promove o ensino superior nas artes da magia, seja arcana, divina, ocultista ou primal. Ele supervisiona quaisquer aspectos da burocracia governamental nos quais a magia possa ser útil às necessidades e interesses do reino.",
+      "penalidadeDesocupacao": "-4 em todas as atividades de Artes Bélicas",
+      "periciasRelevantes": "Arcanismo, Diplomacia, Natureza, Ocultismo, Religião, Saber Acadêmico / de Escrita / de Magista",
+      "periciasRelevantesLista": [
+        "Arcanismo",
+        "Diplomacia",
+        "Natureza",
+        "Ocultismo",
+        "Religião",
+        "Saber Acadêmico / de Escrita / de Magista"
+      ],
+      "periciasEspecializadas": "Defesa, Ecossistema, Erudição, Folclore, Magia",
+      "periciasEspecializadasLista": [
+        "Defesa",
+        "Ecossistema",
+        "Erudição",
+        "Folclore",
+        "Magia"
+      ],
+      "linhaInicio": 689,
+      "linhaFim": 701
+    },
+    {
+      "id": "tesoureiro",
+      "slug": "tesoureiro",
+      "nome": "Tesoureiro",
+      "subtitulo": "Função de Liderança",
+      "ancora": "tesoureiro",
+      "descricao": "O Tesoureiro monitora os fundos do reino e o estado dos negócios e da indústria, bem como a confiança dos cidadãos na economia e o crescimento da capacidade de manufatura da nação. Ele trabalha para garantir um mercado justo para todos, investiga aqueles que se aproveitam do sistema e lida com questões fiscais.",
+      "penalidadeDesocupacao": "-1 em todos os testes baseados em Economia",
+      "periciasRelevantes": "Diplomacia, Ladroagem, Manufatura, Medicina, Sociedade, Saber de Trabalho / Mercantil / de Tesoureiro",
+      "periciasRelevantesLista": [
+        "Diplomacia",
+        "Ladroagem",
+        "Manufatura",
+        "Medicina",
+        "Sociedade",
+        "Saber de Trabalho / Mercantil / de Tesoureiro"
+      ],
+      "periciasEspecializadas": "Artes, Comércio, Indústria, Intriga, Náutica",
+      "periciasEspecializadasLista": [
+        "Artes",
+        "Comércio",
+        "Indústria",
+        "Intriga",
+        "Náutica"
+      ],
+      "linhaInicio": 703,
+      "linhaFim": 715
+    },
+    {
+      "id": "vice-rei",
+      "slug": "vice-rei",
+      "nome": "Vice-Rei",
+      "subtitulo": "Função de Liderança",
+      "ancora": "vice-rei",
+      "descricao": "O Vice-Rei planeja e implementa a expansão e o desenvolvimento do reino, tanto em seus territórios quanto em seus assentamentos. Ele gerencia a infraestrutura da nação, supervisionando grandes melhorias estruturais e ampliando as redes que conectam o interior com as cidades no coração da nação, ajudando a manter o reino em movimento e crescimento.",
+      "penalidadeDesocupacao": "-1 em testes baseados em Estabilidade",
+      "periciasRelevantes": "Diplomacia, Manufatura, Medicina, Natureza, Saber de Arquitetura / de Engenharia / de Vice-Rei",
+      "periciasRelevantesLista": [
+        "Diplomacia",
+        "Manufatura",
+        "Medicina",
+        "Natureza",
+        "Saber de Arquitetura / de Engenharia / de Vice-Rei"
+      ],
+      "periciasEspecializadas": "Agricultura, Ecossistema, Engenharia, Erudição, Indústria",
+      "periciasEspecializadasLista": [
+        "Agricultura",
+        "Ecossistema",
+        "Engenharia",
+        "Erudição",
+        "Indústria"
+      ],
+      "linhaInicio": 717,
+      "linhaFim": 729
+    },
+    {
+      "id": "protetor",
+      "slug": "protetor",
+      "nome": "Protetor",
+      "subtitulo": "Função de Liderança",
+      "ancora": "protetor",
+      "descricao": "O Protetor monitora a segurança, a proteção e a integridade geral do reino, de suas terras e de suas fronteiras. Ele gerencia batedores e patrulhas na zona rural, responde a ameaças e perigos locais conforme necessário e supervisiona a defesa e a integridade geral do reino.",
+      "penalidadeDesocupacao": "-4 em atividades de Região",
+      "periciasRelevantes": "Atletismo, Diplomacia, Furtividade, Natureza, Sobrevivência, Saber de Agricultura / de Caça / de Protetor",
+      "periciasRelevantesLista": [
+        "Atletismo",
+        "Diplomacia",
+        "Furtividade",
+        "Natureza",
+        "Sobrevivência",
+        "Saber de Agricultura / de Caça / de Protetor"
+      ],
+      "periciasEspecializadas": "Agricultura, Defesa, Ecossistema, Exploração, Náutica",
+      "periciasEspecializadasLista": [
+        "Agricultura",
+        "Defesa",
+        "Ecossistema",
+        "Exploração",
+        "Náutica"
+      ],
+      "linhaInicio": 731,
+      "linhaFim": 743
+    }
+  ]
+}

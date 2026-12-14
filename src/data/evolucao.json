@@ -1,0 +1,579 @@
+{
+  "titulo": "Evolução do Reino",
+  "ancora": "evolucao-do-reino",
+  "tabelaEvolucao": {
+    "id": "evolucao-do-reino",
+    "titulo": "Evolução do Reino",
+    "ancora": "evolucao-do-reino",
+    "colunas": [
+      "Nível",
+      "CD de Controle",
+      "Características do Reino"
+    ],
+    "alinhamentos": [
+      "center",
+      "center",
+      "left"
+    ],
+    "linhas": [
+      [
+        "1",
+        "14",
+        "Construção de assentamento (aldeia), fama e infâmia, governo, licença, proficiências iniciais, região central, região predileta"
+      ],
+      [
+        "2",
+        "15",
+        "Improvisação destreinada, incremento de perícia, talento de Reino"
+      ],
+      [
+        "3",
+        "16",
+        "Construção de assentamento (vila), incremento de perícia"
+      ],
+      [
+        "4",
+        "18",
+        "Especialista em expansão, incremento de perícia, talento de Reino, viver bem"
+      ],
+      [
+        "5",
+        "20",
+        "Incremento de perícia, melhorias de atributo, resistência a ruína"
+      ],
+      [
+        "6",
+        "22",
+        "Incremento de perícia, talento de Reino"
+      ],
+      [
+        "7",
+        "23",
+        "Improvisação destreinada (nível completo), incremento de perícia"
+      ],
+      [
+        "8",
+        "24",
+        "Incremento de perícia, resistência a ruína, talento de Reino"
+      ],
+      [
+        "9",
+        "26",
+        "Construção de assentamento (cidade), especialista em expansão (Reivindicar Hexágono 3 vezes/turno), incremento de perícia"
+      ],
+      [
+        "10",
+        "27",
+        "Incremento de perícia, melhorias de atributo, talento de Reino, vida de luxo"
+      ],
+      [
+        "11",
+        "28",
+        "Incremento de perícia, resistência a ruína"
+      ],
+      [
+        "12",
+        "30",
+        "Incremento de perícia, planejamento cívico, talento de Reino"
+      ],
+      [
+        "13",
+        "31",
+        "Incremento de perícia"
+      ],
+      [
+        "14",
+        "32",
+        "Incremento de perícia, resistência a ruína, talento de Reino"
+      ],
+      [
+        "15",
+        "34",
+        "Construção de assentamento (metrópole), incremento de perícia, melhorias de atributo"
+      ],
+      [
+        "16",
+        "35",
+        "Incremento de perícia, talento de Reino"
+      ],
+      [
+        "17",
+        "36",
+        "Incremento de perícia, resistência a ruína"
+      ],
+      [
+        "18",
+        "38",
+        "Incremento de perícia, talento de Reino"
+      ],
+      [
+        "19",
+        "39",
+        "Incremento de perícia"
+      ],
+      [
+        "20",
+        "40",
+        "Incremento de perícia, inveja do mundo, melhorias de atributo, resistência a ruína, talento de Reino"
+      ]
+    ],
+    "rodape": null,
+    "linhaInicio": 426,
+    "linhaFim": 447
+  },
+  "niveis": [
+    {
+      "nivel": 1,
+      "cdControle": 14,
+      "caracteristicasTexto": "Construção de assentamento (aldeia), fama e infâmia, governo, licença, proficiências iniciais, região central, região predileta",
+      "caracteristicas": [
+        "Construção de assentamento (aldeia)",
+        "fama e infâmia",
+        "governo",
+        "licença",
+        "proficiências iniciais",
+        "região central",
+        "região predileta"
+      ]
+    },
+    {
+      "nivel": 2,
+      "cdControle": 15,
+      "caracteristicasTexto": "Improvisação destreinada, incremento de perícia, talento de Reino",
+      "caracteristicas": [
+        "Improvisação destreinada",
+        "incremento de perícia",
+        "talento de Reino"
+      ]
+    },
+    {
+      "nivel": 3,
+      "cdControle": 16,
+      "caracteristicasTexto": "Construção de assentamento (vila), incremento de perícia",
+      "caracteristicas": [
+        "Construção de assentamento (vila)",
+        "incremento de perícia"
+      ]
+    },
+    {
+      "nivel": 4,
+      "cdControle": 18,
+      "caracteristicasTexto": "Especialista em expansão, incremento de perícia, talento de Reino, viver bem",
+      "caracteristicas": [
+        "Especialista em expansão",
+        "incremento de perícia",
+        "talento de Reino",
+        "viver bem"
+      ]
+    },
+    {
+      "nivel": 5,
+      "cdControle": 20,
+      "caracteristicasTexto": "Incremento de perícia, melhorias de atributo, resistência a ruína",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "melhorias de atributo",
+        "resistência a ruína"
+      ]
+    },
+    {
+      "nivel": 6,
+      "cdControle": 22,
+      "caracteristicasTexto": "Incremento de perícia, talento de Reino",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "talento de Reino"
+      ]
+    },
+    {
+      "nivel": 7,
+      "cdControle": 23,
+      "caracteristicasTexto": "Improvisação destreinada (nível completo), incremento de perícia",
+      "caracteristicas": [
+        "Improvisação destreinada (nível completo)",
+        "incremento de perícia"
+      ]
+    },
+    {
+      "nivel": 8,
+      "cdControle": 24,
+      "caracteristicasTexto": "Incremento de perícia, resistência a ruína, talento de Reino",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "resistência a ruína",
+        "talento de Reino"
+      ]
+    },
+    {
+      "nivel": 9,
+      "cdControle": 26,
+      "caracteristicasTexto": "Construção de assentamento (cidade), especialista em expansão (Reivindicar Hexágono 3 vezes/turno), incremento de perícia",
+      "caracteristicas": [
+        "Construção de assentamento (cidade)",
+        "especialista em expansão (Reivindicar Hexágono 3 vezes/turno)",
+        "incremento de perícia"
+      ]
+    },
+    {
+      "nivel": 10,
+      "cdControle": 27,
+      "caracteristicasTexto": "Incremento de perícia, melhorias de atributo, talento de Reino, vida de luxo",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "melhorias de atributo",
+        "talento de Reino",
+        "vida de luxo"
+      ]
+    },
+    {
+      "nivel": 11,
+      "cdControle": 28,
+      "caracteristicasTexto": "Incremento de perícia, resistência a ruína",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "resistência a ruína"
+      ]
+    },
+    {
+      "nivel": 12,
+      "cdControle": 30,
+      "caracteristicasTexto": "Incremento de perícia, planejamento cívico, talento de Reino",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "planejamento cívico",
+        "talento de Reino"
+      ]
+    },
+    {
+      "nivel": 13,
+      "cdControle": 31,
+      "caracteristicasTexto": "Incremento de perícia",
+      "caracteristicas": [
+        "Incremento de perícia"
+      ]
+    },
+    {
+      "nivel": 14,
+      "cdControle": 32,
+      "caracteristicasTexto": "Incremento de perícia, resistência a ruína, talento de Reino",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "resistência a ruína",
+        "talento de Reino"
+      ]
+    },
+    {
+      "nivel": 15,
+      "cdControle": 34,
+      "caracteristicasTexto": "Construção de assentamento (metrópole), incremento de perícia, melhorias de atributo",
+      "caracteristicas": [
+        "Construção de assentamento (metrópole)",
+        "incremento de perícia",
+        "melhorias de atributo"
+      ]
+    },
+    {
+      "nivel": 16,
+      "cdControle": 35,
+      "caracteristicasTexto": "Incremento de perícia, talento de Reino",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "talento de Reino"
+      ]
+    },
+    {
+      "nivel": 17,
+      "cdControle": 36,
+      "caracteristicasTexto": "Incremento de perícia, resistência a ruína",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "resistência a ruína"
+      ]
+    },
+    {
+      "nivel": 18,
+      "cdControle": 38,
+      "caracteristicasTexto": "Incremento de perícia, talento de Reino",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "talento de Reino"
+      ]
+    },
+    {
+      "nivel": 19,
+      "cdControle": 39,
+      "caracteristicasTexto": "Incremento de perícia",
+      "caracteristicas": [
+        "Incremento de perícia"
+      ]
+    },
+    {
+      "nivel": 20,
+      "cdControle": 40,
+      "caracteristicasTexto": "Incremento de perícia, inveja do mundo, melhorias de atributo, resistência a ruína, talento de Reino",
+      "caracteristicas": [
+        "Incremento de perícia",
+        "inveja do mundo",
+        "melhorias de atributo",
+        "resistência a ruína",
+        "talento de Reino"
+      ]
+    }
+  ],
+  "subindoDeNivel": {
+    "titulo": "Subindo Seu Reino de Nível",
+    "ancora": "subindo-seu-reino-de-nivel",
+    "introducao": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Reinos sobem de nível adquirindo pontos de experiência de reino (XP). A cada novo nível, um reino melhora atributos e áreas de foco além daqueles fornecidos pela sua base inicial e pelas escolhas feitas no momento da fundação."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "No final de um turno de Reino, se o reino tiver pelo menos 1.000 XP e ainda não tiver alcançado seu nível máximo (veja abaixo), aumente o nível do reino em 1 e subtraia 1.000 do seu total atual de XP. (O nível do reino não pode aumentar em mais de 1 em um único turno de Reino.) Registre o novo nível do reino na ficha de reino. Se o reino tiver qualquer XP sobrando, ele é mantido e conta para alcançar o próximo nível."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O nível máximo do reino é igual ao nível do grupo; ele nunca pode exceder o nível dos próprios PJs. Então, por exemplo, se os PJs ainda estiverem no 1º nível quando o reino alcançar 1.000 XP, o reino ainda não poderá subir de nível; ele subirá de nível no final do primeiro turno de Reino após os PJs alcançarem o 2º nível. (É possível que um reino acumule uma grande reserva de XP, caso em que o nível do grupo efetivamente determina quando esse reino sobe de nível em vez de apenas o acúmulo de XP. Não há problema nisso.) Quando o seu reino ganha um nível, cada exército que você tiver também ganha um nível. Veja a seção iniciada na página 61 do *Guia do Jogador de Kingmaker* para detalhes adicionais sobre exércitos."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Conforme o reino evolui, ele adquire as habilidades descritas a seguir. Habilidades adquiridas em níveis superiores ao primeiro listam o nível em que são obtidas ao lado do nome."
+      }
+    ],
+    "habilidades": [
+      {
+        "id": "cd-de-controle",
+        "slug": "cd-de-controle",
+        "nome": "CD de Controle",
+        "ancora": "cd-de-controle",
+        "nivelObtencao": 1,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Quanto mais poderoso um reino cresce, mais difícil se torna controlá-lo. A CD de Controle base do seu reino é definida pelo nível do reino — felizmente, conforme você sobe de nível, sua capacidade de utilizar suas perícias com sucesso também cresce."
+          }
+        ]
+      },
+      {
+        "id": "licenca-governo-e-regiao-central",
+        "slug": "licenca-governo-e-regiao-central",
+        "nome": "Licença, Governo e Região Central",
+        "ancora": "licenca-governo-e-regiao-central",
+        "nivelObtencao": 1,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Seu reino recebe os benefícios da [licença](#passo-2-selecione-uma-licenca), do [governo](#passo-4-escolha-um-governo) e da [região central](#passo-3-escolha-uma-regiao-central) selecionados."
+          }
+        ]
+      },
+      {
+        "id": "proficiencias-iniciais",
+        "slug": "proficiencias-iniciais",
+        "nome": "Proficiências Iniciais",
+        "ancora": "proficiencias-iniciais",
+        "nivelObtencao": 1,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "No 1º nível, um reino recebe a graduação de proficiência treinado em duas perícias de Reino obtidas pela sua [licença](#passo-2-selecione-uma-licenca) escolhida, duas pela sua [região central](#passo-3-escolha-uma-regiao-central), duas pela sua escolha inicial de [governo](#passo-4-escolha-um-governo) e quatro perícias de Reino adicionais escolhidas pelos seus [líderes](#passo-7-escolha-os-lideres), concedendo um bônus de proficiência em testes usando essas perícias igual ao nível do seu reino mais 2. Proficiências não podem ser alteradas, mesmo que o governo ou os líderes do reino mudem posteriormente, exceto com a atividade de reino [Retreinar](#retreinar)."
+          }
+        ]
+      },
+      {
+        "id": "fama-e-infamia",
+        "slug": "fama-e-infamia",
+        "nome": "Fama e Infâmia",
+        "ancora": "fama-e-infamia",
+        "nivelObtencao": 1,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Com o tempo, seu reino adquirirá uma reputação perante seus vizinhos; suas decisões darão cor à forma que essa reputação assume. No 1º nível e a cada nível subsequente, escolha receber um ponto de Fama ou de Infâmia. Sua escolha inicial não é definitiva — você pode posteriormente receber um ponto de Infâmia ao subir de nível mesmo que tenha escolhido receber Fama em um nível anterior, e vice-versa."
+          }
+        ]
+      },
+      {
+        "id": "regiao-predileta",
+        "slug": "regiao-predileta",
+        "nome": "Região Predileta",
+        "ancora": "regiao-predileta",
+        "nivelObtencao": 1,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "O terreno da sua região central torna-se a região predileta do seu reino — o terreno selvagem com o qual o seu povo sente os laços emocionais mais fortes e para onde seus coletores de recursos tendem a afluir. Uma vez por turno de Reino, durante a etapa [Atividades de Reino](#atividades-de-reino) da fase de Atividade, você pode tentar duas atividades de Região simultaneamente (gastando a maior quantidade de ações dentre as duas atividades, caso alguma custe mais de uma ação), desde que ambas ocorram no mesmo hexágono e esse hexágono contenha o mesmo terreno da sua região central. Você sofre -2 de penalidade em testes de perícia de Reino feitos durante essas duas atividades."
+          }
+        ]
+      },
+      {
+        "id": "construcao-de-assentamento",
+        "slug": "construcao-de-assentamento",
+        "nome": "Construção de Assentamento",
+        "ancora": "construcao-de-assentamento",
+        "nivelObtencao": 1,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Você pode estabelecer aldeias no seu reino imediatamente ([Fundando uma Aldeia](#fundando-uma-aldeia)). No 3º nível, você pode expandir aldeias em vilas. No 9º nível, você pode expandir vilas em cidades. E, no 15º nível, você pode expandir cidades em metrópoles."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Conforme aldeias crescem para se tornarem assentamentos maiores, você não ganha apenas mais espaço para construir, mas o bônus de item máximo que você pode obter das estruturas desse assentamento também aumenta (veja a tabela [Tipos de Assentamento](#tabela-tipos-de-assentamento))."
+          }
+        ]
+      },
+      {
+        "id": "talentos-de-reino-2-nivel",
+        "slug": "talentos-de-reino-2-nivel",
+        "nome": "Talentos de Reino (2º Nível)",
+        "ancora": "talentos-de-reino-2-nivel",
+        "nivelObtencao": 2,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "No 2º nível, e a cada 2 níveis subsequentes, o reino recebe um [Talento de Reino](#talentos-de-reino)."
+          }
+        ]
+      },
+      {
+        "id": "incremento-de-pericia-2-nivel",
+        "slug": "incremento-de-pericia-2-nivel",
+        "nome": "Incremento de Perícia (2º Nível)",
+        "ancora": "incremento-de-pericia-2-nivel",
+        "nivelObtencao": 2,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "No 2º nível e a cada nível subsequente, seu reino recebe um incremento de perícia. Você pode usar isto para aumentar sua graduação para treinado em uma perícia na qual seu reino seja destreinado, ou para aumentar sua graduação para especialista em uma perícia na qual seu reino seja treinado."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "A partir do 7º nível, você pode usar seus incrementos de perícia para aumentar a proficiência do seu reino para mestre em uma perícia na qual seu reino já seja especialista."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "A partir do 15º nível, você pode usá-los para aumentar sua proficiência para lendário em uma perícia na qual seu reino já seja mestre."
+          }
+        ]
+      },
+      {
+        "id": "improvisacao-destreinada-2-nivel",
+        "slug": "improvisacao-destreinada-2-nivel",
+        "nome": "Improvisação Destreinada (2º Nível)",
+        "ancora": "improvisacao-destreinada-2-nivel",
+        "nivelObtencao": 2,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Seu Reino aprendeu a lidar com situações que estão além da sua alçada. Seu bônus de proficiência em testes de perícia destreinados é igual à metade do seu nível em vez de +0. Se você for de 7º nível ou superior, o bônus aumenta para o seu nível completo. Isto não permite que você use as ações treinadas da perícia."
+          }
+        ]
+      },
+      {
+        "id": "especialista-em-expansao-4-nivel",
+        "slug": "especialista-em-expansao-4-nivel",
+        "nome": "Especialista em Expansão (4º Nível)",
+        "ancora": "especialista-em-expansao-4-nivel",
+        "nivelObtencao": 4,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Seu reino fica melhor em expandir seu território. Você recebe +2 de bônus de circunstância em testes de perícia feitos para [Reivindicar Hexágono](#reivindicar-hexagono) e pode tentar Reivindicar Hexágono até duas vezes durante um turno de Reino."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "No 9º nível, você pode tentar Reivindicar Hexágono até três vezes durante um turno de Reino."
+          }
+        ]
+      },
+      {
+        "id": "viver-bem-4-nivel",
+        "slug": "viver-bem-4-nivel",
+        "nome": "Viver Bem (4º Nível)",
+        "ancora": "viver-bem-4-nivel",
+        "nivelObtencao": 4,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "O povo celebra a sua liderança satisfazendo-o com banquetes e requintes. Todos os PJs associados ao reino desfrutam de um padrão de vida Bom (*Pathfinder Livro do Jogador*, página 295) sem custos sempre que estiverem no reino. Quaisquer PJs em áreas selvagens hostis, em uma masmorra cheia de monstros ou de outra forma isolados de seus cidadãos devem providenciar o próprio sustento normalmente, mesmo estando dentro das fronteiras do reino."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Você recebe +1 de bônus de circunstância em todos os testes feitos para Manufaturar ou Ganhar Proventos enquanto estiver no seu reino."
+          }
+        ]
+      },
+      {
+        "id": "melhorias-de-atributo-5-nivel",
+        "slug": "melhorias-de-atributo-5-nivel",
+        "nome": "Melhorias de Atributo (5º Nível)",
+        "ancora": "melhorias-de-atributo-5-nivel",
+        "nivelObtencao": 5,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "No 5º nível e a cada 5 níveis subsequentes, você melhora três modificadores de atributo do reino diferentes. Se um modificador de atributo já for +4 ou maior, são necessárias duas melhorias para aumentá-lo; você recebe uma melhoria parcial e deve melhorar esse atributo novamente em um nível posterior para aumentá-lo em 1."
+          }
+        ]
+      },
+      {
+        "id": "resistencia-a-ruina",
+        "slug": "resistencia-a-ruina",
+        "nome": "Resistência a Ruína (5º Nível)",
+        "ancora": "resistencia-a-ruina",
+        "nivelObtencao": 5,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "No 5º nível e a cada 3 níveis subsequentes, seu reino torna-se mais resistente a Ruína. Escolha uma das quatro categorias de Ruína e aumente o limiar dela em 2. Ao fazer isso, redefina a penalidade dessa Ruína para 0. Veja [Ruína](#ruina) para mais informações sobre Ruína."
+          }
+        ]
+      },
+      {
+        "id": "vida-de-luxo-10-nivel",
+        "slug": "vida-de-luxo-10-nivel",
+        "nome": "Vida de Luxo (10º Nível)",
+        "ancora": "vida-de-luxo-10-nivel",
+        "nivelObtencao": 10,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "O povo o presenteia com todo conforto imaginável. Isto é idêntico a Viver Bem, mas todos os líderes PJs desfrutam de um padrão de vida Extravagante (*Pathfinder Livro do Jogador*, página 295) sem custos sempre que estiverem no reino."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Você recebe +2 de bônus de circunstância em todos os testes feitos para Manufaturar ou Ganhar Proventos enquanto estiver no seu reino."
+          }
+        ]
+      },
+      {
+        "id": "planejamento-civico-12-nivel",
+        "slug": "planejamento-civico-12-nivel",
+        "nome": "Planejamento Cívico (12º Nível)",
+        "ancora": "planejamento-civico-12-nivel",
+        "nivelObtencao": 12,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Durante a etapa [Atividades de Reino](#atividades-de-reino) da fase de Atividade de um turno de Reino, um assentamento à escolha do grupo pode tentar uma atividade Cívica adicional no seu turno. Isto é cumulativo com quaisquer atividades extras concedidas por estruturas Cívicas."
+          }
+        ]
+      },
+      {
+        "id": "inveja-do-mundo-20-nivel",
+        "slug": "inveja-do-mundo-20-nivel",
+        "nome": "Inveja do Mundo (20º Nível)",
+        "ancora": "inveja-do-mundo-20-nivel",
+        "nivelObtencao": 20,
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Seu reino é uma das nações proeminentes do mundo. Na primeira vez em um turno de Reino em que seu reino receberia Desordem ou Ruína, ignore esse aumento. Você também pode ignorar aumentos adicionais de Desordem ou Ruína posteriormente no mesmo turno, mas deve gastar um ponto de Renome cada vez que fizer isso. Seu total máximo de pontos de Renome aumenta em 1."
+          }
+        ]
+      }
+    ]
+  }
+}

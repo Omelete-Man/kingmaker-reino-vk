@@ -1,0 +1,574 @@
+{
+  "titulo": "Talentos de Reino",
+  "ancora": "talentos-de-reino",
+  "introducao": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Um reino recebe talentos conforme sobe de nível. Alguns talentos são habilidades de uso geral que se aplicam o tempo todo. Outros concedem benefícios para atividades ou eventos específicos de reino ou permitem que reinos realizem atividades especiais. Cada vez que um reino receber um talento, os jogadores podem selecionar qualquer talento cujo nível não exceda o nível do seu reino e cujos pré-requisitos o reino satisfaça."
+    }
+  ],
+  "tabelaResumo": {
+    "id": "talentos-de-reino",
+    "titulo": "Talentos de Reino",
+    "ancora": "talentos-de-reino",
+    "colunas": [
+      "Talento",
+      "Nível",
+      "Pré-requisitos",
+      "Benefícios"
+    ],
+    "alinhamentos": [
+      "left",
+      "center",
+      "left",
+      "left"
+    ],
+    "linhas": [
+      [
+        "Função Pública",
+        "1",
+        "—",
+        "Cidadãos reforçam funções de liderança vagas"
+      ],
+      [
+        "Liderança Cooperativa",
+        "1",
+        "—",
+        "Líderes recebem bônus aumentados para auxiliar uns aos outros"
+      ],
+      [
+        "Garantia do Reino",
+        "1",
+        "Treinado em pelo menos três perícias",
+        "Recebe um resultado fixo em um teste de perícia"
+      ],
+      [
+        "Treinar Perícia",
+        "1",
+        "—",
+        "Torna-se treinado em uma perícia de Reino"
+      ],
+      [
+        "Liderança Diversificada",
+        "3",
+        "—",
+        "Adiciona perícias especializadas extras para líderes qualificados"
+      ],
+      [
+        "Suportar Anarquia",
+        "3",
+        "Lealdade +2",
+        "Recupera-se de Desordem mais rapidamente e reduz seus efeitos"
+      ],
+      [
+        "Entretenimento Inspirador",
+        "3",
+        "Cultura +2",
+        "Recebe bônus em testes baseados em Cultura enquanto houver Desordem"
+      ],
+      [
+        "Liquidar Recursos",
+        "3",
+        "Economia +2",
+        "Recorre a fundos de reserva para evitar ruína"
+      ],
+      [
+        "Recuperação Rápida",
+        "3",
+        "Estabilidade +2",
+        "Bônus em testes para encerrar eventos prejudiciais em andamento"
+      ],
+      [
+        "Coibir Dissidência",
+        "7",
+        "Treinado em Artes Bélicas",
+        "Reprime dissidência com mais eficiência"
+      ],
+      [
+        "Liderança Expansiva",
+        "7",
+        "Liderança Diversificada",
+        "Adiciona ainda mais perícias especializadas para líderes qualificados"
+      ],
+      [
+        "Livre e Justo",
+        "7",
+        "—",
+        "Usa Nova Liderança e outras atividades com mais eficiência"
+      ],
+      [
+        "Feudos Fortificados",
+        "7",
+        "Treinado em Defesa",
+        "Recebe bônus para Fortificar e construir ou reparar certas construções com mais facilidade"
+      ],
+      [
+        "Comercialização Privilegiada",
+        "7",
+        "Treinado em Indústria",
+        "+1 nas atividades Estabelecer Local de Trabalho, Estabelecer Acordo Comercial e Negociar Materiais"
+      ],
+      [
+        "Dar um Jeito",
+        "7",
+        "Treinado em Ecossistema",
+        "Ruína acumula-se mais lentamente"
+      ],
+      [
+        "Magia Pragmática",
+        "7",
+        "Treinado em Magia",
+        "+1 em testes de Magia, bônus em testes de Engenharia (se especialista em Magia)"
+      ],
+      [
+        "Unir Esforços",
+        "7",
+        "Treinado em Política",
+        "Seus cidadãos ajudam a mitigar falhas"
+      ],
+      [
+        "Qualidade de Vida",
+        "7",
+        "—",
+        "Mais Materiais de Luxo e acesso a itens mágicos de nível superior"
+      ],
+      [
+        "Fama e Fortuna",
+        "11",
+        "—",
+        "Recebe Dados de Recursos quando obtiver sucesso crítico em perícias de Reino"
+      ]
+    ],
+    "rodape": null,
+    "linhaInicio": 1782,
+    "linhaFim": 1802
+  },
+  "talentos": [
+    {
+      "id": "funcao-publica",
+      "slug": "funcao-publica",
+      "nome": "Função Pública",
+      "ancora": "funcao-publica",
+      "nivel": 1,
+      "subtitulo": "Talento 1",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Todos têm um lugar e uma função e, contanto que essas funções sejam preenchidas, o governo funciona. Quando você selecionar este talento, escolha uma função de liderança; essa função agora é mantida por seus eficientes funcionários públicos, de modo que sua penalidade de desocupação não é mais aplicável. Se desejar mudar a função de liderança à qual Função Pública se aplica, você pode fazê-lo usando a atividade [Nova Liderança](#nova-lideranca) no início de um turno de Reino."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Você recebe +2 de bônus de estado em testes de Nova Liderança."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1808,
+      "linhaFim": 1816
+    },
+    {
+      "id": "garantia-do-reino",
+      "slug": "garantia-do-reino",
+      "nome": "Garantia do Reino",
+      "ancora": "garantia-do-reino",
+      "nivel": 1,
+      "subtitulo": "Talento 1",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Treinado em pelo menos três perícias",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Mesmo quando as coisas vão mal em outras áreas, você pode contar com consistência ao realizar atividades de reino com uma perícia escolhida. Escolha uma perícia de Reino na qual seu reino seja treinado. Uma vez por turno de Reino, quando você faria um teste de perícia para essa perícia, pode dispensar a rolagem e, em vez disso, ficar com um resultado igual a 10 + seu bônus de proficiência; não aplique quaisquer outros bônus, penalidades ou modificadores a este resultado."
+        }
+      ],
+      "especial": "Você pode selecionar este talento múltiplas vezes. A cada vez, escolha uma perícia diferente e receba os benefícios deste talento para aquela perícia.",
+      "linhaInicio": 1818,
+      "linhaFim": 1828
+    },
+    {
+      "id": "lideranca-cooperativa",
+      "slug": "lideranca-cooperativa",
+      "nome": "Liderança Cooperativa",
+      "ancora": "lideranca-cooperativa",
+      "nivel": 1,
+      "subtitulo": "Talento 1",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seus líderes são habilidosos em trabalhar uns com os outros. Quando um líder usa a atividade de reino [Atenção Focada](#atencao-focada) para auxiliar o teste de reino de outro líder, o bônus de circunstância concedido por um sucesso aumenta para +3."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "No 11º nível, o estilo colaborativo dos seus líderes os leva a sucessos ainda maiores quando trabalham juntos. Quando um líder usa a atividade de reino Atenção Focada para auxiliar o teste de outro líder, trate uma falha crítica no teste auxiliado como uma falha. Se o seu reino tiver pelo menos a graduação especialista na perícia usada no teste auxiliado, trate uma falha no teste como um sucesso. (Isto nunca permite melhorar uma falha crítica para um sucesso.)"
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1830,
+      "linhaFim": 1838
+    },
+    {
+      "id": "treinar-pericia",
+      "slug": "treinar-pericia",
+      "nome": "Treinar Perícia",
+      "ancora": "treinar-pericia",
+      "nivel": 1,
+      "subtitulo": "Talento 1",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seu reino recebe a graduação de proficiência treinado em uma perícia de Reino à sua escolha. Você pode selecionar este talento múltiplas vezes, escolhendo uma nova perícia a cada vez."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1840,
+      "linhaFim": 1846
+    },
+    {
+      "id": "entretenimento-inspirador",
+      "slug": "entretenimento-inspirador",
+      "nome": "Entretenimento Inspirador",
+      "ancora": "entretenimento-inspirador",
+      "nivel": 3,
+      "subtitulo": "Talento 3",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Cultura +2",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Os artistas e animadores do seu reino são talentosos e prolíficos, e nunca há escassez de novas peças, óperas, romances, músicas, esculturas, pinturas ou outras formas de distração para entreter os cidadãos, mesmo em tempos de turbulência. Seu reino recebe +2 de bônus de estado em todos os testes de perícia baseados em Cultura sempre que seu reino tiver pelo menos 1 de Desordem."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1852,
+      "linhaFim": 1860
+    },
+    {
+      "id": "lideranca-diversificada",
+      "slug": "lideranca-diversificada",
+      "nome": "Liderança Diversificada",
+      "ancora": "lideranca-diversificada",
+      "nivel": 3,
+      "subtitulo": "Talento 3",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Os Líderes do seu Reino expandiram sua atuação além de suas áreas normais de responsabilidade. Cada líder (tanto PJ quanto PdM) com um Bônus de Liderança de +2 ou superior pode selecionar uma perícia de Reino adicional para ser uma perícia especializada para ele."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1862,
+      "linhaFim": 1868
+    },
+    {
+      "id": "liquidar-recursos",
+      "slug": "liquidar-recursos",
+      "nome": "Liquidar Recursos",
+      "ancora": "liquidar-recursos",
+      "nivel": 3,
+      "subtitulo": "Talento 3",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Economia +2",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A economia do seu reino pode liquidar recursos em uma emergência quando os fundos acabam. Na primeira vez durante um turno de Reino em que você for forçado a gastar PR como resultado de uma falha em um teste de perícia ou de um evento perigoso, e essa despesa o reduzir a 0 PR, você pode reduzir seu PR a 1 e tratar a despesa como se tivesse sido paga integralmente. No início do seu próximo turno de Reino, role 4 Dados de Recursos a menos que o normal."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1870,
+      "linhaFim": 1878
+    },
+    {
+      "id": "recuperacao-rapida",
+      "slug": "recuperacao-rapida",
+      "nome": "Recuperação Rápida",
+      "ancora": "recuperacao-rapida",
+      "nivel": 3,
+      "subtitulo": "Talento 3",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Estabilidade +2",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seu reino se recupera mais rapidamente de perigo e desastre. Sempre que você tentar um teste de perícia para encerrar um evento prejudicial de reino em andamento, recebe +4 de bônus de estado no teste."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1880,
+      "linhaFim": 1888
+    },
+    {
+      "id": "suportar-anarquia",
+      "slug": "suportar-anarquia",
+      "nome": "Suportar Anarquia",
+      "ancora": "suportar-anarquia",
+      "nivel": 3,
+      "subtitulo": "Talento 3",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Lealdade +2",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seu reino mantém-se unido mesmo em meio a perigos extremos. Se a Desordem do seu reino for 6 ou maior e você usar uma atividade de reino que diminua a Desordem, diminua a Desordem em 1 adicional. Você não cai em anarquia a menos que a Desordem do seu reino alcance 24 (veja o último parágrafo de [Etapa 2: Ajustar Desordem](#etapa-2-ajustar-desordem))."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1890,
+      "linhaFim": 1898
+    },
+    {
+      "id": "coibir-dissidencia",
+      "slug": "coibir-dissidencia",
+      "nome": "Coibir Dissidência",
+      "ancora": "coibir-dissidencia",
+      "nivel": 7,
+      "subtitulo": "Talento 7",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Treinado em Artes Bélicas",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seu governo não tolera dissidência e esmaga traidores, fazendo deles exemplos severos. Uma vez por turno de Reino, quando você adquirir Desordem, pode tentar coibir a dissidência fazendo um teste básico de Artes Bélicas. Em um sucesso, o aumento de Desordem é cancelado, mas, em uma falha crítica, o aumento de Desordem é dobrado. Além disso, você recebe +1 de bônus de estado em testes para resolver eventos perigosos de reino que envolvam disputas internas, como *Rivalidade*."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1906,
+      "linhaFim": 1914
+    },
+    {
+      "id": "comercializacao-privilegiada",
+      "slug": "comercializacao-privilegiada",
+      "nome": "Comercialização Privilegiada",
+      "ancora": "comercializacao-privilegiada",
+      "nivel": 7,
+      "subtitulo": "Talento 7",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Treinado em Indústria",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seus cidadãos mais influentes compartilham informações comerciais valiosas entre si e com associados em outras terras, e contratam os trabalhadores uns dos outros para suprir a mão de obra necessária para impulsionar sua produção. Você recebe +1 de bônus de estado nas atividades [Estabelecer Local de Trabalho](#estabelecer-local-de-trabalho), [Estabelecer Acordo Comercial](#estabelecer-acordo-comercial) e [Negociar Materiais](#negociar-materiais). Além disso, receba 1 Dado de Recursos bônus no início de cada turno de Reino."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1916,
+      "linhaFim": 1924
+    },
+    {
+      "id": "dar-um-jeito",
+      "slug": "dar-um-jeito",
+      "nome": "Dar um Jeito",
+      "ancora": "dar-um-jeito",
+      "nivel": 7,
+      "subtitulo": "Talento 7",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Treinado em Ecossistema",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seu povo tem espírito independente e cuida das pequenas coisas pelo reino, não deixando que se acumulem em problemas maiores. Aumente dois dos seus limiares de Ruína em 1 e um deles em 2."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1926,
+      "linhaFim": 1934
+    },
+    {
+      "id": "feudos-fortificados",
+      "slug": "feudos-fortificados",
+      "nome": "Feudos Fortificados",
+      "ancora": "feudos-fortificados",
+      "nivel": 7,
+      "subtitulo": "Talento 7",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Treinado em Defesa",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seus vassalos levam a sério seu dever de proteger aqueles sob sua guarda, e seus engenheiros enfatizam o valor de uma defesa forte ao construir assentamentos e fortificações. Você recebe +2 de bônus de circunstância em testes tentados como parte da atividade [Fortificar Hexágono](#fortificar-hexagono) e em atividades para construir ou reparar um Castelo, uma Guarnição, uma Muralha de Madeira, uma Muralha de Pedra, um Quartel ou um Torreão. Além disso, você recebe +1 de bônus de estado em todos os testes de reino tentados durante eventos perigosos que impactem diretamente as defesas dos seus assentamentos."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1936,
+      "linhaFim": 1944
+    },
+    {
+      "id": "lideranca-expansiva",
+      "slug": "lideranca-expansiva",
+      "nome": "Liderança Expansiva",
+      "ancora": "lideranca-expansiva",
+      "nivel": 7,
+      "subtitulo": "Talento 7",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Liderança Diversificada",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Os líderes do seu Reino ampliaram ainda mais suas habilidades de liderança. Cada líder (tanto PJ quanto PdM) com um Bônus de Liderança de +3 ou superior pode selecionar mais uma perícia de Reino para ser uma Perícia Especializada para ele."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1946,
+      "linhaFim": 1954
+    },
+    {
+      "id": "livre-e-justo",
+      "slug": "livre-e-justo",
+      "nome": "Livre e Justo",
+      "ancora": "livre-e-justo",
+      "nivel": 7,
+      "subtitulo": "Talento 7",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Sua reputação de transparência e justiça na condução de eleições, nomeações e outras mudanças no governo inspira enorme confiança pública. Você recebe +2 de bônus de circunstância em testes baseados em Lealdade tentados como parte das atividades [Nova Liderança](#nova-lideranca) e [Juramento de Fidelidade](#juramento-de-fidelidade). Se você falhar ou falhar criticamente em tal teste, pode gastar 2 PR para rerrolar o teste (mas sem o bônus de circunstância de +2); tentar isso adiciona o traço Fortuna. Você deve ficar com o resultado da segunda rolagem, mesmo que seja pior que o resultado original."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1958,
+      "linhaFim": 1964
+    },
+    {
+      "id": "magia-pragmatica",
+      "slug": "magia-pragmatica",
+      "nome": "Magia Pragmática",
+      "ancora": "magia-pragmatica",
+      "nivel": 7,
+      "subtitulo": "Talento 7",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Treinado em Magia",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A magia tem um lugar de honra na sua sociedade, e seu povo a incorpora ao trabalho cotidiano para facilitar a vida. Você recebe +1 de bônus de estado em testes de Magia, e recebe +1 de bônus de circunstância em testes de Engenharia se possuir proficiência especialista em Magia, ou +2 se for mestre ou superior. Além disso, como PdMs conjuradores consideram sua nação um lugar confortável para viver e trabalhar, você reduz o custo de usar a atividade [Contratar Aventureiros](#contratar-aventureiros) para 1 PR."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1966,
+      "linhaFim": 1974
+    },
+    {
+      "id": "qualidade-de-vida",
+      "slug": "qualidade-de-vida",
+      "nome": "Qualidade de Vida",
+      "ancora": "qualidade-de-vida",
+      "nivel": 7,
+      "subtitulo": "Talento 7",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A economia robusta do seu reino torna as comodidades da civilização mais prontamente disponíveis a todos, e até mesmo luxos mais refinados são obtidos com mais facilidade. Na primeira vez em que você receber Materiais de Luxo em um turno de Reino, aumente o total recebido em 1. Todos os seus assentamentos são tratados como 1 nível mais alto que o nível efetivo deles para fins de determinar que tipos de itens mágicos podem estar disponíveis para venda em seus mercados e lojas."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1976,
+      "linhaFim": 1982
+    },
+    {
+      "id": "unir-esforcos",
+      "slug": "unir-esforcos",
+      "nome": "Unir Esforços",
+      "ancora": "unir-esforcos",
+      "nivel": 7,
+      "subtitulo": "Talento 7",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": "Treinado em Política",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seu povo é muito confiável, e sua rápida tomada de decisões impede que a maioria dos projetos saia muito dos trilhos. Uma vez por turno de Reino, quando você rolar uma falha crítica em um teste de perícia de Reino, faça um teste simples CD 11. Se for bem-sucedido, seus cidadãos atendem ao chamado para trabalhar dobrado a fim de mitigar o desastre; trate o resultado do teste de perícia de Reino como uma falha e não adquira Desordem ou Ruína automaticamente pela falha crítica. A CD deste teste simples aumenta em 5 a cada vez que você o usar subsequentemente, mas diminui em 1 (até um mínimo de 11) para cada turno de Reino que passar sem que você o utilize."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1984,
+      "linhaFim": 1992
+    },
+    {
+      "id": "fama-e-fortuna",
+      "slug": "fama-e-fortuna",
+      "nome": "Fama e Fortuna",
+      "ancora": "fama-e-fortuna",
+      "nivel": 11,
+      "subtitulo": "Talento 11",
+      "tracos": [
+        "geral",
+        "reino"
+      ],
+      "preRequisitos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A reputação do seu reino espalhou-se por toda parte, atraindo visitantes para contemplar o espetáculo da sua grandeza e prestar homenagens. Sempre que você obtiver um sucesso crítico em qualquer teste de perícia de Reino durante a fase de Atividade de um turno de Reino, receba 1 Dado de Recursos bônus no início do seu próximo turno de Reino."
+        }
+      ],
+      "especial": null,
+      "linhaInicio": 1996,
+      "linhaFim": 2002
+    }
+  ]
+}

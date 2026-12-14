@@ -1,0 +1,5182 @@
+{
+  "titulo": "Apêndices de Referência Rápida",
+  "ancora": "apendices-de-referencia-rapida",
+  "secoes": [
+    {
+      "id": "matriz-de-atividades-de-reino",
+      "titulo": "Matriz de Atividades de Reino e Perícias",
+      "ancora": "matriz-de-atividades-de-reino",
+      "introducao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Esta tabela resume todas as atividades de Reino (incluindo o recrutamento de exércitos), seus traços especiais e as perícias válidas para executá-las."
+        }
+      ],
+      "tabelas": [
+        {
+          "id": "atividades-de-reino-por-pericia",
+          "titulo": "Atividades de Reino por Perícia e Graduação",
+          "ancora": "atividades-de-reino-por-pericia",
+          "colunas": [
+            "Atividade",
+            "Traço",
+            "Perícias Destreinadas",
+            "Perícias Treinadas / Mestre"
+          ],
+          "alinhamentos": [
+            "left",
+            "center",
+            "left",
+            "left"
+          ],
+          "linhas": [
+            [
+              "Abandonar Hexágono",
+              "Região",
+              "Ecossistema, Exploração",
+              "—"
+            ],
+            [
+              "Acelerar Projeto",
+              "Liderança",
+              "Conforme a estrutura",
+              "Conforme a estrutura"
+            ],
+            [
+              "Administrar Acordos Comerciais",
+              "Mercantil",
+              "Comércio",
+              "—"
+            ],
+            [
+              "Assumir o Controle",
+              "Liderança",
+              "—",
+              "Qualquer perícia (T)"
+            ],
+            [
+              "Atenção Focada",
+              "Liderança",
+              "Qualquer perícia",
+              "—"
+            ],
+            [
+              "Coletar Impostos",
+              "Mercantil",
+              "—",
+              "Comércio (T)"
+            ],
+            [
+              "Colher Plantações",
+              "Região",
+              "Agricultura",
+              "—"
+            ],
+            [
+              "Comemorar Feriado",
+              "Liderança",
+              "Folclore, Política",
+              "—"
+            ],
+            [
+              "Comprar Materiais",
+              "Mercantil",
+              "Comércio",
+              "—"
+            ],
+            [
+              "Construir Estradas",
+              "Região",
+              "Engenharia",
+              "—"
+            ],
+            [
+              "Construir Estrutura",
+              "Cívico",
+              "Conforme a estrutura",
+              "Conforme a estrutura"
+            ],
+            [
+              "Contratar Aventureiros",
+              "Liderança",
+              "Exploração",
+              "—"
+            ],
+            [
+              "Criar uma Obra-Prima",
+              "Liderança",
+              "—",
+              "Artes (T)"
+            ],
+            [
+              "Demolir",
+              "Cívico",
+              "Engenharia",
+              "—"
+            ],
+            [
+              "Descansar e Relaxar",
+              "Liderança",
+              "Artes, Comércio, Ecossistema, Erudição, Náutica",
+              "—"
+            ],
+            [
+              "Enviar Representante Diplomático",
+              "Liderança",
+              "—",
+              "Governança (T)"
+            ],
+            [
+              "Estabelecer Acordo Comercial",
+              "Liderança",
+              "Comércio, Náutica",
+              "Magia (M)"
+            ],
+            [
+              "Estabelecer Assentamento",
+              "Região",
+              "Engenharia, Erudição, Indústria, Política",
+              "—"
+            ],
+            [
+              "Estabelecer Local de Trabalho",
+              "Região",
+              "Engenharia",
+              "—"
+            ],
+            [
+              "Estabelecer Terra Agrícola",
+              "Região",
+              "Agricultura",
+              "—"
+            ],
+            [
+              "Fortificar Hexágono",
+              "Região",
+              "Defesa",
+              "—"
+            ],
+            [
+              "Infiltração",
+              "Liderança",
+              "Intriga",
+              "—"
+            ],
+            [
+              "Investimento de Capital",
+              "Liderança",
+              "Comércio",
+              "—"
+            ],
+            [
+              "Irrigação",
+              "Região",
+              "—",
+              "Engenharia (T)"
+            ],
+            [
+              "Juntar Gado",
+              "Liderança*",
+              "Ecossistema",
+              "—"
+            ],
+            [
+              "Juramento de Fidelidade",
+              "Liderança",
+              "—",
+              "Artes Bélicas (T), Governança (T), Intriga (T)"
+            ],
+            [
+              "Limpar Hexágono (Demolição/Assent.)",
+              "Região",
+              "Engenharia",
+              "—"
+            ],
+            [
+              "Limpar Hexágono (Encontros/Perigos)",
+              "Região",
+              "Exploração",
+              "—"
+            ],
+            [
+              "Manufaturar Luxos",
+              "Liderança",
+              "Artes",
+              "—"
+            ],
+            [
+              "Melhorar Estilo de Vida",
+              "Mercantil",
+              "Política",
+              "—"
+            ],
+            [
+              "Negociar Materiais",
+              "Mercantil",
+              "Indústria",
+              "—"
+            ],
+            [
+              "Negócios Clandestinos",
+              "Liderança",
+              "—",
+              "Intriga (T)"
+            ],
+            [
+              "Nova Liderança",
+              "Manutenção",
+              "Artes Bélicas, Governança, Intriga, Política",
+              "—"
+            ],
+            [
+              "Observar Costumes",
+              "Liderança",
+              "Folclore",
+              "—"
+            ],
+            [
+              "Pescar",
+              "Região",
+              "Náutica",
+              "—"
+            ],
+            [
+              "Prestar Cuidados",
+              "Liderança",
+              "Defesa",
+              "—"
+            ],
+            [
+              "Prognosticar",
+              "Liderança",
+              "—",
+              "Magia (T)"
+            ],
+            [
+              "Realocar Capital",
+              "Liderança",
+              "—",
+              "Indústria (T)"
+            ],
+            [
+              "Reconhecer Hexágono",
+              "Liderança",
+              "Ecossistema, Exploração",
+              "—"
+            ],
+            [
+              "Recrutar Exército (Básico)",
+              "Liderança",
+              "Artes Bélicas",
+              "—"
+            ],
+            [
+              "Recrutar Exército (Especializado)",
+              "Liderança",
+              "Governança",
+              "—"
+            ],
+            [
+              "Reivindicar Hexágono",
+              "Região",
+              "Ecossistema, Exploração, Intriga, Magia",
+              "—"
+            ],
+            [
+              "Reparar Reputação (Conflito)",
+              "Liderança",
+              "—",
+              "Intriga (T)"
+            ],
+            [
+              "Reparar Reputação (Corrupção)",
+              "Liderança",
+              "—",
+              "Artes (T)"
+            ],
+            [
+              "Reparar Reputação (Crime)",
+              "Liderança",
+              "—",
+              "Comércio (T)"
+            ],
+            [
+              "Reparar Reputação (Deterioração)",
+              "Liderança",
+              "—",
+              "Engenharia (T)"
+            ],
+            [
+              "Reprimir Desordem",
+              "Liderança",
+              "Artes, Artes Bélicas, Folclore, Intriga, Magia, Política",
+              "—"
+            ],
+            [
+              "Requisitar Auxílio Estrangeiro",
+              "Liderança",
+              "—",
+              "Governança (T)"
+            ],
+            [
+              "Retreinar",
+              "Liderança",
+              "Política / Perícia alvo",
+              "—"
+            ],
+            [
+              "Solução Abençoada",
+              "Fortuna",
+              "Folclore",
+              "—"
+            ],
+            [
+              "Solução Criativa",
+              "Fortuna",
+              "Erudição",
+              "—"
+            ],
+            [
+              "Solução Sobrenatural",
+              "Fortuna",
+              "Magia",
+              "—"
+            ],
+            [
+              "Utilizar Tesouro Nacional",
+              "Mercantil",
+              "Política",
+              "—"
+            ]
+          ],
+          "rodape": "* Listada com o traço Liderança no texto das regras (e como Região na ficha auxiliar). **(T)** = Treinado; **(M)** = Mestre.",
+          "linhaInicio": 4312,
+          "linhaFim": 4366
+        }
+      ]
+    },
+    {
+      "id": "bonus-de-item-disponiveis-por-atividade",
+      "titulo": "Bônus de Item Disponíveis por Atividade",
+      "ancora": "bonus-de-item-disponiveis-por-atividade",
+      "introducao": [],
+      "tabelas": [
+        {
+          "id": "bonus-de-item-por-atividade",
+          "titulo": "Bônus de Item por Atividade de Reino",
+          "ancora": "bonus-de-item-por-atividade",
+          "colunas": [
+            "Atividade",
+            "Bônus de Item Disponíveis por Estrutura"
+          ],
+          "alinhamentos": [
+            "left",
+            "left"
+          ],
+          "linhas": [
+            [
+              "Abandonar Hexágono",
+              "—"
+            ],
+            [
+              "Acelerar Projeto",
+              "Escritório de Planejamento +1, Canteiro de Obras +1, Departamento de Planejamento +2"
+            ],
+            [
+              "Administrar Acordos Comerciais",
+              "Prefeitura +1, Castelo +2, Palácio +3"
+            ],
+            [
+              "Assumir o Controle",
+              "—"
+            ],
+            [
+              "Atenção Focada",
+              "—"
+            ],
+            [
+              "Coletar Impostos",
+              "Banco +1, Casa da Moeda +3"
+            ],
+            [
+              "Colher Plantações",
+              "Moinho +1"
+            ],
+            [
+              "Comemorar Feriado",
+              "Santuário +1, Casa de Festivais +1, Templo +1, Arena +2, Teatro +2, Catedral +3, Casa de Ópera +3"
+            ],
+            [
+              "Comprar Materiais",
+              "Loja Comercial +1"
+            ],
+            [
+              "Construir Estradas",
+              "Canteiro de Obras +1"
+            ],
+            [
+              "Construir Estrutura",
+              "Canteiro de Obras +1"
+            ],
+            [
+              "Contratar Aventureiros",
+              "Estalagem +1, Taverna Popular +1, Taverna Ostentosa +2, Taverna Sublime +3"
+            ],
+            [
+              "Criar uma Obra-Prima",
+              "Monumento +1, Casa de Ópera +3"
+            ],
+            [
+              "Demolir",
+              "Lixão +1, Laboratório de Alquimia +1"
+            ],
+            [
+              "Descansar e Relaxar (Artes)",
+              "Casa de Festivais +1, Museu +1, Teatro +2, Casa de Ópera +3"
+            ],
+            [
+              "Descansar e Relaxar (Comércio)",
+              "Taverna Popular +1, Taverna Ostentosa +2, Taverna Sublime +3"
+            ],
+            [
+              "Descansar e Relaxar (Ecossistema)",
+              "Parque +1, Viveiro +2"
+            ],
+            [
+              "Descansar e Relaxar (Erudição)",
+              "Biblioteca +1"
+            ],
+            [
+              "Descansar e Relaxar (Náutica)",
+              "Frotas Pesqueiras +1, Zona Portuária +1"
+            ],
+            [
+              "Enviar Representante Diplomático",
+              "Embaixada +1, Castelo +2, Palácio +3"
+            ],
+            [
+              "Estabelecer Acordo Comercial",
+              "Cervejaria +1, Estábulo +1, Mercado +1, Loja de Luxo +1, Zona Portuária +1 (Náutica)"
+            ],
+            [
+              "Estabelecer Assentamento",
+              "—"
+            ],
+            [
+              "Estabelecer Local de Trabalho (Acamp. Madeireiro)",
+              "Madeireira +1"
+            ],
+            [
+              "Estabelecer Local de Trabalho (Mina)",
+              "Fundição +1"
+            ],
+            [
+              "Estabelecer Local de Trabalho (Pedreira)",
+              "Cantaria +1"
+            ],
+            [
+              "Estabelecer Terra Agrícola",
+              "Celeiro +1"
+            ],
+            [
+              "Fortificar Hexágono",
+              "Guarnição +1"
+            ],
+            [
+              "Infiltração",
+              "Guilda de Ladrões +1"
+            ],
+            [
+              "Investimento de Capital",
+              "Banco +1, Casa da Moeda +3"
+            ],
+            [
+              "Irrigação",
+              "Canteiro de Obras +1"
+            ],
+            [
+              "Juntar Gado",
+              "Curral +1"
+            ],
+            [
+              "Juramento de Fidelidade",
+              "Castelo +2, Palácio +3"
+            ],
+            [
+              "Juramento de Fidelidade (Artes Bélicas)",
+              "Academia Militar +2"
+            ],
+            [
+              "Limpar Hexágono (Engenharia)",
+              "Forja +1"
+            ],
+            [
+              "Limpar Hexágono (Exploração)",
+              "Estalagem +1, Taverna Pé-Sujo +1"
+            ],
+            [
+              "Manufaturar Luxos",
+              "Artesão Especializado +1, Armazém Seguro +1"
+            ],
+            [
+              "Melhorar Estilo de Vida",
+              "Mansão +1, Vivenda Nobre +1"
+            ],
+            [
+              "Negociar Materiais",
+              "Forja +1, Curtume +1"
+            ],
+            [
+              "Negócios Clandestinos",
+              "Mercado Ilícito +1, Rede de Esgoto +1"
+            ],
+            [
+              "Nova Liderança",
+              "Castelo +2, Palácio +3"
+            ],
+            [
+              "Observar Costumes",
+              "Bosque Sagrado +1, Templo +1, Catedral +3"
+            ],
+            [
+              "Pescar",
+              "Cais +1, Frotas Pesqueiras +1, Zona Portuária +1"
+            ],
+            [
+              "Prestar Cuidados",
+              "Herbalista +1, Templo +1, Hospital +1, Catedral +3"
+            ],
+            [
+              "Prognosticar",
+              "Empório de Curiosidades +1, Loja de Magia +1, Loja Ocultista +2"
+            ],
+            [
+              "Realocar Capital",
+              "Castelo +2, Palácio +3"
+            ],
+            [
+              "Reconhecer Hexágono",
+              "Taverna Popular +1, Taverna Ostentosa +2, Taverna Sublime +3"
+            ],
+            [
+              "Recrutar Exército",
+              "Quartel +1, Castelo +2, Palácio +3"
+            ],
+            [
+              "Reivindicar Hexágono",
+              "—"
+            ],
+            [
+              "Reparar Reputação (Conflito)",
+              "Escritório de Publicidade +1, Departamento de Informação +2, Taverna Sublime +3"
+            ],
+            [
+              "Reparar Reputação (Corrupção)",
+              "Praça Central +1, Fórum Público +2, Catedral +3"
+            ],
+            [
+              "Reparar Reputação (Crime)",
+              "Guarda da Vila +1, Guarda da Cidade +2, Casa da Moeda +3"
+            ],
+            [
+              "Reparar Reputação (Deterioração)",
+              "Escritório de Planejamento +1, Canteiro de Obras +1, Departamento de Planejamento +2"
+            ],
+            [
+              "Reprimir Desordem (Qualquer)",
+              "Hospital +1"
+            ],
+            [
+              "Reprimir Desordem (Artes)",
+              "Casa de Festivais +1"
+            ],
+            [
+              "Reprimir Desordem (Artes Bélicas)",
+              "Arena +2"
+            ],
+            [
+              "Reprimir Desordem (Folclore)",
+              "Bosque Sagrado +1"
+            ],
+            [
+              "Reprimir Desordem (Intriga)",
+              "Prisão +1"
+            ],
+            [
+              "Reprimir Desordem (Magia)",
+              "Torre do Arcanista +1"
+            ],
+            [
+              "Reprimir Desordem (Política)",
+              "Vivenda Nobre +1"
+            ],
+            [
+              "Requisitar Auxílio Estrangeiro",
+              "Embaixada +1"
+            ],
+            [
+              "Retreinar",
+              "Prefeitura +1, Castelo +2, Palácio +3"
+            ],
+            [
+              "Solução Abençoada",
+              "Bosque Sagrado +1, Templo +1, Catedral +3"
+            ],
+            [
+              "Solução Criativa",
+              "Biblioteca +1, Academia +2, Universidade +3"
+            ],
+            [
+              "Solução Sobrenatural",
+              "Torre do Arcanista +1, Empório de Curiosidades +1, Loja de Magia +1, Loja Ocultista +2"
+            ],
+            [
+              "Utilizar Tesouro Nacional",
+              "Banco +1"
+            ]
+          ],
+          "rodape": "* Além destas atividades, **Salão de Guilda** concede +1 em testes de Economia ligados ao seu foco comercial, e **Torre de Vigia** concede +1 em testes para resolver eventos que afetam o assentamento.",
+          "linhaInicio": 4376,
+          "linhaFim": 4442
+        }
+      ]
+    },
+    {
+      "id": "requisitos-de-estruturas-por-pericia",
+      "titulo": "Requisitos de Estruturas por Perícia",
+      "ancora": "requisitos-de-estruturas-por-pericia",
+      "introducao": [],
+      "tabelas": [
+        {
+          "id": "estruturas-por-pericia-1",
+          "titulo": "Requisitos de Estruturas do V&K por Perícia (Parte 1)",
+          "ancora": "estruturas-por-pericia-1",
+          "colunas": [
+            "Perícia",
+            "Estrutura",
+            "Nível",
+            "Graduação",
+            "CD"
+          ],
+          "alinhamentos": [
+            "left",
+            "left",
+            "center",
+            "center",
+            "center"
+          ],
+          "linhas": [
+            [
+              "Agricultura",
+              "Cervejaria",
+              "1",
+              "Destreinado",
+              "15"
+            ],
+            [
+              "Agricultura",
+              "Celeiro",
+              "1",
+              "Treinado",
+              "15"
+            ],
+            [
+              "Artes",
+              "Casa de Festivais",
+              "3",
+              "Destreinado",
+              "18"
+            ],
+            [
+              "Artes",
+              "Monumento",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Artes",
+              "Praça Central",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Artes",
+              "Fórum Público",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Artes",
+              "Teatro",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Artes",
+              "Casa de Ópera",
+              "15",
+              "Mestre",
+              "34"
+            ],
+            [
+              "Artes Bélicas",
+              "Guarnição",
+              "5",
+              "Treinado",
+              "20"
+            ],
+            [
+              "Artes Bélicas",
+              "Arena",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Artes Bélicas",
+              "Academia Militar",
+              "12",
+              "Especialista",
+              "30"
+            ],
+            [
+              "Comércio",
+              "Estalagem",
+              "1",
+              "Destreinado",
+              "15"
+            ],
+            [
+              "Comércio",
+              "Loja",
+              "1",
+              "Destreinado",
+              "15"
+            ],
+            [
+              "Comércio",
+              "Taverna Pé-Sujo",
+              "1",
+              "Treinado",
+              "15"
+            ],
+            [
+              "Comércio",
+              "Guarda da Vila",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Comércio",
+              "Loja Comercial",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Comércio",
+              "Taverna Popular",
+              "3",
+              "Especialista",
+              "18"
+            ],
+            [
+              "Comércio",
+              "Mercado",
+              "4",
+              "Treinado",
+              "19"
+            ],
+            [
+              "Comércio",
+              "Artesão Especializado",
+              "4",
+              "Especialista",
+              "19"
+            ],
+            [
+              "Comércio",
+              "Banco",
+              "5",
+              "Treinado",
+              "20"
+            ],
+            [
+              "Comércio",
+              "Salão de Guilda",
+              "5",
+              "Especialista",
+              "20"
+            ],
+            [
+              "Comércio",
+              "Loja de Luxo",
+              "8",
+              "Especialista",
+              "24"
+            ],
+            [
+              "Comércio",
+              "Guarda da Cidade",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Comércio",
+              "Taverna Ostentosa",
+              "9",
+              "Mestre",
+              "26"
+            ],
+            [
+              "Comércio",
+              "Casa da Moeda",
+              "15",
+              "Mestre",
+              "34"
+            ],
+            [
+              "Comércio",
+              "Taverna Sublime",
+              "15",
+              "Mestre",
+              "34"
+            ],
+            [
+              "Defesa",
+              "Muralha de Madeira",
+              "1",
+              "Destreinado",
+              "15"
+            ],
+            [
+              "Defesa",
+              "Prefeitura (DEF)",
+              "2",
+              "Treinado",
+              "16"
+            ],
+            [
+              "Defesa",
+              "Prisão",
+              "2",
+              "Destreinado",
+              "16"
+            ],
+            [
+              "Defesa",
+              "Quartel",
+              "3",
+              "Destreinado",
+              "16"
+            ],
+            [
+              "Defesa",
+              "Torre de Vigia",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Defesa",
+              "Torreão",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Defesa",
+              "Muralha de Pedra",
+              "5",
+              "Treinado",
+              "20"
+            ],
+            [
+              "Defesa",
+              "Castelo (DEF)",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Defesa",
+              "Hospital",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Defesa",
+              "Palácio (DEF)",
+              "15",
+              "Mestre",
+              "34"
+            ],
+            [
+              "Ecossistema",
+              "Herbalista",
+              "1",
+              "Destreinado",
+              "15"
+            ],
+            [
+              "Ecossistema",
+              "Parque",
+              "3",
+              "Destreinado",
+              "18"
+            ],
+            [
+              "Ecossistema",
+              "Estábulo",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Ecossistema",
+              "Bosque Sagrado",
+              "5",
+              "Treinado",
+              "20"
+            ],
+            [
+              "Ecossistema",
+              "Viveiro",
+              "12",
+              "Especialista",
+              "30"
+            ]
+          ],
+          "rodape": null,
+          "linhaInicio": 4452,
+          "linhaFim": 4494
+        },
+        {
+          "id": "estruturas-por-pericia-2",
+          "titulo": "Requisitos de Estruturas do V&K por Perícia (Parte 2)",
+          "ancora": "estruturas-por-pericia-2",
+          "colunas": [
+            "Perícia",
+            "Estrutura",
+            "Nível",
+            "Graduação",
+            "CD"
+          ],
+          "alinhamentos": [
+            "left",
+            "left",
+            "center",
+            "center",
+            "center"
+          ],
+          "linhas": [
+            [
+              "Engenharia",
+              "Ponte",
+              "2",
+              "Destreinado",
+              "16"
+            ],
+            [
+              "Engenharia",
+              "Escritório de Planejamento",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Engenharia",
+              "Rede de Esgoto",
+              "7",
+              "Especialista",
+              "23"
+            ],
+            [
+              "Engenharia",
+              "Departamento de Planejamento",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Engenharia",
+              "Canteiro de Obras",
+              "10",
+              "Destreinado",
+              "27"
+            ],
+            [
+              "Erudição",
+              "Biblioteca",
+              "2",
+              "Treinado",
+              "16"
+            ],
+            [
+              "Erudição",
+              "Academia",
+              "10",
+              "Especialista",
+              "27"
+            ],
+            [
+              "Erudição",
+              "Universidade",
+              "15",
+              "Mestre",
+              "34"
+            ],
+            [
+              "Exploração",
+              "Museu",
+              "5",
+              "Treinado",
+              "20"
+            ],
+            [
+              "Folclore",
+              "Cemitério",
+              "1",
+              "Destreinado",
+              "15"
+            ],
+            [
+              "Folclore",
+              "Santuário",
+              "1",
+              "Treinado",
+              "15"
+            ],
+            [
+              "Folclore",
+              "Templo",
+              "5",
+              "Especialista",
+              "20"
+            ],
+            [
+              "Folclore",
+              "Catedral",
+              "15",
+              "Mestre",
+              "34"
+            ],
+            [
+              "Governança",
+              "Prefeitura (GOV)",
+              "2",
+              "Treinado",
+              "16"
+            ],
+            [
+              "Governança",
+              "Castelo (GOV)",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Governança",
+              "Palácio (GOV)",
+              "15",
+              "Mestre",
+              "34"
+            ],
+            [
+              "Indústria",
+              "Conjunto Habitacional",
+              "0",
+              "Destreinado",
+              "14"
+            ],
+            [
+              "Indústria",
+              "Casas",
+              "1",
+              "Destreinado",
+              "15"
+            ],
+            [
+              "Indústria",
+              "Lixão",
+              "2",
+              "Destreinado",
+              "16"
+            ],
+            [
+              "Indústria",
+              "Moinho",
+              "2",
+              "Treinado",
+              "16"
+            ],
+            [
+              "Indústria",
+              "Orfanato",
+              "2",
+              "Destreinado",
+              "16"
+            ],
+            [
+              "Indústria",
+              "Prefeitura (IND)",
+              "2",
+              "Treinado",
+              "16"
+            ],
+            [
+              "Indústria",
+              "Curral",
+              "3",
+              "Destreinado",
+              "18"
+            ],
+            [
+              "Indústria",
+              "Laboratório de Alquimia",
+              "3",
+              "Treinado",
+              "16"
+            ],
+            [
+              "Indústria",
+              "Cantaria",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Indústria",
+              "Curtume",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Indústria",
+              "Forja",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Indústria",
+              "Fundição",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Indústria",
+              "Madeireira",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Indústria",
+              "Ruas Pavimentadas",
+              "4",
+              "Treinado",
+              "19"
+            ],
+            [
+              "Indústria",
+              "Mansão",
+              "5",
+              "Treinado",
+              "20"
+            ],
+            [
+              "Indústria",
+              "Armazém Seguro",
+              "6",
+              "Especialista",
+              "22"
+            ],
+            [
+              "Indústria",
+              "Castelo (IND)",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Indústria",
+              "Palácio (IND)",
+              "15",
+              "Mestre",
+              "34"
+            ],
+            [
+              "Intriga",
+              "Escritório de Publicidade",
+              "3",
+              "Treinado",
+              "18"
+            ],
+            [
+              "Intriga",
+              "Guilda de Ladrões",
+              "5",
+              "Treinado",
+              "20"
+            ],
+            [
+              "Intriga",
+              "Mercado Ilícito",
+              "6",
+              "Treinado",
+              "22"
+            ],
+            [
+              "Intriga",
+              "Departamento de Informação",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Magia",
+              "Prefeitura (MAG)",
+              "2",
+              "Treinado",
+              "16"
+            ],
+            [
+              "Magia",
+              "Empório de Curiosidades",
+              "5",
+              "Treinado",
+              "20"
+            ],
+            [
+              "Magia",
+              "Postes de Luz Mágica",
+              "5",
+              "Especialista",
+              "20"
+            ],
+            [
+              "Magia",
+              "Torre do Arcanista",
+              "5",
+              "Treinado",
+              "20"
+            ],
+            [
+              "Magia",
+              "Loja de Magia",
+              "8",
+              "Especialista",
+              "24"
+            ],
+            [
+              "Magia",
+              "Castelo (MAG)",
+              "9",
+              "Especialista",
+              "26"
+            ],
+            [
+              "Magia",
+              "Loja Ocultista",
+              "13",
+              "Mestre",
+              "32"
+            ],
+            [
+              "Magia",
+              "Palácio (MAG)",
+              "15",
+              "Mestre",
+              "34"
+            ],
+            [
+              "Náutica",
+              "Cais",
+              "3",
+              "Destreinado",
+              "18"
+            ],
+            [
+              "Náutica",
+              "Frotas Pesqueiras",
+              "5",
+              "Treinado",
+              "20"
+            ],
+            [
+              "Náutica",
+              "Zona Portuária",
+              "8",
+              "Especialista",
+              "24"
+            ],
+            [
+              "Política",
+              "Embaixada",
+              "8",
+              "Destreinado",
+              "24"
+            ],
+            [
+              "Política",
+              "Vivenda Nobre",
+              "9",
+              "Especialista",
+              "19"
+            ]
+          ],
+          "rodape": null,
+          "linhaInicio": 4499,
+          "linhaFim": 4551
+        }
+      ]
+    },
+    {
+      "id": "requisitos-de-estruturas-por-nivel",
+      "titulo": "Requisitos de Construção de Estruturas por Nível",
+      "ancora": "requisitos-de-estruturas-por-nivel",
+      "introducao": [],
+      "tabelas": [
+        {
+          "id": "estruturas-niveis-0-4",
+          "titulo": "Requisitos de Construção de Estruturas (Níveis 0–4)",
+          "ancora": "estruturas-niveis-0-4",
+          "colunas": [
+            "Estrutura",
+            "Nível",
+            "Teste de Construção"
+          ],
+          "alinhamentos": [
+            "left",
+            "center",
+            "left"
+          ],
+          "linhas": [
+            [
+              "Detrito",
+              "—",
+              "—"
+            ],
+            [
+              "Conjunto Habitacional",
+              "0",
+              "Indústria CD 14 (D)"
+            ],
+            [
+              "Casas",
+              "1",
+              "Indústria CD 15 (D)"
+            ],
+            [
+              "Celeiro",
+              "1",
+              "Agricultura CD 15 (T)"
+            ],
+            [
+              "Cemitério",
+              "1",
+              "Folclore CD 15 (D)"
+            ],
+            [
+              "Cervejaria",
+              "1",
+              "Agricultura CD 15 (D)"
+            ],
+            [
+              "Estalagem",
+              "1",
+              "Comércio CD 15 (D)"
+            ],
+            [
+              "Herbalista",
+              "1",
+              "Ecossistema CD 15 (D)"
+            ],
+            [
+              "Loja",
+              "1",
+              "Comércio CD 15 (D)"
+            ],
+            [
+              "Muralha de Madeira",
+              "1",
+              "Defesa CD 15 (D)"
+            ],
+            [
+              "Santuário",
+              "1",
+              "Folclore CD 15 (T)"
+            ],
+            [
+              "Taverna Pé-Sujo",
+              "1",
+              "Comércio CD 15 (T)"
+            ],
+            [
+              "Biblioteca",
+              "2",
+              "Erudição CD 16 (T)"
+            ],
+            [
+              "Lixão",
+              "2",
+              "Indústria CD 16 (D)"
+            ],
+            [
+              "Moinho",
+              "2",
+              "Indústria CD 16 (T)"
+            ],
+            [
+              "Orfanato",
+              "2",
+              "Indústria CD 16 (D)"
+            ],
+            [
+              "Ponte",
+              "2",
+              "Engenharia CD 16 (D)"
+            ],
+            [
+              "Prefeitura",
+              "2",
+              "Defesa, Governança, Indústria ou Magia CD 16 (T)"
+            ],
+            [
+              "Prisão",
+              "2",
+              "Defesa CD 16 (D)"
+            ],
+            [
+              "Cais",
+              "3",
+              "Náutica CD 18 (D)"
+            ],
+            [
+              "Cantaria",
+              "3",
+              "Indústria CD 18 (T)"
+            ],
+            [
+              "Casa de Festivais",
+              "3",
+              "Artes CD 18 (D)"
+            ],
+            [
+              "Curral",
+              "3",
+              "Indústria CD 18 (D)"
+            ],
+            [
+              "Curtume",
+              "3",
+              "Indústria CD 18 (T)"
+            ],
+            [
+              "Escritório de Planejamento",
+              "3",
+              "Engenharia CD 18 (T)"
+            ],
+            [
+              "Escritório de Publicidade",
+              "3",
+              "Intriga CD 18 (T)"
+            ],
+            [
+              "Estábulo",
+              "3",
+              "Ecossistema CD 18 (T)"
+            ],
+            [
+              "Forja",
+              "3",
+              "Indústria CD 18 (T)"
+            ],
+            [
+              "Fundição",
+              "3",
+              "Indústria CD 18 (T)"
+            ],
+            [
+              "Guarda da Vila",
+              "3",
+              "Comércio CD 18 (T)"
+            ],
+            [
+              "Laboratório de Alquimia",
+              "3",
+              "Indústria CD 16 (T)"
+            ],
+            [
+              "Loja Comercial",
+              "3",
+              "Comércio CD 18 (T)"
+            ],
+            [
+              "Madeireira",
+              "3",
+              "Indústria CD 18 (T)"
+            ],
+            [
+              "Monumento",
+              "3",
+              "Artes CD 18 (T)"
+            ],
+            [
+              "Parque",
+              "3",
+              "Ecossistema CD 18 (D)"
+            ],
+            [
+              "Praça Central",
+              "3",
+              "Artes CD 18 (T)"
+            ],
+            [
+              "Quartel",
+              "3",
+              "Defesa CD 16 (D)"
+            ],
+            [
+              "Taverna Popular",
+              "3",
+              "Comércio CD 18 (E)"
+            ],
+            [
+              "Torre de Vigia",
+              "3",
+              "Defesa CD 18 (T)"
+            ],
+            [
+              "Torreão",
+              "3",
+              "Defesa CD 18 (T)"
+            ],
+            [
+              "Artesão Especializado",
+              "4",
+              "Comércio CD 19 (E)"
+            ],
+            [
+              "Mercado",
+              "4",
+              "Comércio CD 19 (T)"
+            ],
+            [
+              "Ruas Pavimentadas",
+              "4",
+              "Indústria CD 19 (T)"
+            ]
+          ],
+          "rodape": null,
+          "linhaInicio": 4560,
+          "linhaFim": 4604
+        },
+        {
+          "id": "estruturas-niveis-5-15",
+          "titulo": "Requisitos de Construção de Estruturas (Níveis 5–15)",
+          "ancora": "estruturas-niveis-5-15",
+          "colunas": [
+            "Estrutura",
+            "Nível",
+            "Teste de Construção"
+          ],
+          "alinhamentos": [
+            "left",
+            "center",
+            "left"
+          ],
+          "linhas": [
+            [
+              "Banco",
+              "5",
+              "Comércio CD 20 (T)"
+            ],
+            [
+              "Bosque Sagrado",
+              "5",
+              "Ecossistema CD 20 (T)"
+            ],
+            [
+              "Empório de Curiosidades",
+              "5",
+              "Magia CD 20 (T)"
+            ],
+            [
+              "Frotas Pesqueiras",
+              "5",
+              "Náutica CD 20 (T)"
+            ],
+            [
+              "Guarnição",
+              "5",
+              "Artes Bélicas CD 20 (T)"
+            ],
+            [
+              "Guilda de Ladrões",
+              "5",
+              "Intriga CD 20 (T)"
+            ],
+            [
+              "Mansão",
+              "5",
+              "Indústria CD 20 (T)"
+            ],
+            [
+              "Muralha de Pedra",
+              "5",
+              "Defesa CD 20 (T)"
+            ],
+            [
+              "Museu",
+              "5",
+              "Exploração CD 20 (T)"
+            ],
+            [
+              "Postes de Luz Mágica",
+              "5",
+              "Magia CD 20 (E)"
+            ],
+            [
+              "Salão de Guilda",
+              "5",
+              "Comércio CD 20 (E)"
+            ],
+            [
+              "Templo",
+              "5",
+              "Folclore CD 20 (E)"
+            ],
+            [
+              "Torre do Arcanista",
+              "5",
+              "Magia CD 20 (T)"
+            ],
+            [
+              "Armazém Seguro",
+              "6",
+              "Indústria CD 22 (E)"
+            ],
+            [
+              "Mercado Ilícito",
+              "6",
+              "Intriga CD 22 (T)"
+            ],
+            [
+              "Rede de Esgoto",
+              "7",
+              "Engenharia CD 23 (E)"
+            ],
+            [
+              "Embaixada",
+              "8",
+              "Política CD 24 (D)"
+            ],
+            [
+              "Loja de Luxo",
+              "8",
+              "Comércio CD 24 (E)"
+            ],
+            [
+              "Loja de Magia",
+              "8",
+              "Magia CD 24 (E)"
+            ],
+            [
+              "Zona Portuária",
+              "8",
+              "Náutica CD 24 (E)"
+            ],
+            [
+              "Arena",
+              "9",
+              "Artes Bélicas CD 26 (E)"
+            ],
+            [
+              "Castelo",
+              "9",
+              "Defesa, Governança, Indústria ou Magia CD 26 (E)"
+            ],
+            [
+              "Departamento de Informação",
+              "9",
+              "Intriga CD 26 (E)"
+            ],
+            [
+              "Departamento de Planejamento",
+              "9",
+              "Engenharia CD 26 (E)"
+            ],
+            [
+              "Fórum Público",
+              "9",
+              "Artes CD 26 (E)"
+            ],
+            [
+              "Guarda da Cidade",
+              "9",
+              "Comércio CD 26 (E)"
+            ],
+            [
+              "Hospital",
+              "9",
+              "Defesa CD 26 (E)"
+            ],
+            [
+              "Taverna Ostentosa",
+              "9",
+              "Comércio CD 26 (M)"
+            ],
+            [
+              "Teatro",
+              "9",
+              "Artes CD 26 (E)"
+            ],
+            [
+              "Vivenda Nobre",
+              "9",
+              "Política CD 19 (E)"
+            ],
+            [
+              "Academia",
+              "10",
+              "Erudição CD 27 (E)"
+            ],
+            [
+              "Canteiro de Obras",
+              "10",
+              "Engenharia CD 27 (D)"
+            ],
+            [
+              "Academia Militar",
+              "12",
+              "Artes Bélicas CD 30 (E)"
+            ],
+            [
+              "Viveiro",
+              "12",
+              "Ecossistema CD 30 (E)"
+            ],
+            [
+              "Loja Ocultista",
+              "13",
+              "Magia CD 32 (M)"
+            ],
+            [
+              "Casa da Moeda",
+              "15",
+              "Comércio CD 34 (M)"
+            ],
+            [
+              "Casa de Ópera",
+              "15",
+              "Artes CD 34 (M)"
+            ],
+            [
+              "Catedral",
+              "15",
+              "Folclore CD 34 (M)"
+            ],
+            [
+              "Palácio",
+              "15",
+              "Defesa, Governança, Indústria ou Magia CD 34 (M)"
+            ],
+            [
+              "Taverna Sublime",
+              "15",
+              "Comércio CD 34 (M)"
+            ],
+            [
+              "Universidade",
+              "15",
+              "Erudição CD 34 (M)"
+            ]
+          ],
+          "rodape": "* **(D)** = Destreinado; **(T)** = Treinado; **(E)** = Especialista; **(M)** = Mestre.",
+          "linhaInicio": 4609,
+          "linhaFim": 4651
+        }
+      ]
+    },
+    {
+      "id": "modificadores-para-compra-de-itens",
+      "titulo": "Modificadores ao Nível de Assentamento para Compra de Itens",
+      "ancora": "modificadores-para-compra-de-itens",
+      "introducao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "As estruturas listadas abaixo alteram o nível efetivo de um assentamento para determinar quais itens estão disponíveis para compra. Um assentamento **sem Loja ou Mercado** sofre **-2** no nível efetivo para todas as categorias de itens. Os bônus de **Mercado Ilícito (+1)** e **Zona Portuária (+1)** acumulam-se entre si e com qualquer bônus não cumulativo abaixo (o talento [Qualidade de Vida](#qualidade-de-vida) também concede +1 para itens mágicos). Entre os bônus não cumulativos de uma mesma categoria, aplique apenas o maior."
+        }
+      ],
+      "tabelas": [
+        {
+          "id": "modificadores-de-nivel-para-compra-de-itens",
+          "titulo": "Modificadores de Nível de Assentamento por Categoria de Item",
+          "ancora": "modificadores-de-nivel-para-compra-de-itens",
+          "colunas": [
+            "Categoria de Item",
+            "Sem Loja ou Mercado",
+            "Cumulativos (Mercado Ilícito / Zona Portuária)",
+            "Bônus Não Cumulativos (Estruturas)",
+            "Máximo*"
+          ],
+          "alinhamentos": [
+            "left",
+            "center",
+            "center",
+            "left",
+            "center"
+          ],
+          "linhas": [
+            [
+              "Mundanos Comuns",
+              "-2",
+              "+1 cada",
+              "Mercado (+1)",
+              "+3"
+            ],
+            [
+              "Mundanos Consumíveis Comuns",
+              "-2",
+              "+1 cada",
+              "Mercado (+2)",
+              "+4"
+            ],
+            [
+              "Armaduras, Escudos e Armas Comuns",
+              "-2",
+              "+1 cada",
+              "Forja (+1)",
+              "+3"
+            ],
+            [
+              "Alquímicos Comuns",
+              "-2",
+              "+1 cada",
+              "Laboratório de Alquimia (+1)",
+              "+3"
+            ],
+            [
+              "Alquímicos Consumíveis Comuns",
+              "-2",
+              "+1 cada",
+              "Laboratório de Alquimia (+2)",
+              "+4"
+            ],
+            [
+              "Poções de Cura Consumíveis Comuns",
+              "-2",
+              "+1 cada",
+              "Herbalista (+2)",
+              "+4"
+            ],
+            [
+              "Cura Divina (Comuns)",
+              "-2",
+              "+1 cada",
+              "Santuário (+1), Templo/Catedral (+1), Loja de Magia/Ocultista (+1)",
+              "+3"
+            ],
+            [
+              "Cura Divina Consumíveis (Comuns)",
+              "-2",
+              "+1 cada",
+              "Santuário (+2), Templo/Catedral (+2)",
+              "+4"
+            ],
+            [
+              "Arcanos (Comuns)",
+              "-2",
+              "+1 cada",
+              "Torre do Arcanista (+1), Loja de Magia/Ocultista (+1)",
+              "+3"
+            ],
+            [
+              "Arcanos Consumíveis (Comuns)",
+              "-2",
+              "+1 cada",
+              "Torre do Arcanista (+2)",
+              "+4"
+            ],
+            [
+              "Divinos (Comuns)",
+              "-2",
+              "+1 cada",
+              "Templo/Catedral (+1), Loja de Magia/Ocultista (+1)",
+              "+3"
+            ],
+            [
+              "Divinos Consumíveis (Comuns)",
+              "-2",
+              "+1 cada",
+              "Templo/Catedral (+2)",
+              "+4"
+            ],
+            [
+              "Ocultistas (Comuns)",
+              "-2",
+              "+1 cada",
+              "Empório de Curiosidades (+1), Loja de Magia/Ocultista (+1)",
+              "+3"
+            ],
+            [
+              "Ocultistas Consumíveis e Talismãs (Comuns)",
+              "-2",
+              "+1 cada",
+              "Empório de Curiosidades (+2)",
+              "+4"
+            ],
+            [
+              "Primais (Comuns)",
+              "-2",
+              "+1 cada",
+              "Bosque Sagrado (+1), Loja de Magia/Ocultista (+1)",
+              "+3"
+            ],
+            [
+              "Primais Consumíveis (Comuns)",
+              "-2",
+              "+1 cada",
+              "Bosque Sagrado (+2)",
+              "+4"
+            ],
+            [
+              "Outros Itens Mágicos Não Classificados",
+              "-2",
+              "+1 cada",
+              "Loja de Magia ou Loja Ocultista (+1)",
+              "+3"
+            ],
+            [
+              "Outros Itens Mágicos Consumíveis",
+              "-2",
+              "+1 cada",
+              "Loja de Magia ou Loja Ocultista (+1)",
+              "+3"
+            ],
+            [
+              "Incomuns e Raros",
+              "-2",
+              "+1 cada",
+              "Loja de Luxo (+1)",
+              "+3"
+            ]
+          ],
+          "rodape": "* Máximo obtido apenas por estruturas (sem contar o talento Qualidade de Vida).",
+          "linhaInicio": 4663,
+          "linhaFim": 4683
+        }
+      ]
+    },
+    {
+      "id": "apendice-de-tabelas-de-gerenciamento",
+      "titulo": "Apêndice de Tabelas de Gerenciamento de Reino",
+      "ancora": "apendice-de-tabelas-de-gerenciamento",
+      "introducao": [],
+      "tabelas": [
+        {
+          "id": "cd-de-controle-e-tesouro",
+          "titulo": "CD de Controle e Tesouro por Nível",
+          "ancora": "cd-de-controle-e-tesouro",
+          "colunas": [
+            "Nível do Reino",
+            "CD de Controle",
+            "Tesouro (po)*"
+          ],
+          "alinhamentos": [
+            "center",
+            "center",
+            "center"
+          ],
+          "linhas": [
+            [
+              "1",
+              "14",
+              "10"
+            ],
+            [
+              "2",
+              "15",
+              "18"
+            ],
+            [
+              "3",
+              "16",
+              "30"
+            ],
+            [
+              "4",
+              "18",
+              "50"
+            ],
+            [
+              "5",
+              "20",
+              "80"
+            ],
+            [
+              "6",
+              "22",
+              "125"
+            ],
+            [
+              "7",
+              "23",
+              "180"
+            ],
+            [
+              "8",
+              "24",
+              "250"
+            ],
+            [
+              "9",
+              "26",
+              "350"
+            ],
+            [
+              "10",
+              "27",
+              "500"
+            ],
+            [
+              "11",
+              "28",
+              "700"
+            ],
+            [
+              "12",
+              "30",
+              "1.000"
+            ],
+            [
+              "13",
+              "31",
+              "1.500"
+            ],
+            [
+              "14",
+              "32",
+              "2.250"
+            ],
+            [
+              "15",
+              "34",
+              "3.250"
+            ],
+            [
+              "16",
+              "35",
+              "5.000"
+            ],
+            [
+              "17",
+              "36",
+              "7.500"
+            ],
+            [
+              "18",
+              "38",
+              "12.000"
+            ],
+            [
+              "19",
+              "39",
+              "20.000"
+            ],
+            [
+              "20",
+              "40",
+              "30.000"
+            ]
+          ],
+          "rodape": "* Usado em Utilizar Tesouro Nacional e Investimento de Capital (*Pathfinder Livro do Mestre*, p. 59).",
+          "linhaInicio": 4693,
+          "linhaFim": 4714
+        },
+        {
+          "id": "bonus-de-proficiencia-remasterizado",
+          "titulo": "Bônus de Proficiência Remasterizado",
+          "ancora": "bonus-de-proficiencia-remasterizado",
+          "colunas": [
+            "Graduação de Proficiência",
+            "Bônus de Proficiência"
+          ],
+          "alinhamentos": [
+            "left",
+            "center"
+          ],
+          "linhas": [
+            [
+              "Destreinado (Nível 1)",
+              "+0"
+            ],
+            [
+              "Destreinado (Níveis 2–6)",
+              "½ nível do reino"
+            ],
+            [
+              "Destreinado (Nível 7+)",
+              "nível do reino"
+            ],
+            [
+              "Treinado",
+              "nível do reino + 2"
+            ],
+            [
+              "Especialista",
+              "nível do reino + 4"
+            ],
+            [
+              "Mestre",
+              "nível do reino + 6"
+            ],
+            [
+              "Lendário",
+              "nível do reino + 8"
+            ]
+          ],
+          "rodape": null,
+          "linhaInicio": 4718,
+          "linhaFim": 4726
+        },
+        {
+          "id": "recompensas-de-xp-rapidas",
+          "titulo": "Recompensas de XP Rápidas",
+          "ancora": "recompensas-de-xp-rapidas",
+          "colunas": [
+            "Fonte de XP",
+            "Condição / Valor",
+            "XP"
+          ],
+          "alinhamentos": [
+            "left",
+            "left",
+            "center"
+          ],
+          "linhas": [
+            [
+              "Reivindicar Hexágono",
+              "Tamanho 1–9",
+              "100 cada"
+            ],
+            [
+              "Reivindicar Hexágono",
+              "Tamanho 10–24",
+              "50 cada"
+            ],
+            [
+              "Reivindicar Hexágono",
+              "Tamanho 25–49",
+              "25 cada"
+            ],
+            [
+              "Reivindicar Hexágono",
+              "Tamanho 50–99",
+              "10 cada"
+            ],
+            [
+              "Reivindicar Hexágono",
+              "Tamanho 100+",
+              "5 cada"
+            ],
+            [
+              "Melhoria de Terreno",
+              "Terra Agrícola",
+              "10"
+            ],
+            [
+              "Melhoria de Terreno",
+              "Local de Trabalho",
+              "10"
+            ],
+            [
+              "Melhoria de Terreno",
+              "Estradas",
+              "5"
+            ],
+            [
+              "Fortuna Não Utilizada",
+              "Solução Criativa",
+              "10"
+            ],
+            [
+              "Fortuna Não Utilizada",
+              "Solução Abençoada",
+              "10"
+            ],
+            [
+              "Fortuna Não Utilizada",
+              "Solução Sobrenatural",
+              "10"
+            ]
+          ],
+          "rodape": null,
+          "linhaInicio": 4731,
+          "linhaFim": 4743
+        },
+        {
+          "id": "xp-por-estrutura",
+          "titulo": "Recompensa de XP por Estrutura",
+          "ancora": "xp-por-estrutura",
+          "colunas": [
+            "Custo em PR",
+            "XP",
+            "Custo em PR",
+            "XP"
+          ],
+          "alinhamentos": [
+            "center",
+            "center",
+            "center",
+            "center"
+          ],
+          "linhas": [
+            [
+              "1–9",
+              "5",
+              "60–69",
+              "35"
+            ],
+            [
+              "10–19",
+              "10",
+              "70–79",
+              "40"
+            ],
+            [
+              "20–29",
+              "15",
+              "80–89",
+              "45"
+            ],
+            [
+              "30–39",
+              "20",
+              "90–99",
+              "50"
+            ],
+            [
+              "40–49",
+              "25",
+              "100–109",
+              "55"
+            ],
+            [
+              "50–59",
+              "30",
+              "—",
+              "—"
+            ]
+          ],
+          "rodape": null,
+          "linhaInicio": 4746,
+          "linhaFim": 4753
+        },
+        {
+          "id": "xp-por-evento",
+          "titulo": "Recompensa de XP por Evento",
+          "ancora": "xp-por-evento",
+          "colunas": [
+            "Dificuldade do Evento",
+            "Recompensa de XP"
+          ],
+          "alinhamentos": [
+            "left",
+            "center"
+          ],
+          "linhas": [
+            [
+              "Nível do Reino - 4",
+              "10"
+            ],
+            [
+              "Nível do Reino - 3",
+              "15"
+            ],
+            [
+              "Nível do Reino - 2",
+              "20"
+            ],
+            [
+              "Nível do Reino - 1",
+              "30"
+            ],
+            [
+              "Nível do Reino",
+              "40"
+            ],
+            [
+              "Nível do Reino + 1",
+              "60"
+            ],
+            [
+              "Nível do Reino + 2",
+              "80"
+            ],
+            [
+              "Nível do Reino + 3",
+              "120"
+            ],
+            [
+              "Nível do Reino + 4",
+              "160"
+            ]
+          ],
+          "rodape": null,
+          "linhaInicio": 4756,
+          "linhaFim": 4766
+        },
+        {
+          "id": "conversao-de-pr-excedente",
+          "titulo": "Conversão de PR Excedente para XP",
+          "ancora": "conversao-de-pr-excedente",
+          "colunas": [
+            "Nível do Reino",
+            "Taxa de Conversão (PR → XP)"
+          ],
+          "alinhamentos": [
+            "center",
+            "center"
+          ],
+          "linhas": [
+            [
+              "1–4",
+              "10"
+            ],
+            [
+              "5–8",
+              "7"
+            ],
+            [
+              "9–12",
+              "5"
+            ],
+            [
+              "13–16",
+              "2"
+            ],
+            [
+              "17+",
+              "1"
+            ]
+          ],
+          "rodape": null,
+          "linhaInicio": 4769,
+          "linhaFim": 4775
+        },
+        {
+          "id": "resumo-de-tamanho-do-reino",
+          "titulo": "Resumo de Tamanho do Reino",
+          "ancora": "resumo-de-tamanho-do-reino",
+          "colunas": [
+            "Hexágonos",
+            "Tipo de Nação",
+            "Dado de Recursos",
+            "Modificador de CD de Controle",
+            "Armazenamento de Material"
+          ],
+          "alinhamentos": [
+            "center",
+            "left",
+            "center",
+            "center",
+            "center"
+          ],
+          "linhas": [
+            [
+              "1–9",
+              "Território",
+              "d4",
+              "+0",
+              "4"
+            ],
+            [
+              "10–24",
+              "Província",
+              "d6",
+              "+1",
+              "8"
+            ],
+            [
+              "25–49",
+              "Estado",
+              "d8",
+              "+2",
+              "12"
+            ],
+            [
+              "50–99",
+              "País",
+              "d10",
+              "+3",
+              "16"
+            ],
+            [
+              "100+",
+              "Domínio",
+              "d12",
+              "+4",
+              "20"
+            ]
+          ],
+          "rodape": null,
+          "linhaInicio": 4780,
+          "linhaFim": 4786
+        },
+        {
+          "id": "resumo-de-pr-maximo-de-construcao",
+          "titulo": "Resumo de PR Máximo de Construção por Turno",
+          "ancora": "resumo-de-pr-maximo-de-construcao",
+          "colunas": [
+            "Dado de Recursos",
+            "Normal (Base / Canteiro)",
+            "Residencial (Base / Canteiro)",
+            "Infraestrutura (Base / Canteiro)",
+            "Edifício (Base / Canteiro)"
+          ],
+          "alinhamentos": [
+            "center",
+            "center",
+            "center",
+            "center",
+            "center"
+          ],
+          "linhas": [
+            [
+              "d4",
+              "8 / 10",
+              "12 / 15",
+              "4 / 6",
+              "4 / 5"
+            ],
+            [
+              "d6",
+              "12 / 14",
+              "18 / 21",
+              "6 / 8",
+              "6 / 7"
+            ],
+            [
+              "d8",
+              "16 / 18",
+              "24 / 27",
+              "8 / 10",
+              "8 / 9"
+            ],
+            [
+              "d10",
+              "20 / 22",
+              "30 / 33",
+              "10 / 12",
+              "10 / 11"
+            ],
+            [
+              "d12",
+              "24 / 26",
+              "36 / 39",
+              "12 / 14",
+              "12 / 13"
+            ]
+          ],
+          "rodape": null,
+          "linhaInicio": 4789,
+          "linhaFim": 4795
+        },
+        {
+          "id": "resumo-de-estruturas-civicas",
+          "titulo": "Resumo de Ações e Limites de Estruturas Cívicas",
+          "ancora": "resumo-de-estruturas-civicas",
+          "colunas": [
+            "Estrutura Cívica",
+            "Ações de Assentamento (Cívica ou Região)",
+            "Total de Construir Estrutura",
+            "Irrestritas",
+            "Apenas Infraestrutura"
+          ],
+          "alinhamentos": [
+            "left",
+            "center",
+            "center",
+            "center",
+            "center"
+          ],
+          "linhas": [
+            [
+              "Nenhuma",
+              "—",
+              "1",
+              "1",
+              "—"
+            ],
+            [
+              "Prefeitura",
+              "1",
+              "2",
+              "1",
+              "1"
+            ],
+            [
+              "Castelo",
+              "2",
+              "3",
+              "2",
+              "1"
+            ],
+            [
+              "Palácio",
+              "2",
+              "3",
+              "1 + 1*",
+              "1"
+            ]
+          ],
+          "rodape": "* Esta atividade Construir Estrutura pode ser usada em qualquer Assentamento, ignorando outros limites.",
+          "linhaInicio": 4798,
+          "linhaFim": 4803
+        },
+        {
+          "id": "resumo-de-assentamentos",
+          "titulo": "Resumo Geral de Tipos de Assentamento e Dados de Recursos Bônus",
+          "ancora": "resumo-de-assentamentos",
+          "colunas": [
+            "Assentamento",
+            "Tamanho",
+            "População",
+            "Nível",
+            "Consumo",
+            "Bônus Máx. de Item",
+            "Influência",
+            "DR (Sem Cívica / Pref. / Cast. / Pal.)"
+          ],
+          "alinhamentos": [
+            "left",
+            "center",
+            "center",
+            "center",
+            "center",
+            "center",
+            "center",
+            "center"
+          ],
+          "linhas": [
+            [
+              "Aldeia (1º)",
+              "1 bloco",
+              "400 ou menos",
+              "1",
+              "1",
+              "+1",
+              "0",
+              "— / — / — / —"
+            ],
+            [
+              "Vila (3º)",
+              "4 blocos",
+              "401–2.000",
+              "2–4",
+              "2",
+              "+1",
+              "1 hexágono",
+              "— / 1 / 1 / 1"
+            ],
+            [
+              "Cidade (9º)",
+              "9 blocos",
+              "2.001–25.000",
+              "5–9",
+              "4",
+              "+2",
+              "2 hexágonos",
+              "1 / 2 / 2 / 2"
+            ],
+            [
+              "Metrópole (15º)",
+              "10+ blocos",
+              "25.001+",
+              "10+",
+              "4 + (2/Mapa*)",
+              "+3",
+              "3 hexágonos",
+              "1 / 2 / 3 / 4"
+            ]
+          ],
+          "rodape": "* O Consumo de uma metrópole é igual a 4 mais 2 por Mapa Urbano além do primeiro.",
+          "linhaInicio": 4807,
+          "linhaFim": 4812
+        }
+      ]
+    }
+  ],
+  "tabelas": [
+    {
+      "id": "atividades-de-reino-por-pericia",
+      "titulo": "Atividades de Reino por Perícia e Graduação",
+      "ancora": "atividades-de-reino-por-pericia",
+      "colunas": [
+        "Atividade",
+        "Traço",
+        "Perícias Destreinadas",
+        "Perícias Treinadas / Mestre"
+      ],
+      "alinhamentos": [
+        "left",
+        "center",
+        "left",
+        "left"
+      ],
+      "linhas": [
+        [
+          "Abandonar Hexágono",
+          "Região",
+          "Ecossistema, Exploração",
+          "—"
+        ],
+        [
+          "Acelerar Projeto",
+          "Liderança",
+          "Conforme a estrutura",
+          "Conforme a estrutura"
+        ],
+        [
+          "Administrar Acordos Comerciais",
+          "Mercantil",
+          "Comércio",
+          "—"
+        ],
+        [
+          "Assumir o Controle",
+          "Liderança",
+          "—",
+          "Qualquer perícia (T)"
+        ],
+        [
+          "Atenção Focada",
+          "Liderança",
+          "Qualquer perícia",
+          "—"
+        ],
+        [
+          "Coletar Impostos",
+          "Mercantil",
+          "—",
+          "Comércio (T)"
+        ],
+        [
+          "Colher Plantações",
+          "Região",
+          "Agricultura",
+          "—"
+        ],
+        [
+          "Comemorar Feriado",
+          "Liderança",
+          "Folclore, Política",
+          "—"
+        ],
+        [
+          "Comprar Materiais",
+          "Mercantil",
+          "Comércio",
+          "—"
+        ],
+        [
+          "Construir Estradas",
+          "Região",
+          "Engenharia",
+          "—"
+        ],
+        [
+          "Construir Estrutura",
+          "Cívico",
+          "Conforme a estrutura",
+          "Conforme a estrutura"
+        ],
+        [
+          "Contratar Aventureiros",
+          "Liderança",
+          "Exploração",
+          "—"
+        ],
+        [
+          "Criar uma Obra-Prima",
+          "Liderança",
+          "—",
+          "Artes (T)"
+        ],
+        [
+          "Demolir",
+          "Cívico",
+          "Engenharia",
+          "—"
+        ],
+        [
+          "Descansar e Relaxar",
+          "Liderança",
+          "Artes, Comércio, Ecossistema, Erudição, Náutica",
+          "—"
+        ],
+        [
+          "Enviar Representante Diplomático",
+          "Liderança",
+          "—",
+          "Governança (T)"
+        ],
+        [
+          "Estabelecer Acordo Comercial",
+          "Liderança",
+          "Comércio, Náutica",
+          "Magia (M)"
+        ],
+        [
+          "Estabelecer Assentamento",
+          "Região",
+          "Engenharia, Erudição, Indústria, Política",
+          "—"
+        ],
+        [
+          "Estabelecer Local de Trabalho",
+          "Região",
+          "Engenharia",
+          "—"
+        ],
+        [
+          "Estabelecer Terra Agrícola",
+          "Região",
+          "Agricultura",
+          "—"
+        ],
+        [
+          "Fortificar Hexágono",
+          "Região",
+          "Defesa",
+          "—"
+        ],
+        [
+          "Infiltração",
+          "Liderança",
+          "Intriga",
+          "—"
+        ],
+        [
+          "Investimento de Capital",
+          "Liderança",
+          "Comércio",
+          "—"
+        ],
+        [
+          "Irrigação",
+          "Região",
+          "—",
+          "Engenharia (T)"
+        ],
+        [
+          "Juntar Gado",
+          "Liderança*",
+          "Ecossistema",
+          "—"
+        ],
+        [
+          "Juramento de Fidelidade",
+          "Liderança",
+          "—",
+          "Artes Bélicas (T), Governança (T), Intriga (T)"
+        ],
+        [
+          "Limpar Hexágono (Demolição/Assent.)",
+          "Região",
+          "Engenharia",
+          "—"
+        ],
+        [
+          "Limpar Hexágono (Encontros/Perigos)",
+          "Região",
+          "Exploração",
+          "—"
+        ],
+        [
+          "Manufaturar Luxos",
+          "Liderança",
+          "Artes",
+          "—"
+        ],
+        [
+          "Melhorar Estilo de Vida",
+          "Mercantil",
+          "Política",
+          "—"
+        ],
+        [
+          "Negociar Materiais",
+          "Mercantil",
+          "Indústria",
+          "—"
+        ],
+        [
+          "Negócios Clandestinos",
+          "Liderança",
+          "—",
+          "Intriga (T)"
+        ],
+        [
+          "Nova Liderança",
+          "Manutenção",
+          "Artes Bélicas, Governança, Intriga, Política",
+          "—"
+        ],
+        [
+          "Observar Costumes",
+          "Liderança",
+          "Folclore",
+          "—"
+        ],
+        [
+          "Pescar",
+          "Região",
+          "Náutica",
+          "—"
+        ],
+        [
+          "Prestar Cuidados",
+          "Liderança",
+          "Defesa",
+          "—"
+        ],
+        [
+          "Prognosticar",
+          "Liderança",
+          "—",
+          "Magia (T)"
+        ],
+        [
+          "Realocar Capital",
+          "Liderança",
+          "—",
+          "Indústria (T)"
+        ],
+        [
+          "Reconhecer Hexágono",
+          "Liderança",
+          "Ecossistema, Exploração",
+          "—"
+        ],
+        [
+          "Recrutar Exército (Básico)",
+          "Liderança",
+          "Artes Bélicas",
+          "—"
+        ],
+        [
+          "Recrutar Exército (Especializado)",
+          "Liderança",
+          "Governança",
+          "—"
+        ],
+        [
+          "Reivindicar Hexágono",
+          "Região",
+          "Ecossistema, Exploração, Intriga, Magia",
+          "—"
+        ],
+        [
+          "Reparar Reputação (Conflito)",
+          "Liderança",
+          "—",
+          "Intriga (T)"
+        ],
+        [
+          "Reparar Reputação (Corrupção)",
+          "Liderança",
+          "—",
+          "Artes (T)"
+        ],
+        [
+          "Reparar Reputação (Crime)",
+          "Liderança",
+          "—",
+          "Comércio (T)"
+        ],
+        [
+          "Reparar Reputação (Deterioração)",
+          "Liderança",
+          "—",
+          "Engenharia (T)"
+        ],
+        [
+          "Reprimir Desordem",
+          "Liderança",
+          "Artes, Artes Bélicas, Folclore, Intriga, Magia, Política",
+          "—"
+        ],
+        [
+          "Requisitar Auxílio Estrangeiro",
+          "Liderança",
+          "—",
+          "Governança (T)"
+        ],
+        [
+          "Retreinar",
+          "Liderança",
+          "Política / Perícia alvo",
+          "—"
+        ],
+        [
+          "Solução Abençoada",
+          "Fortuna",
+          "Folclore",
+          "—"
+        ],
+        [
+          "Solução Criativa",
+          "Fortuna",
+          "Erudição",
+          "—"
+        ],
+        [
+          "Solução Sobrenatural",
+          "Fortuna",
+          "Magia",
+          "—"
+        ],
+        [
+          "Utilizar Tesouro Nacional",
+          "Mercantil",
+          "Política",
+          "—"
+        ]
+      ],
+      "rodape": "* Listada com o traço Liderança no texto das regras (e como Região na ficha auxiliar). **(T)** = Treinado; **(M)** = Mestre.",
+      "linhaInicio": 4312,
+      "linhaFim": 4366
+    },
+    {
+      "id": "bonus-de-item-por-atividade",
+      "titulo": "Bônus de Item por Atividade de Reino",
+      "ancora": "bonus-de-item-por-atividade",
+      "colunas": [
+        "Atividade",
+        "Bônus de Item Disponíveis por Estrutura"
+      ],
+      "alinhamentos": [
+        "left",
+        "left"
+      ],
+      "linhas": [
+        [
+          "Abandonar Hexágono",
+          "—"
+        ],
+        [
+          "Acelerar Projeto",
+          "Escritório de Planejamento +1, Canteiro de Obras +1, Departamento de Planejamento +2"
+        ],
+        [
+          "Administrar Acordos Comerciais",
+          "Prefeitura +1, Castelo +2, Palácio +3"
+        ],
+        [
+          "Assumir o Controle",
+          "—"
+        ],
+        [
+          "Atenção Focada",
+          "—"
+        ],
+        [
+          "Coletar Impostos",
+          "Banco +1, Casa da Moeda +3"
+        ],
+        [
+          "Colher Plantações",
+          "Moinho +1"
+        ],
+        [
+          "Comemorar Feriado",
+          "Santuário +1, Casa de Festivais +1, Templo +1, Arena +2, Teatro +2, Catedral +3, Casa de Ópera +3"
+        ],
+        [
+          "Comprar Materiais",
+          "Loja Comercial +1"
+        ],
+        [
+          "Construir Estradas",
+          "Canteiro de Obras +1"
+        ],
+        [
+          "Construir Estrutura",
+          "Canteiro de Obras +1"
+        ],
+        [
+          "Contratar Aventureiros",
+          "Estalagem +1, Taverna Popular +1, Taverna Ostentosa +2, Taverna Sublime +3"
+        ],
+        [
+          "Criar uma Obra-Prima",
+          "Monumento +1, Casa de Ópera +3"
+        ],
+        [
+          "Demolir",
+          "Lixão +1, Laboratório de Alquimia +1"
+        ],
+        [
+          "Descansar e Relaxar (Artes)",
+          "Casa de Festivais +1, Museu +1, Teatro +2, Casa de Ópera +3"
+        ],
+        [
+          "Descansar e Relaxar (Comércio)",
+          "Taverna Popular +1, Taverna Ostentosa +2, Taverna Sublime +3"
+        ],
+        [
+          "Descansar e Relaxar (Ecossistema)",
+          "Parque +1, Viveiro +2"
+        ],
+        [
+          "Descansar e Relaxar (Erudição)",
+          "Biblioteca +1"
+        ],
+        [
+          "Descansar e Relaxar (Náutica)",
+          "Frotas Pesqueiras +1, Zona Portuária +1"
+        ],
+        [
+          "Enviar Representante Diplomático",
+          "Embaixada +1, Castelo +2, Palácio +3"
+        ],
+        [
+          "Estabelecer Acordo Comercial",
+          "Cervejaria +1, Estábulo +1, Mercado +1, Loja de Luxo +1, Zona Portuária +1 (Náutica)"
+        ],
+        [
+          "Estabelecer Assentamento",
+          "—"
+        ],
+        [
+          "Estabelecer Local de Trabalho (Acamp. Madeireiro)",
+          "Madeireira +1"
+        ],
+        [
+          "Estabelecer Local de Trabalho (Mina)",
+          "Fundição +1"
+        ],
+        [
+          "Estabelecer Local de Trabalho (Pedreira)",
+          "Cantaria +1"
+        ],
+        [
+          "Estabelecer Terra Agrícola",
+          "Celeiro +1"
+        ],
+        [
+          "Fortificar Hexágono",
+          "Guarnição +1"
+        ],
+        [
+          "Infiltração",
+          "Guilda de Ladrões +1"
+        ],
+        [
+          "Investimento de Capital",
+          "Banco +1, Casa da Moeda +3"
+        ],
+        [
+          "Irrigação",
+          "Canteiro de Obras +1"
+        ],
+        [
+          "Juntar Gado",
+          "Curral +1"
+        ],
+        [
+          "Juramento de Fidelidade",
+          "Castelo +2, Palácio +3"
+        ],
+        [
+          "Juramento de Fidelidade (Artes Bélicas)",
+          "Academia Militar +2"
+        ],
+        [
+          "Limpar Hexágono (Engenharia)",
+          "Forja +1"
+        ],
+        [
+          "Limpar Hexágono (Exploração)",
+          "Estalagem +1, Taverna Pé-Sujo +1"
+        ],
+        [
+          "Manufaturar Luxos",
+          "Artesão Especializado +1, Armazém Seguro +1"
+        ],
+        [
+          "Melhorar Estilo de Vida",
+          "Mansão +1, Vivenda Nobre +1"
+        ],
+        [
+          "Negociar Materiais",
+          "Forja +1, Curtume +1"
+        ],
+        [
+          "Negócios Clandestinos",
+          "Mercado Ilícito +1, Rede de Esgoto +1"
+        ],
+        [
+          "Nova Liderança",
+          "Castelo +2, Palácio +3"
+        ],
+        [
+          "Observar Costumes",
+          "Bosque Sagrado +1, Templo +1, Catedral +3"
+        ],
+        [
+          "Pescar",
+          "Cais +1, Frotas Pesqueiras +1, Zona Portuária +1"
+        ],
+        [
+          "Prestar Cuidados",
+          "Herbalista +1, Templo +1, Hospital +1, Catedral +3"
+        ],
+        [
+          "Prognosticar",
+          "Empório de Curiosidades +1, Loja de Magia +1, Loja Ocultista +2"
+        ],
+        [
+          "Realocar Capital",
+          "Castelo +2, Palácio +3"
+        ],
+        [
+          "Reconhecer Hexágono",
+          "Taverna Popular +1, Taverna Ostentosa +2, Taverna Sublime +3"
+        ],
+        [
+          "Recrutar Exército",
+          "Quartel +1, Castelo +2, Palácio +3"
+        ],
+        [
+          "Reivindicar Hexágono",
+          "—"
+        ],
+        [
+          "Reparar Reputação (Conflito)",
+          "Escritório de Publicidade +1, Departamento de Informação +2, Taverna Sublime +3"
+        ],
+        [
+          "Reparar Reputação (Corrupção)",
+          "Praça Central +1, Fórum Público +2, Catedral +3"
+        ],
+        [
+          "Reparar Reputação (Crime)",
+          "Guarda da Vila +1, Guarda da Cidade +2, Casa da Moeda +3"
+        ],
+        [
+          "Reparar Reputação (Deterioração)",
+          "Escritório de Planejamento +1, Canteiro de Obras +1, Departamento de Planejamento +2"
+        ],
+        [
+          "Reprimir Desordem (Qualquer)",
+          "Hospital +1"
+        ],
+        [
+          "Reprimir Desordem (Artes)",
+          "Casa de Festivais +1"
+        ],
+        [
+          "Reprimir Desordem (Artes Bélicas)",
+          "Arena +2"
+        ],
+        [
+          "Reprimir Desordem (Folclore)",
+          "Bosque Sagrado +1"
+        ],
+        [
+          "Reprimir Desordem (Intriga)",
+          "Prisão +1"
+        ],
+        [
+          "Reprimir Desordem (Magia)",
+          "Torre do Arcanista +1"
+        ],
+        [
+          "Reprimir Desordem (Política)",
+          "Vivenda Nobre +1"
+        ],
+        [
+          "Requisitar Auxílio Estrangeiro",
+          "Embaixada +1"
+        ],
+        [
+          "Retreinar",
+          "Prefeitura +1, Castelo +2, Palácio +3"
+        ],
+        [
+          "Solução Abençoada",
+          "Bosque Sagrado +1, Templo +1, Catedral +3"
+        ],
+        [
+          "Solução Criativa",
+          "Biblioteca +1, Academia +2, Universidade +3"
+        ],
+        [
+          "Solução Sobrenatural",
+          "Torre do Arcanista +1, Empório de Curiosidades +1, Loja de Magia +1, Loja Ocultista +2"
+        ],
+        [
+          "Utilizar Tesouro Nacional",
+          "Banco +1"
+        ]
+      ],
+      "rodape": "* Além destas atividades, **Salão de Guilda** concede +1 em testes de Economia ligados ao seu foco comercial, e **Torre de Vigia** concede +1 em testes para resolver eventos que afetam o assentamento.",
+      "linhaInicio": 4376,
+      "linhaFim": 4442
+    },
+    {
+      "id": "estruturas-por-pericia-1",
+      "titulo": "Requisitos de Estruturas do V&K por Perícia (Parte 1)",
+      "ancora": "estruturas-por-pericia-1",
+      "colunas": [
+        "Perícia",
+        "Estrutura",
+        "Nível",
+        "Graduação",
+        "CD"
+      ],
+      "alinhamentos": [
+        "left",
+        "left",
+        "center",
+        "center",
+        "center"
+      ],
+      "linhas": [
+        [
+          "Agricultura",
+          "Cervejaria",
+          "1",
+          "Destreinado",
+          "15"
+        ],
+        [
+          "Agricultura",
+          "Celeiro",
+          "1",
+          "Treinado",
+          "15"
+        ],
+        [
+          "Artes",
+          "Casa de Festivais",
+          "3",
+          "Destreinado",
+          "18"
+        ],
+        [
+          "Artes",
+          "Monumento",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Artes",
+          "Praça Central",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Artes",
+          "Fórum Público",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Artes",
+          "Teatro",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Artes",
+          "Casa de Ópera",
+          "15",
+          "Mestre",
+          "34"
+        ],
+        [
+          "Artes Bélicas",
+          "Guarnição",
+          "5",
+          "Treinado",
+          "20"
+        ],
+        [
+          "Artes Bélicas",
+          "Arena",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Artes Bélicas",
+          "Academia Militar",
+          "12",
+          "Especialista",
+          "30"
+        ],
+        [
+          "Comércio",
+          "Estalagem",
+          "1",
+          "Destreinado",
+          "15"
+        ],
+        [
+          "Comércio",
+          "Loja",
+          "1",
+          "Destreinado",
+          "15"
+        ],
+        [
+          "Comércio",
+          "Taverna Pé-Sujo",
+          "1",
+          "Treinado",
+          "15"
+        ],
+        [
+          "Comércio",
+          "Guarda da Vila",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Comércio",
+          "Loja Comercial",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Comércio",
+          "Taverna Popular",
+          "3",
+          "Especialista",
+          "18"
+        ],
+        [
+          "Comércio",
+          "Mercado",
+          "4",
+          "Treinado",
+          "19"
+        ],
+        [
+          "Comércio",
+          "Artesão Especializado",
+          "4",
+          "Especialista",
+          "19"
+        ],
+        [
+          "Comércio",
+          "Banco",
+          "5",
+          "Treinado",
+          "20"
+        ],
+        [
+          "Comércio",
+          "Salão de Guilda",
+          "5",
+          "Especialista",
+          "20"
+        ],
+        [
+          "Comércio",
+          "Loja de Luxo",
+          "8",
+          "Especialista",
+          "24"
+        ],
+        [
+          "Comércio",
+          "Guarda da Cidade",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Comércio",
+          "Taverna Ostentosa",
+          "9",
+          "Mestre",
+          "26"
+        ],
+        [
+          "Comércio",
+          "Casa da Moeda",
+          "15",
+          "Mestre",
+          "34"
+        ],
+        [
+          "Comércio",
+          "Taverna Sublime",
+          "15",
+          "Mestre",
+          "34"
+        ],
+        [
+          "Defesa",
+          "Muralha de Madeira",
+          "1",
+          "Destreinado",
+          "15"
+        ],
+        [
+          "Defesa",
+          "Prefeitura (DEF)",
+          "2",
+          "Treinado",
+          "16"
+        ],
+        [
+          "Defesa",
+          "Prisão",
+          "2",
+          "Destreinado",
+          "16"
+        ],
+        [
+          "Defesa",
+          "Quartel",
+          "3",
+          "Destreinado",
+          "16"
+        ],
+        [
+          "Defesa",
+          "Torre de Vigia",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Defesa",
+          "Torreão",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Defesa",
+          "Muralha de Pedra",
+          "5",
+          "Treinado",
+          "20"
+        ],
+        [
+          "Defesa",
+          "Castelo (DEF)",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Defesa",
+          "Hospital",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Defesa",
+          "Palácio (DEF)",
+          "15",
+          "Mestre",
+          "34"
+        ],
+        [
+          "Ecossistema",
+          "Herbalista",
+          "1",
+          "Destreinado",
+          "15"
+        ],
+        [
+          "Ecossistema",
+          "Parque",
+          "3",
+          "Destreinado",
+          "18"
+        ],
+        [
+          "Ecossistema",
+          "Estábulo",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Ecossistema",
+          "Bosque Sagrado",
+          "5",
+          "Treinado",
+          "20"
+        ],
+        [
+          "Ecossistema",
+          "Viveiro",
+          "12",
+          "Especialista",
+          "30"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 4452,
+      "linhaFim": 4494
+    },
+    {
+      "id": "estruturas-por-pericia-2",
+      "titulo": "Requisitos de Estruturas do V&K por Perícia (Parte 2)",
+      "ancora": "estruturas-por-pericia-2",
+      "colunas": [
+        "Perícia",
+        "Estrutura",
+        "Nível",
+        "Graduação",
+        "CD"
+      ],
+      "alinhamentos": [
+        "left",
+        "left",
+        "center",
+        "center",
+        "center"
+      ],
+      "linhas": [
+        [
+          "Engenharia",
+          "Ponte",
+          "2",
+          "Destreinado",
+          "16"
+        ],
+        [
+          "Engenharia",
+          "Escritório de Planejamento",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Engenharia",
+          "Rede de Esgoto",
+          "7",
+          "Especialista",
+          "23"
+        ],
+        [
+          "Engenharia",
+          "Departamento de Planejamento",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Engenharia",
+          "Canteiro de Obras",
+          "10",
+          "Destreinado",
+          "27"
+        ],
+        [
+          "Erudição",
+          "Biblioteca",
+          "2",
+          "Treinado",
+          "16"
+        ],
+        [
+          "Erudição",
+          "Academia",
+          "10",
+          "Especialista",
+          "27"
+        ],
+        [
+          "Erudição",
+          "Universidade",
+          "15",
+          "Mestre",
+          "34"
+        ],
+        [
+          "Exploração",
+          "Museu",
+          "5",
+          "Treinado",
+          "20"
+        ],
+        [
+          "Folclore",
+          "Cemitério",
+          "1",
+          "Destreinado",
+          "15"
+        ],
+        [
+          "Folclore",
+          "Santuário",
+          "1",
+          "Treinado",
+          "15"
+        ],
+        [
+          "Folclore",
+          "Templo",
+          "5",
+          "Especialista",
+          "20"
+        ],
+        [
+          "Folclore",
+          "Catedral",
+          "15",
+          "Mestre",
+          "34"
+        ],
+        [
+          "Governança",
+          "Prefeitura (GOV)",
+          "2",
+          "Treinado",
+          "16"
+        ],
+        [
+          "Governança",
+          "Castelo (GOV)",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Governança",
+          "Palácio (GOV)",
+          "15",
+          "Mestre",
+          "34"
+        ],
+        [
+          "Indústria",
+          "Conjunto Habitacional",
+          "0",
+          "Destreinado",
+          "14"
+        ],
+        [
+          "Indústria",
+          "Casas",
+          "1",
+          "Destreinado",
+          "15"
+        ],
+        [
+          "Indústria",
+          "Lixão",
+          "2",
+          "Destreinado",
+          "16"
+        ],
+        [
+          "Indústria",
+          "Moinho",
+          "2",
+          "Treinado",
+          "16"
+        ],
+        [
+          "Indústria",
+          "Orfanato",
+          "2",
+          "Destreinado",
+          "16"
+        ],
+        [
+          "Indústria",
+          "Prefeitura (IND)",
+          "2",
+          "Treinado",
+          "16"
+        ],
+        [
+          "Indústria",
+          "Curral",
+          "3",
+          "Destreinado",
+          "18"
+        ],
+        [
+          "Indústria",
+          "Laboratório de Alquimia",
+          "3",
+          "Treinado",
+          "16"
+        ],
+        [
+          "Indústria",
+          "Cantaria",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Indústria",
+          "Curtume",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Indústria",
+          "Forja",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Indústria",
+          "Fundição",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Indústria",
+          "Madeireira",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Indústria",
+          "Ruas Pavimentadas",
+          "4",
+          "Treinado",
+          "19"
+        ],
+        [
+          "Indústria",
+          "Mansão",
+          "5",
+          "Treinado",
+          "20"
+        ],
+        [
+          "Indústria",
+          "Armazém Seguro",
+          "6",
+          "Especialista",
+          "22"
+        ],
+        [
+          "Indústria",
+          "Castelo (IND)",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Indústria",
+          "Palácio (IND)",
+          "15",
+          "Mestre",
+          "34"
+        ],
+        [
+          "Intriga",
+          "Escritório de Publicidade",
+          "3",
+          "Treinado",
+          "18"
+        ],
+        [
+          "Intriga",
+          "Guilda de Ladrões",
+          "5",
+          "Treinado",
+          "20"
+        ],
+        [
+          "Intriga",
+          "Mercado Ilícito",
+          "6",
+          "Treinado",
+          "22"
+        ],
+        [
+          "Intriga",
+          "Departamento de Informação",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Magia",
+          "Prefeitura (MAG)",
+          "2",
+          "Treinado",
+          "16"
+        ],
+        [
+          "Magia",
+          "Empório de Curiosidades",
+          "5",
+          "Treinado",
+          "20"
+        ],
+        [
+          "Magia",
+          "Postes de Luz Mágica",
+          "5",
+          "Especialista",
+          "20"
+        ],
+        [
+          "Magia",
+          "Torre do Arcanista",
+          "5",
+          "Treinado",
+          "20"
+        ],
+        [
+          "Magia",
+          "Loja de Magia",
+          "8",
+          "Especialista",
+          "24"
+        ],
+        [
+          "Magia",
+          "Castelo (MAG)",
+          "9",
+          "Especialista",
+          "26"
+        ],
+        [
+          "Magia",
+          "Loja Ocultista",
+          "13",
+          "Mestre",
+          "32"
+        ],
+        [
+          "Magia",
+          "Palácio (MAG)",
+          "15",
+          "Mestre",
+          "34"
+        ],
+        [
+          "Náutica",
+          "Cais",
+          "3",
+          "Destreinado",
+          "18"
+        ],
+        [
+          "Náutica",
+          "Frotas Pesqueiras",
+          "5",
+          "Treinado",
+          "20"
+        ],
+        [
+          "Náutica",
+          "Zona Portuária",
+          "8",
+          "Especialista",
+          "24"
+        ],
+        [
+          "Política",
+          "Embaixada",
+          "8",
+          "Destreinado",
+          "24"
+        ],
+        [
+          "Política",
+          "Vivenda Nobre",
+          "9",
+          "Especialista",
+          "19"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 4499,
+      "linhaFim": 4551
+    },
+    {
+      "id": "estruturas-niveis-0-4",
+      "titulo": "Requisitos de Construção de Estruturas (Níveis 0–4)",
+      "ancora": "estruturas-niveis-0-4",
+      "colunas": [
+        "Estrutura",
+        "Nível",
+        "Teste de Construção"
+      ],
+      "alinhamentos": [
+        "left",
+        "center",
+        "left"
+      ],
+      "linhas": [
+        [
+          "Detrito",
+          "—",
+          "—"
+        ],
+        [
+          "Conjunto Habitacional",
+          "0",
+          "Indústria CD 14 (D)"
+        ],
+        [
+          "Casas",
+          "1",
+          "Indústria CD 15 (D)"
+        ],
+        [
+          "Celeiro",
+          "1",
+          "Agricultura CD 15 (T)"
+        ],
+        [
+          "Cemitério",
+          "1",
+          "Folclore CD 15 (D)"
+        ],
+        [
+          "Cervejaria",
+          "1",
+          "Agricultura CD 15 (D)"
+        ],
+        [
+          "Estalagem",
+          "1",
+          "Comércio CD 15 (D)"
+        ],
+        [
+          "Herbalista",
+          "1",
+          "Ecossistema CD 15 (D)"
+        ],
+        [
+          "Loja",
+          "1",
+          "Comércio CD 15 (D)"
+        ],
+        [
+          "Muralha de Madeira",
+          "1",
+          "Defesa CD 15 (D)"
+        ],
+        [
+          "Santuário",
+          "1",
+          "Folclore CD 15 (T)"
+        ],
+        [
+          "Taverna Pé-Sujo",
+          "1",
+          "Comércio CD 15 (T)"
+        ],
+        [
+          "Biblioteca",
+          "2",
+          "Erudição CD 16 (T)"
+        ],
+        [
+          "Lixão",
+          "2",
+          "Indústria CD 16 (D)"
+        ],
+        [
+          "Moinho",
+          "2",
+          "Indústria CD 16 (T)"
+        ],
+        [
+          "Orfanato",
+          "2",
+          "Indústria CD 16 (D)"
+        ],
+        [
+          "Ponte",
+          "2",
+          "Engenharia CD 16 (D)"
+        ],
+        [
+          "Prefeitura",
+          "2",
+          "Defesa, Governança, Indústria ou Magia CD 16 (T)"
+        ],
+        [
+          "Prisão",
+          "2",
+          "Defesa CD 16 (D)"
+        ],
+        [
+          "Cais",
+          "3",
+          "Náutica CD 18 (D)"
+        ],
+        [
+          "Cantaria",
+          "3",
+          "Indústria CD 18 (T)"
+        ],
+        [
+          "Casa de Festivais",
+          "3",
+          "Artes CD 18 (D)"
+        ],
+        [
+          "Curral",
+          "3",
+          "Indústria CD 18 (D)"
+        ],
+        [
+          "Curtume",
+          "3",
+          "Indústria CD 18 (T)"
+        ],
+        [
+          "Escritório de Planejamento",
+          "3",
+          "Engenharia CD 18 (T)"
+        ],
+        [
+          "Escritório de Publicidade",
+          "3",
+          "Intriga CD 18 (T)"
+        ],
+        [
+          "Estábulo",
+          "3",
+          "Ecossistema CD 18 (T)"
+        ],
+        [
+          "Forja",
+          "3",
+          "Indústria CD 18 (T)"
+        ],
+        [
+          "Fundição",
+          "3",
+          "Indústria CD 18 (T)"
+        ],
+        [
+          "Guarda da Vila",
+          "3",
+          "Comércio CD 18 (T)"
+        ],
+        [
+          "Laboratório de Alquimia",
+          "3",
+          "Indústria CD 16 (T)"
+        ],
+        [
+          "Loja Comercial",
+          "3",
+          "Comércio CD 18 (T)"
+        ],
+        [
+          "Madeireira",
+          "3",
+          "Indústria CD 18 (T)"
+        ],
+        [
+          "Monumento",
+          "3",
+          "Artes CD 18 (T)"
+        ],
+        [
+          "Parque",
+          "3",
+          "Ecossistema CD 18 (D)"
+        ],
+        [
+          "Praça Central",
+          "3",
+          "Artes CD 18 (T)"
+        ],
+        [
+          "Quartel",
+          "3",
+          "Defesa CD 16 (D)"
+        ],
+        [
+          "Taverna Popular",
+          "3",
+          "Comércio CD 18 (E)"
+        ],
+        [
+          "Torre de Vigia",
+          "3",
+          "Defesa CD 18 (T)"
+        ],
+        [
+          "Torreão",
+          "3",
+          "Defesa CD 18 (T)"
+        ],
+        [
+          "Artesão Especializado",
+          "4",
+          "Comércio CD 19 (E)"
+        ],
+        [
+          "Mercado",
+          "4",
+          "Comércio CD 19 (T)"
+        ],
+        [
+          "Ruas Pavimentadas",
+          "4",
+          "Indústria CD 19 (T)"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 4560,
+      "linhaFim": 4604
+    },
+    {
+      "id": "estruturas-niveis-5-15",
+      "titulo": "Requisitos de Construção de Estruturas (Níveis 5–15)",
+      "ancora": "estruturas-niveis-5-15",
+      "colunas": [
+        "Estrutura",
+        "Nível",
+        "Teste de Construção"
+      ],
+      "alinhamentos": [
+        "left",
+        "center",
+        "left"
+      ],
+      "linhas": [
+        [
+          "Banco",
+          "5",
+          "Comércio CD 20 (T)"
+        ],
+        [
+          "Bosque Sagrado",
+          "5",
+          "Ecossistema CD 20 (T)"
+        ],
+        [
+          "Empório de Curiosidades",
+          "5",
+          "Magia CD 20 (T)"
+        ],
+        [
+          "Frotas Pesqueiras",
+          "5",
+          "Náutica CD 20 (T)"
+        ],
+        [
+          "Guarnição",
+          "5",
+          "Artes Bélicas CD 20 (T)"
+        ],
+        [
+          "Guilda de Ladrões",
+          "5",
+          "Intriga CD 20 (T)"
+        ],
+        [
+          "Mansão",
+          "5",
+          "Indústria CD 20 (T)"
+        ],
+        [
+          "Muralha de Pedra",
+          "5",
+          "Defesa CD 20 (T)"
+        ],
+        [
+          "Museu",
+          "5",
+          "Exploração CD 20 (T)"
+        ],
+        [
+          "Postes de Luz Mágica",
+          "5",
+          "Magia CD 20 (E)"
+        ],
+        [
+          "Salão de Guilda",
+          "5",
+          "Comércio CD 20 (E)"
+        ],
+        [
+          "Templo",
+          "5",
+          "Folclore CD 20 (E)"
+        ],
+        [
+          "Torre do Arcanista",
+          "5",
+          "Magia CD 20 (T)"
+        ],
+        [
+          "Armazém Seguro",
+          "6",
+          "Indústria CD 22 (E)"
+        ],
+        [
+          "Mercado Ilícito",
+          "6",
+          "Intriga CD 22 (T)"
+        ],
+        [
+          "Rede de Esgoto",
+          "7",
+          "Engenharia CD 23 (E)"
+        ],
+        [
+          "Embaixada",
+          "8",
+          "Política CD 24 (D)"
+        ],
+        [
+          "Loja de Luxo",
+          "8",
+          "Comércio CD 24 (E)"
+        ],
+        [
+          "Loja de Magia",
+          "8",
+          "Magia CD 24 (E)"
+        ],
+        [
+          "Zona Portuária",
+          "8",
+          "Náutica CD 24 (E)"
+        ],
+        [
+          "Arena",
+          "9",
+          "Artes Bélicas CD 26 (E)"
+        ],
+        [
+          "Castelo",
+          "9",
+          "Defesa, Governança, Indústria ou Magia CD 26 (E)"
+        ],
+        [
+          "Departamento de Informação",
+          "9",
+          "Intriga CD 26 (E)"
+        ],
+        [
+          "Departamento de Planejamento",
+          "9",
+          "Engenharia CD 26 (E)"
+        ],
+        [
+          "Fórum Público",
+          "9",
+          "Artes CD 26 (E)"
+        ],
+        [
+          "Guarda da Cidade",
+          "9",
+          "Comércio CD 26 (E)"
+        ],
+        [
+          "Hospital",
+          "9",
+          "Defesa CD 26 (E)"
+        ],
+        [
+          "Taverna Ostentosa",
+          "9",
+          "Comércio CD 26 (M)"
+        ],
+        [
+          "Teatro",
+          "9",
+          "Artes CD 26 (E)"
+        ],
+        [
+          "Vivenda Nobre",
+          "9",
+          "Política CD 19 (E)"
+        ],
+        [
+          "Academia",
+          "10",
+          "Erudição CD 27 (E)"
+        ],
+        [
+          "Canteiro de Obras",
+          "10",
+          "Engenharia CD 27 (D)"
+        ],
+        [
+          "Academia Militar",
+          "12",
+          "Artes Bélicas CD 30 (E)"
+        ],
+        [
+          "Viveiro",
+          "12",
+          "Ecossistema CD 30 (E)"
+        ],
+        [
+          "Loja Ocultista",
+          "13",
+          "Magia CD 32 (M)"
+        ],
+        [
+          "Casa da Moeda",
+          "15",
+          "Comércio CD 34 (M)"
+        ],
+        [
+          "Casa de Ópera",
+          "15",
+          "Artes CD 34 (M)"
+        ],
+        [
+          "Catedral",
+          "15",
+          "Folclore CD 34 (M)"
+        ],
+        [
+          "Palácio",
+          "15",
+          "Defesa, Governança, Indústria ou Magia CD 34 (M)"
+        ],
+        [
+          "Taverna Sublime",
+          "15",
+          "Comércio CD 34 (M)"
+        ],
+        [
+          "Universidade",
+          "15",
+          "Erudição CD 34 (M)"
+        ]
+      ],
+      "rodape": "* **(D)** = Destreinado; **(T)** = Treinado; **(E)** = Especialista; **(M)** = Mestre.",
+      "linhaInicio": 4609,
+      "linhaFim": 4651
+    },
+    {
+      "id": "modificadores-de-nivel-para-compra-de-itens",
+      "titulo": "Modificadores de Nível de Assentamento por Categoria de Item",
+      "ancora": "modificadores-de-nivel-para-compra-de-itens",
+      "colunas": [
+        "Categoria de Item",
+        "Sem Loja ou Mercado",
+        "Cumulativos (Mercado Ilícito / Zona Portuária)",
+        "Bônus Não Cumulativos (Estruturas)",
+        "Máximo*"
+      ],
+      "alinhamentos": [
+        "left",
+        "center",
+        "center",
+        "left",
+        "center"
+      ],
+      "linhas": [
+        [
+          "Mundanos Comuns",
+          "-2",
+          "+1 cada",
+          "Mercado (+1)",
+          "+3"
+        ],
+        [
+          "Mundanos Consumíveis Comuns",
+          "-2",
+          "+1 cada",
+          "Mercado (+2)",
+          "+4"
+        ],
+        [
+          "Armaduras, Escudos e Armas Comuns",
+          "-2",
+          "+1 cada",
+          "Forja (+1)",
+          "+3"
+        ],
+        [
+          "Alquímicos Comuns",
+          "-2",
+          "+1 cada",
+          "Laboratório de Alquimia (+1)",
+          "+3"
+        ],
+        [
+          "Alquímicos Consumíveis Comuns",
+          "-2",
+          "+1 cada",
+          "Laboratório de Alquimia (+2)",
+          "+4"
+        ],
+        [
+          "Poções de Cura Consumíveis Comuns",
+          "-2",
+          "+1 cada",
+          "Herbalista (+2)",
+          "+4"
+        ],
+        [
+          "Cura Divina (Comuns)",
+          "-2",
+          "+1 cada",
+          "Santuário (+1), Templo/Catedral (+1), Loja de Magia/Ocultista (+1)",
+          "+3"
+        ],
+        [
+          "Cura Divina Consumíveis (Comuns)",
+          "-2",
+          "+1 cada",
+          "Santuário (+2), Templo/Catedral (+2)",
+          "+4"
+        ],
+        [
+          "Arcanos (Comuns)",
+          "-2",
+          "+1 cada",
+          "Torre do Arcanista (+1), Loja de Magia/Ocultista (+1)",
+          "+3"
+        ],
+        [
+          "Arcanos Consumíveis (Comuns)",
+          "-2",
+          "+1 cada",
+          "Torre do Arcanista (+2)",
+          "+4"
+        ],
+        [
+          "Divinos (Comuns)",
+          "-2",
+          "+1 cada",
+          "Templo/Catedral (+1), Loja de Magia/Ocultista (+1)",
+          "+3"
+        ],
+        [
+          "Divinos Consumíveis (Comuns)",
+          "-2",
+          "+1 cada",
+          "Templo/Catedral (+2)",
+          "+4"
+        ],
+        [
+          "Ocultistas (Comuns)",
+          "-2",
+          "+1 cada",
+          "Empório de Curiosidades (+1), Loja de Magia/Ocultista (+1)",
+          "+3"
+        ],
+        [
+          "Ocultistas Consumíveis e Talismãs (Comuns)",
+          "-2",
+          "+1 cada",
+          "Empório de Curiosidades (+2)",
+          "+4"
+        ],
+        [
+          "Primais (Comuns)",
+          "-2",
+          "+1 cada",
+          "Bosque Sagrado (+1), Loja de Magia/Ocultista (+1)",
+          "+3"
+        ],
+        [
+          "Primais Consumíveis (Comuns)",
+          "-2",
+          "+1 cada",
+          "Bosque Sagrado (+2)",
+          "+4"
+        ],
+        [
+          "Outros Itens Mágicos Não Classificados",
+          "-2",
+          "+1 cada",
+          "Loja de Magia ou Loja Ocultista (+1)",
+          "+3"
+        ],
+        [
+          "Outros Itens Mágicos Consumíveis",
+          "-2",
+          "+1 cada",
+          "Loja de Magia ou Loja Ocultista (+1)",
+          "+3"
+        ],
+        [
+          "Incomuns e Raros",
+          "-2",
+          "+1 cada",
+          "Loja de Luxo (+1)",
+          "+3"
+        ]
+      ],
+      "rodape": "* Máximo obtido apenas por estruturas (sem contar o talento Qualidade de Vida).",
+      "linhaInicio": 4663,
+      "linhaFim": 4683
+    },
+    {
+      "id": "cd-de-controle-e-tesouro",
+      "titulo": "CD de Controle e Tesouro por Nível",
+      "ancora": "cd-de-controle-e-tesouro",
+      "colunas": [
+        "Nível do Reino",
+        "CD de Controle",
+        "Tesouro (po)*"
+      ],
+      "alinhamentos": [
+        "center",
+        "center",
+        "center"
+      ],
+      "linhas": [
+        [
+          "1",
+          "14",
+          "10"
+        ],
+        [
+          "2",
+          "15",
+          "18"
+        ],
+        [
+          "3",
+          "16",
+          "30"
+        ],
+        [
+          "4",
+          "18",
+          "50"
+        ],
+        [
+          "5",
+          "20",
+          "80"
+        ],
+        [
+          "6",
+          "22",
+          "125"
+        ],
+        [
+          "7",
+          "23",
+          "180"
+        ],
+        [
+          "8",
+          "24",
+          "250"
+        ],
+        [
+          "9",
+          "26",
+          "350"
+        ],
+        [
+          "10",
+          "27",
+          "500"
+        ],
+        [
+          "11",
+          "28",
+          "700"
+        ],
+        [
+          "12",
+          "30",
+          "1.000"
+        ],
+        [
+          "13",
+          "31",
+          "1.500"
+        ],
+        [
+          "14",
+          "32",
+          "2.250"
+        ],
+        [
+          "15",
+          "34",
+          "3.250"
+        ],
+        [
+          "16",
+          "35",
+          "5.000"
+        ],
+        [
+          "17",
+          "36",
+          "7.500"
+        ],
+        [
+          "18",
+          "38",
+          "12.000"
+        ],
+        [
+          "19",
+          "39",
+          "20.000"
+        ],
+        [
+          "20",
+          "40",
+          "30.000"
+        ]
+      ],
+      "rodape": "* Usado em Utilizar Tesouro Nacional e Investimento de Capital (*Pathfinder Livro do Mestre*, p. 59).",
+      "linhaInicio": 4693,
+      "linhaFim": 4714
+    },
+    {
+      "id": "bonus-de-proficiencia-remasterizado",
+      "titulo": "Bônus de Proficiência Remasterizado",
+      "ancora": "bonus-de-proficiencia-remasterizado",
+      "colunas": [
+        "Graduação de Proficiência",
+        "Bônus de Proficiência"
+      ],
+      "alinhamentos": [
+        "left",
+        "center"
+      ],
+      "linhas": [
+        [
+          "Destreinado (Nível 1)",
+          "+0"
+        ],
+        [
+          "Destreinado (Níveis 2–6)",
+          "½ nível do reino"
+        ],
+        [
+          "Destreinado (Nível 7+)",
+          "nível do reino"
+        ],
+        [
+          "Treinado",
+          "nível do reino + 2"
+        ],
+        [
+          "Especialista",
+          "nível do reino + 4"
+        ],
+        [
+          "Mestre",
+          "nível do reino + 6"
+        ],
+        [
+          "Lendário",
+          "nível do reino + 8"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 4718,
+      "linhaFim": 4726
+    },
+    {
+      "id": "recompensas-de-xp-rapidas",
+      "titulo": "Recompensas de XP Rápidas",
+      "ancora": "recompensas-de-xp-rapidas",
+      "colunas": [
+        "Fonte de XP",
+        "Condição / Valor",
+        "XP"
+      ],
+      "alinhamentos": [
+        "left",
+        "left",
+        "center"
+      ],
+      "linhas": [
+        [
+          "Reivindicar Hexágono",
+          "Tamanho 1–9",
+          "100 cada"
+        ],
+        [
+          "Reivindicar Hexágono",
+          "Tamanho 10–24",
+          "50 cada"
+        ],
+        [
+          "Reivindicar Hexágono",
+          "Tamanho 25–49",
+          "25 cada"
+        ],
+        [
+          "Reivindicar Hexágono",
+          "Tamanho 50–99",
+          "10 cada"
+        ],
+        [
+          "Reivindicar Hexágono",
+          "Tamanho 100+",
+          "5 cada"
+        ],
+        [
+          "Melhoria de Terreno",
+          "Terra Agrícola",
+          "10"
+        ],
+        [
+          "Melhoria de Terreno",
+          "Local de Trabalho",
+          "10"
+        ],
+        [
+          "Melhoria de Terreno",
+          "Estradas",
+          "5"
+        ],
+        [
+          "Fortuna Não Utilizada",
+          "Solução Criativa",
+          "10"
+        ],
+        [
+          "Fortuna Não Utilizada",
+          "Solução Abençoada",
+          "10"
+        ],
+        [
+          "Fortuna Não Utilizada",
+          "Solução Sobrenatural",
+          "10"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 4731,
+      "linhaFim": 4743
+    },
+    {
+      "id": "xp-por-estrutura",
+      "titulo": "Recompensa de XP por Estrutura",
+      "ancora": "xp-por-estrutura",
+      "colunas": [
+        "Custo em PR",
+        "XP",
+        "Custo em PR",
+        "XP"
+      ],
+      "alinhamentos": [
+        "center",
+        "center",
+        "center",
+        "center"
+      ],
+      "linhas": [
+        [
+          "1–9",
+          "5",
+          "60–69",
+          "35"
+        ],
+        [
+          "10–19",
+          "10",
+          "70–79",
+          "40"
+        ],
+        [
+          "20–29",
+          "15",
+          "80–89",
+          "45"
+        ],
+        [
+          "30–39",
+          "20",
+          "90–99",
+          "50"
+        ],
+        [
+          "40–49",
+          "25",
+          "100–109",
+          "55"
+        ],
+        [
+          "50–59",
+          "30",
+          "—",
+          "—"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 4746,
+      "linhaFim": 4753
+    },
+    {
+      "id": "xp-por-evento",
+      "titulo": "Recompensa de XP por Evento",
+      "ancora": "xp-por-evento",
+      "colunas": [
+        "Dificuldade do Evento",
+        "Recompensa de XP"
+      ],
+      "alinhamentos": [
+        "left",
+        "center"
+      ],
+      "linhas": [
+        [
+          "Nível do Reino - 4",
+          "10"
+        ],
+        [
+          "Nível do Reino - 3",
+          "15"
+        ],
+        [
+          "Nível do Reino - 2",
+          "20"
+        ],
+        [
+          "Nível do Reino - 1",
+          "30"
+        ],
+        [
+          "Nível do Reino",
+          "40"
+        ],
+        [
+          "Nível do Reino + 1",
+          "60"
+        ],
+        [
+          "Nível do Reino + 2",
+          "80"
+        ],
+        [
+          "Nível do Reino + 3",
+          "120"
+        ],
+        [
+          "Nível do Reino + 4",
+          "160"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 4756,
+      "linhaFim": 4766
+    },
+    {
+      "id": "conversao-de-pr-excedente",
+      "titulo": "Conversão de PR Excedente para XP",
+      "ancora": "conversao-de-pr-excedente",
+      "colunas": [
+        "Nível do Reino",
+        "Taxa de Conversão (PR → XP)"
+      ],
+      "alinhamentos": [
+        "center",
+        "center"
+      ],
+      "linhas": [
+        [
+          "1–4",
+          "10"
+        ],
+        [
+          "5–8",
+          "7"
+        ],
+        [
+          "9–12",
+          "5"
+        ],
+        [
+          "13–16",
+          "2"
+        ],
+        [
+          "17+",
+          "1"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 4769,
+      "linhaFim": 4775
+    },
+    {
+      "id": "resumo-de-tamanho-do-reino",
+      "titulo": "Resumo de Tamanho do Reino",
+      "ancora": "resumo-de-tamanho-do-reino",
+      "colunas": [
+        "Hexágonos",
+        "Tipo de Nação",
+        "Dado de Recursos",
+        "Modificador de CD de Controle",
+        "Armazenamento de Material"
+      ],
+      "alinhamentos": [
+        "center",
+        "left",
+        "center",
+        "center",
+        "center"
+      ],
+      "linhas": [
+        [
+          "1–9",
+          "Território",
+          "d4",
+          "+0",
+          "4"
+        ],
+        [
+          "10–24",
+          "Província",
+          "d6",
+          "+1",
+          "8"
+        ],
+        [
+          "25–49",
+          "Estado",
+          "d8",
+          "+2",
+          "12"
+        ],
+        [
+          "50–99",
+          "País",
+          "d10",
+          "+3",
+          "16"
+        ],
+        [
+          "100+",
+          "Domínio",
+          "d12",
+          "+4",
+          "20"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 4780,
+      "linhaFim": 4786
+    },
+    {
+      "id": "resumo-de-pr-maximo-de-construcao",
+      "titulo": "Resumo de PR Máximo de Construção por Turno",
+      "ancora": "resumo-de-pr-maximo-de-construcao",
+      "colunas": [
+        "Dado de Recursos",
+        "Normal (Base / Canteiro)",
+        "Residencial (Base / Canteiro)",
+        "Infraestrutura (Base / Canteiro)",
+        "Edifício (Base / Canteiro)"
+      ],
+      "alinhamentos": [
+        "center",
+        "center",
+        "center",
+        "center",
+        "center"
+      ],
+      "linhas": [
+        [
+          "d4",
+          "8 / 10",
+          "12 / 15",
+          "4 / 6",
+          "4 / 5"
+        ],
+        [
+          "d6",
+          "12 / 14",
+          "18 / 21",
+          "6 / 8",
+          "6 / 7"
+        ],
+        [
+          "d8",
+          "16 / 18",
+          "24 / 27",
+          "8 / 10",
+          "8 / 9"
+        ],
+        [
+          "d10",
+          "20 / 22",
+          "30 / 33",
+          "10 / 12",
+          "10 / 11"
+        ],
+        [
+          "d12",
+          "24 / 26",
+          "36 / 39",
+          "12 / 14",
+          "12 / 13"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 4789,
+      "linhaFim": 4795
+    },
+    {
+      "id": "resumo-de-estruturas-civicas",
+      "titulo": "Resumo de Ações e Limites de Estruturas Cívicas",
+      "ancora": "resumo-de-estruturas-civicas",
+      "colunas": [
+        "Estrutura Cívica",
+        "Ações de Assentamento (Cívica ou Região)",
+        "Total de Construir Estrutura",
+        "Irrestritas",
+        "Apenas Infraestrutura"
+      ],
+      "alinhamentos": [
+        "left",
+        "center",
+        "center",
+        "center",
+        "center"
+      ],
+      "linhas": [
+        [
+          "Nenhuma",
+          "—",
+          "1",
+          "1",
+          "—"
+        ],
+        [
+          "Prefeitura",
+          "1",
+          "2",
+          "1",
+          "1"
+        ],
+        [
+          "Castelo",
+          "2",
+          "3",
+          "2",
+          "1"
+        ],
+        [
+          "Palácio",
+          "2",
+          "3",
+          "1 + 1*",
+          "1"
+        ]
+      ],
+      "rodape": "* Esta atividade Construir Estrutura pode ser usada em qualquer Assentamento, ignorando outros limites.",
+      "linhaInicio": 4798,
+      "linhaFim": 4803
+    },
+    {
+      "id": "resumo-de-assentamentos",
+      "titulo": "Resumo Geral de Tipos de Assentamento e Dados de Recursos Bônus",
+      "ancora": "resumo-de-assentamentos",
+      "colunas": [
+        "Assentamento",
+        "Tamanho",
+        "População",
+        "Nível",
+        "Consumo",
+        "Bônus Máx. de Item",
+        "Influência",
+        "DR (Sem Cívica / Pref. / Cast. / Pal.)"
+      ],
+      "alinhamentos": [
+        "left",
+        "center",
+        "center",
+        "center",
+        "center",
+        "center",
+        "center",
+        "center"
+      ],
+      "linhas": [
+        [
+          "Aldeia (1º)",
+          "1 bloco",
+          "400 ou menos",
+          "1",
+          "1",
+          "+1",
+          "0",
+          "— / — / — / —"
+        ],
+        [
+          "Vila (3º)",
+          "4 blocos",
+          "401–2.000",
+          "2–4",
+          "2",
+          "+1",
+          "1 hexágono",
+          "— / 1 / 1 / 1"
+        ],
+        [
+          "Cidade (9º)",
+          "9 blocos",
+          "2.001–25.000",
+          "5–9",
+          "4",
+          "+2",
+          "2 hexágonos",
+          "1 / 2 / 2 / 2"
+        ],
+        [
+          "Metrópole (15º)",
+          "10+ blocos",
+          "25.001+",
+          "10+",
+          "4 + (2/Mapa*)",
+          "+3",
+          "3 hexágonos",
+          "1 / 2 / 3 / 4"
+        ]
+      ],
+      "rodape": "* O Consumo de uma metrópole é igual a 4 mais 2 por Mapa Urbano além do primeiro.",
+      "linhaInicio": 4807,
+      "linhaFim": 4812
+    }
+  ]
+}

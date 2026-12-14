@@ -1,0 +1,79 @@
+{
+  "titulo": "Eventos de Reino",
+  "ancora": "eventos-de-reino",
+  "introducao": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Conforme o reino dos PJs cresce, todo tipo de eventos incomuns ou irregulares afetará sua sorte e guiará seu crescimento. Existem duas categorias de eventos de reino: eventos de história, que ocorrem como resultado do enredo da campanha, e eventos aleatórios."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Eventos de história** são resolvidos quando ocorrem, conforme detalhado nos capítulos anteriores desta Trilha de Aventuras, e frequentemente incluem mais detalhes sobre como os PJs podem participar da resolução do evento. Estes eventos acontecem durante o jogo normal, embora utilizem estatísticas do reino. Eles normalmente são resolvidos durante o recesso."
+    },
+    {
+      "tipo": "paragrafo",
+      "texto": "**Eventos aleatórios** são resolvidos inteiramente pelo próprio reino e ocorrem na fase de Evento de um turno de Reino. Um teste simples no início desta fase determina se um evento aleatório ocorre."
+    }
+  ],
+  "resolvendoEventos": {
+    "titulo": "Resolvendo Eventos de Reino",
+    "ancora": "resolvendo-eventos-de-reino",
+    "conteudo": [
+      {
+        "tipo": "paragrafo",
+        "texto": "É possível que mais de um evento de reino ocorra durante um turno de Reino. Nesse caso, os jogadores decidem a ordem dos eventos."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Sempre que o reino falhar criticamente em um teste para resolver um evento e o resultado listado de falha crítica do evento não aumentar a Desordem, aumente a Desordem adicionalmente em 1."
+      }
+    ],
+    "cdsEvento": {
+      "titulo": "CDs de Evento de Reino",
+      "ancora": "cds-de-evento-de-reino",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "A CD de um evento de reino é sempre a CD de Controle do reino modificada pelo modificador de nível do evento."
+        }
+      ],
+      "formula": {
+        "id": "formula-5",
+        "expressoes": [
+          "CD de Evento = CD de Controle + modificador de nível do evento"
+        ],
+        "linhaInicio": 4267,
+        "linhaFim": 4269
+      }
+    }
+  },
+  "descricoesEvento": {
+    "titulo": "Descrições de Evento de Reino",
+    "ancora": "descricoes-de-evento-de-reino",
+    "conteudo": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Seu MJ possui uma lista completa de eventos de história e eventos aleatórios de reino — eles não são reproduzidos aqui a fim de preservar os segredos do enredo. Observe que eventos de reino podem ser tanto benéficos quanto prejudiciais, mas, quer tragam prosperidade ou infortúnio ao seu reino, concluir eventos de reino é uma das melhores maneiras de adquirir pontos de experiência para o seu reino."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Eles são apresentados no formato a seguir."
+      }
+    ]
+  },
+  "formatoEvento": {
+    "id": "nome-do-evento",
+    "titulo": "Nome do Evento",
+    "subtitulo": "Evento [Modificador]",
+    "descricao": "O modificador de evento de reino é o valor que você aplica ao nível do reino para determinar o nível do evento para fins de recompensas de XP (assim, se um reino de 1º nível estiver vivenciando um evento +1, o nível desse evento é 2). Cada evento de reino possui uma lista de traços que transmitem suas propriedades num relance. Eventos **Favoráveis** fornecem dádivas e benefícios ao reino. Eventos **Perigosos** ameaçam o reino. Eventos **Contínuos** desenrolam-se durante múltiplas fases de Evento consecutivas até que o evento seja resolvido (veja a entrada Resolução do evento). Eventos de **Hexágono** ocorrem em um hexágono específico no reino, enquanto eventos de **Assentamento** ocorrem em um assentamento específico — testes de perícia para resolver estes eventos recebem bônus de item apenas de estruturas que influenciam aquele hexágono (no caso de um evento de hexágono) ou que fazem parte daquele assentamento (no caso de um evento de assentamento). Os efeitos de eventos de Hexágono e de Assentamento podem ser ampliados ou reduzidos se o local possuir (ou não possuir) características específicas.",
+    "localizacao": "Esta entrada explica como determinar onde um evento de hexágono ou de assentamento ocorre; a entrada é omitida em eventos que afetam o reino inteiro.",
+    "evento": "O efeito do evento sobre o reino é descrito aqui, junto com quaisquer testes de perícia que possam ser tentados para afetar o evento.",
+    "periciaDeReino": "Lista a perícia de Reino usada para determinar o resultado do evento, junto com quaisquer modificadores situacionais.",
+    "lider": "Líderes PJs são particularmente úteis na resolução de eventos. Se a função de liderança listada aqui for ocupada por um PJ que não esteja sofrendo uma penalidade de desocupação, o teste feito para determinar o resultado do evento recebe +1 de bônus de circunstância; este bônus aumenta para +2 assim que o reino alcançar o 9º nível e para +3 no 15º nível. (A função de liderança General nunca aparece neste contexto, pois o General concentra sua influência específica em atividades relacionadas a Artes Bélicas.)",
+    "resultadosDoEvento": "Os possíveis resultados do teste de perícia feito para lidar com o evento são apresentados aqui.",
+    "resolucao": "Esta entrada explica como um evento contínuo pode ser resolvido.",
+    "especial": "Lista quaisquer condições especiais que alteram o evento.",
+    "linhaInicio": 4279,
+    "linhaFim": 4299
+  }
+}

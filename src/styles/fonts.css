@@ -1,0 +1,47 @@
+/* Fontes locais de Pathfinder 2e em public/fonts/ (local primeiro, depois /fonts/) */
+
+@font-face {
+  font-family: 'Taroca';
+  src:
+    local('Taroca Regular'),
+    local('Taroca'),
+    url('/fonts/Taroca Regular.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'FF Good Pro Wide';
+  src:
+    local('FF Good Pro Wide Regular'),
+    local('FFGoodProWide-Regular'),
+    local('FF Good Pro Wide'),
+    url('/fonts/FFGoodProWide-Regular.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Sabon';
+  src:
+    local('Sabon Regular'),
+    local('Sabon'),
+    url('/fonts/Sabon.ttf') format('truetype');
+  font-weight: 400 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Mantida disponível como fonte decorativa opcional (subset ASCII de 66 glifos) */
+@font-face {
+  font-family: 'Gin Test';
+  src:
+    local('Gin Regular'),
+    local('GinTest-Regular'),
+    url('/fonts/GinTest-Regular.otf') format('opentype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}

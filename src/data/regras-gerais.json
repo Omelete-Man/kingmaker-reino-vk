@@ -1,0 +1,1626 @@
+{
+  "regrasDeReino": {
+    "titulo": "Regras de Reino",
+    "ancora": "regras-de-reino",
+    "secoes": [
+      {
+        "id": "tamanho-do-reino",
+        "titulo": "Tamanho do Reino",
+        "ancora": "tamanho-do-reino",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "O Tamanho de um reino reflete a complexidade de sua governança, sua influência sobre outras nações e seu acesso a recursos. O Tamanho de um reino também determina seu Dado de Recursos e outras estatísticas. A população total real de um reino também é uma função do seu Tamanho, mas os números populacionais não têm efeito direto sobre estas regras."
+          },
+          {
+            "tipo": "lista",
+            "itens": [
+              "**Tamanho:** O número total de hexágonos no reino. Quando o Tamanho de um reino alcança 10, 25, 50 e 100, ele recebe XP de reino como uma recompensa de conquista ([Recompensas de XP de Conquista](#recompensas-de-xp-de-conquista)).",
+              "**Tipo de Nação:** Estes são nomes ilustrativos para o nível de proeminência de um reino, mas fique à vontade para ajustá-los.",
+              "**Dado de Recursos:** O tipo de Dado de Recursos que um reino rola.",
+              "**Modificador de CD de Controle:** Conforme um reino aumenta em Tamanho, ele fica mais difícil de controlar. Este modificador aumenta a CD de Controle base de um reino.",
+              "**Armazenamento de Material:** Este número indica o máximo de unidades de um Material específico que podem ser armazenadas em um reino. Construir estruturas especializadas pode aumentar este número individualmente por Material."
+            ]
+          }
+        ],
+        "tabelas": [
+          {
+            "id": "tamanho-do-reino",
+            "titulo": "Tamanho do Reino",
+            "ancora": "tamanho-do-reino",
+            "colunas": [
+              "Tamanho",
+              "Tipo de Nação",
+              "Dado de Recursos",
+              "Modificador de CD de Controle",
+              "Armazenamento de Material"
+            ],
+            "alinhamentos": [
+              "center",
+              "left",
+              "center",
+              "center",
+              "center"
+            ],
+            "linhas": [
+              [
+                "1–9",
+                "Território",
+                "d4",
+                "+0",
+                "4"
+              ],
+              [
+                "10–24",
+                "Província",
+                "d6",
+                "+1",
+                "8"
+              ],
+              [
+                "25–49",
+                "Estado",
+                "d8",
+                "+2",
+                "12"
+              ],
+              [
+                "50–99",
+                "País",
+                "d10",
+                "+3",
+                "16"
+              ],
+              [
+                "100+",
+                "Domínio",
+                "d12",
+                "+4",
+                "20"
+              ]
+            ],
+            "rodape": null,
+            "linhaInicio": 2015,
+            "linhaFim": 2021
+          }
+        ]
+      },
+      {
+        "id": "dado-de-recursos",
+        "titulo": "Dado de Recursos",
+        "ancora": "dado-de-recursos",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "A economia de um reino baseia-se na soma da atividade produtiva dos seus cidadãos, e essa atividade reflete-se em uma quantidade de recursos à qual o reino pode recorrer a cada mês. Estes recursos são representados por Pontos de Recursos (veja abaixo), que são determinados por Dados de Recursos, sendo o número de dados igual ao nível da nação + 4. Quando um reino é fundado, cada Dado de Recursos é um d4, mas, conforme o reino avança em Tamanho, seu Dado de Recursos aumenta para d6, d8, d10 ou d12 (veja a [Tabela de Tamanho do Reino](#tabela-tamanho-do-reino))."
+          }
+        ]
+      },
+      {
+        "id": "pontos-de-recursos",
+        "titulo": "Pontos de Recursos",
+        "ancora": "pontos-de-recursos",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Os Pontos de Recursos (PR) de um reino representam uma combinação do trabalho dos cidadãos de um reino e do tempo gasto em empregos, talento, mão de obra, ferramentas e fundos para lidar com esse trabalho. Pontos de Recursos não representam diretamente quantias de moedas em um tesouro, mas sim uma abstração do montante total de fundos disponíveis da nação para realizar tarefas. Como a sorte e a demanda desempenham um papel nos recursos de um reino, o total exato de PR que um reino terá a cada turno varia; um novo total de PR é rolado no início de cada turno de Reino usando Dados de Recursos. Qualquer PR não gasto até o final daquele turno é convertido em XP de reino a uma taxa determinada pelo nível do reino (veja a [Tabela de Proporções de Conversão de PR para XP](#tabela-proporcoes-de-conversao-de-pr-para-xp))."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Sempre que o reino for forçado a gastar PR que o reduziria abaixo de 0, gaste todo o PR que o reino possui e, em seguida, aumente uma Ruína à escolha dos PJs em 1."
+          }
+        ]
+      },
+      {
+        "id": "ruina",
+        "titulo": "Ruína",
+        "ancora": "ruina",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "À medida que azar, desastres naturais, escassez inesperada ou mesmo guerras danificam um reino, ele fica em Ruína em uma das quatro categorias opostas aos quatro atributos do reino. A Ruína sobe e desce conforme os turnos de Reino progridem, mas, se subir demais, pode causar danos duradouros ou até permanentes ao reino."
+          },
+          {
+            "tipo": "lista",
+            "itens": [
+              "**Cultura** opõe-se à **Corrupção**, que representa cidadãos caindo em libertinagem, explorando conhecimento proibido, buscando práticas de pesquisa antiéticas ou destruindo sua própria herança e história.",
+              "**Economia** opõe-se ao **Crime**, que inclui roubo, contrabando e empreendimentos que sufocam a prosperidade.",
+              "**Estabilidade** opõe-se à **Deterioração**, representando dano físico, negligência ou degradação do reino, do seu povo e da sua infraestrutura.",
+              "**Lealdade** opõe-se ao **Conflito**, que inclui atos de traição, subterfúgio, suborno, violência, abuso de poder e disputas internas entre grupos."
+            ]
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "**Acumulando Ruína:** Conforme a Ruína se acumula, as categorias ganham pontos. Estes totais de pontos são persistentes, diminuindo apenas em circunstâncias específicas, mas mais frequentemente quando o total de pontos de uma Ruína excede o limiar daquela Ruína. Outros eventos também podem reduzir ou aumentar o total de pontos de uma Ruína — normalmente como resultado de atividades ou eventos de reino. Qualquer falha crítica em um teste de perícia de Reino que não liste ganho de Ruína em seu efeito de falha crítica adiciona adicionalmente 1 ponto de Ruína à Ruína associada ao atributo da perícia relevante, mesmo se o teste for rerrolado (embora falhar criticamente uma segunda vez com uma rerrolagem não adicione outra Ruína)."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "**Limiar de Ruína:** Cada Ruína tem um limiar: um ponto no qual as penalidades associadas àquela Ruína aumentam. O limiar inicial de uma Ruína é 8, mas cada limiar aumenta conforme o reino sobe de nível e se torna mais capaz de suportar Ruína em todas as suas formas. Sempre que uma Ruína exceder seu limiar, reduza o total de pontos daquela Ruína em uma quantidade igual ao seu limiar e aumente a penalidade da Ruína em 1."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "**Penalidade de Ruína:** Uma penalidade de Ruína aplica-se a todos os testes que usam o atributo associado àquela Ruína. Por exemplo, se o seu reino tiver uma penalidade de Corrupção de -4, ele sofre -4 de penalidade de item em todos os testes de Cultura."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "**Reduzindo Penalidades de Ruína:** Quando um reino atinge o 5º nível, e novamente a cada 3 níveis subsequentes, ele recebe [Resistência a Ruína](#resistencia-a-ruina); cada vez que o faz, tem a oportunidade de reduzir uma penalidade de Ruína existente para 0. Esta é uma forma extremamente eficaz de administrar uma penalidade de Ruína que ficou particularmente alta, mas também é um recurso extremamente limitado, pois um reino terá, no máximo, 6 oportunidades de ajustar uma penalidade de Ruína dessa maneira ao longo de uma campanha. A atividade [Reparar Reputação](#reparar-reputacao) pode reduzir penalidades de Ruína existentes, embora a um ritmo muito mais lento. Outras atividades ou eventos também podem reduzir penalidades de Ruína, conforme detalhado no texto de cada um. Por fim, se alguma circunstância permitir que os pontos de uma Ruína sejam reduzidos e essa Ruína específica já estiver em 0 pontos, em vez de reduzir a Ruína para um valor negativo, faça um teste simples CD 16; em um sucesso, reduza a penalidade daquela Ruína em 1, até um mínimo de 0."
+          }
+        ],
+        "notas": [
+          {
+            "id": "valores-variaveis-de-desordem-e-ruina",
+            "titulo": "Valores Variáveis de Desordem e Ruína",
+            "ancora": "valores-variaveis-de-desordem-e-ruina",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "A maneira mais simples de um MJ ajustar o nível de atrito que o reino dos jogadores encontrará é alterar a taxa na qual Ruína ou Desordem se acumulam e os seus limites. As regras e limiares fornecidos aqui devem ser uma boa linha de base para a maioria dos grupos, mas listadas abaixo estão variantes que um grupo pode usar para alterar sua experiência."
+              },
+              {
+                "tipo": "lista",
+                "itens": [
+                  "Para tornar a Desordem uma ocorrência mais regular, aumente a Desordem da mesma maneira que a Ruína em qualquer falha crítica em um teste de perícia de Reino.",
+                  "Para tornar muito improvável que o reino acumule algumas penalidades de Ruína ao longo da campanha, aumente o Limiar de Ruína máximo inicial para 10. Alternativamente, para tornar muito provável que o reino acumule tais penalidades e precise gerenciá-las, diminua o Limiar de Ruína máximo inicial para 5."
+                ]
+              }
+            ],
+            "linhaInicio": 2058,
+            "linhaFim": 2064
+          }
+        ]
+      },
+      {
+        "id": "desordem",
+        "titulo": "Desordem",
+        "ancora": "desordem",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "A Desordem representa infelicidade entre os cidadãos do reino, que demonstram sua falta de confiança na liderança rejeitando decretos, recusando-se a seguir comandos e perturbando economias locais por meio de boicotes, paralisações e recusa em dialogar com emissários. A Desordem é um valor persistente que permanece de um turno para o outro e pode ser ajustado durante os turnos de Reino conforme os eventos se desenrolam."
+          },
+          {
+            "tipo": "lista",
+            "itens": [
+              "**Desordem 1:** Se um reino tiver pelo menos 1 ponto de Desordem, sofra -1 de penalidade de estado em todos os testes de reino.",
+              "**Desordem 5:** Se um reino tiver 5 ou mais pontos de Desordem, sofra -2 de penalidade de estado em todos os testes de reino.",
+              "**Desordem 10:** Se um reino tiver 10 ou mais pontos de Desordem, sofra -3 de penalidade de estado em todos os testes de reino.",
+              "**Desordem 15:** Se um reino tiver 15 ou mais pontos de Desordem, sofra -4 de penalidade de estado em todos os testes de reino."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "expandindo-um-reino",
+        "titulo": "Expandindo um Reino",
+        "ancora": "expandindo-um-reino",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Um reino cresce um hexágono de cada vez no mapa das Terras Roubadas, por meio de atividades de Região como [Reivindicar Hexágono](#reivindicar-hexagono) e [Limpar Hexágono](#limpar-hexagono). Os PJs podem realizar estas atividades durante a [Fase de Atividade](#fase-de-atividade) de cada turno de Reino."
+          }
+        ],
+        "subsecoes": [
+          {
+            "id": "perdendo-hexagonos",
+            "titulo": "Perdendo Hexágonos",
+            "ancora": "perdendo-hexagonos",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "É possível perder o controle de um hexágono. Quando isto acontece, o reino perde imediatamente quaisquer benefícios de melhorias de terreno naquele hexágono, e todos os assentamentos naquele hexágono tornam-se Terrenos Livres ([Características de Terreno](#caracteristicas-de-terreno)). Monstros podem se instalar em um hexágono abandonado, aumentando a chance de encontros aleatórios, e, se você desejar reivindicar o hexágono novamente, poderá precisar limpá-lo primeiro de criaturas hostis. Cada hexágono perdido diminui o Tamanho de um reino em 1. Isto afeta as estatísticas do reino, como o tipo do seu Dado de Recursos."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Se um ou mais hexágonos forem perdidos de forma que quebre a conexão entre partes de um reino, fazendo com que nem todos os hexágonos permaneçam contíguos aos demais hexágonos do reino, a porção do território que contém a capital torna-se o **território principal** e o restante do reino torna-se seu **território secundário**. Todos os testes de perícia de Reino feitos para resolver questões associadas a territórios secundários sofrem -4 de penalidade de circunstância. Caso um assentamento se junte ao reino, mas o hexágono que o contém não tenha sido reivindicado (como pode acontecer com um sucesso na atividade de reino [Juramento de Fidelidade](#juramento-de-fidelidade)), trate-o normalmente como o reino adquirindo um território secundário, mas aplique a penalidade a todos os testes relacionados ao assentamento, e não ao hexágono onde ele está localizado."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Quando um reino inicia um turno com qualquer quantidade de territórios secundários, aumente a Desordem em 1. Assim que um território secundário for conectado ao território principal por meio de pelo menos um hexágono, ele passa a fazer parte do território principal."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Se um reino for reduzido a 0 hexágonos — seja por Desordem, um desastre, guerra com outro reino ou qualquer outro efeito —, os PJs correm o risco de ver seu governo chegar ao fim. No próximo turno de Reino, eles devem reivindicar pelo menos um novo hexágono e estabelecer ou reivindicar pelo menos um assentamento, ou seu reino é considerado totalmente destruído e eles devem recomeçar do zero. Neste caso, você deve fazer os PJs empreenderem uma nova aventura de sua criação para conseguir uma nova licença."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "relacoes-diplomaticas",
+        "titulo": "Relações Diplomáticas",
+        "ancora": "relacoes-diplomaticas",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Relações diplomáticas referem-se aos atos de liderança que interagem com outras nações. Para iniciar relações diplomáticas com outro grupo, os PJs devem primeiro ter sucesso em [Enviar Representante Diplomático](#enviar-representante-diplomatico) ao grupo alvo. Quando estabelecerem relações diplomáticas com um grupo, registre o nome daquele grupo na ficha de reino. Assim que os PJs tiverem estabelecido relações diplomáticas com um grupo, podem usar as atividades de Liderança [Estabelecer Acordo Comercial](#estabelecer-acordo-comercial) e [Requisitar Auxílio Estrangeiro](#requisitar-auxilio-estrangeiro)."
+          }
+        ]
+      },
+      {
+        "id": "acordos-comerciais",
+        "titulo": "Acordos Comerciais",
+        "ancora": "acordos-comerciais",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Os PJs podem impulsionar a economia do seu reino Estabelecendo Acordos Comerciais com outros grupos com os quais possuam relações diplomáticas. Para isso, devem primeiro realizar com sucesso a atividade [Estabelecer Acordo Comercial](#estabelecer-acordo-comercial). Não há necessidade de registrar a rota física real do Acordo Comercial no mapa, nem a distância desempenha um fator significativo."
+          }
+        ]
+      },
+      {
+        "id": "materiais",
+        "titulo": "Materiais",
+        "ancora": "materiais",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Conforme um reino cresce, ele estoca recursos além daqueles necessários para o dia a dia. Estes recursos são conhecidos como Materiais e são usados para construir estruturas em assentamentos, para negociar por PR usando a atividade [Negociar Materiais](#negociar-materiais) ou para gastar durante eventos de reino."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Os tipos de Materiais disponíveis incluem **Alimentos**, **Luxo**, **Madeira**, **Minério** e **Pedra**. Conforme os reinos acumulam ou gastam estes Materiais, registre os números na ficha de reino. A menos que melhorias de armazenamento especializado tenham sido construídas em seus assentamentos, um reino fica limitado a uma quantidade máxima de Materiais armazenados em cada categoria, conforme determinado pelo seu Tamanho (veja a [Tabela de Tamanho do Reino](#tabela-tamanho-do-reino)). Materiais coletados em excesso a este limite de armazenamento são perdidos."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Cada tipo de Material pode ser coletado por atividades especiais conforme detalhado abaixo, mas Materiais também podem ser descobertos por meio de eventos de reino ou durante a exploração das Terras Roubadas, recebidos como recompensas de missões, comprados de aliados via [Comprar Materiais](#comprar-materiais) ou adquiridos por meio de Acordos Comerciais."
+          },
+          {
+            "tipo": "lista",
+            "itens": [
+              "**Alimentos:** Estoques de Alimentos são gastos para pagar o Consumo durante a [Fase de Manutenção](#fase-de-manutencao) de um turno de Reino, mas também ao enfrentar fomes ou outros desastres e para manter exércitos alimentados em tempos de guerra (conforme descrito naqueles eventos). Alimentos são coletados com [Colher Plantações](#colher-plantacoes), [Pescar](#pescar) ou [Juntar Gado](#juntar-gado).",
+              "**Madeira:** Madeira é usada para construir estruturas durante atividades Cívicas realizadas na fase de Atividade de um turno de Reino, e é coletada em acampamentos madeireiros construídos por [Estabelecer Local de Trabalho](#estabelecer-local-de-trabalho).",
+              "**Luxo:** Luxo é usado para construir estruturas especializadas ou gasto durante certos encontros, geralmente aqueles de alto risco ou com efeitos mágicos. Luxo pode ser encontrado durante aventuras, criado via [Manufaturar Luxos](#manufaturar-luxos) ou obtido durante certos eventos.",
+              "**Minério:** Minério é usado para construir estruturas. Minério é coletado em minas construídas por [Estabelecer Local de Trabalho](#estabelecer-local-de-trabalho).",
+              "**Pedra:** Pedra é usada para construir estruturas e é coletada em pedreiras construídas por [Estabelecer Local de Trabalho](#estabelecer-local-de-trabalho)."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "caracteristicas-de-terreno",
+        "titulo": "Características de Terreno",
+        "ancora": "caracteristicas-de-terreno",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Muitos hexágonos possuem características que concedem benefícios assim que são reivindicados. Em alguns casos, certas atividades de Região devem ser realizadas antes que os benefícios de um hexágono possam ser usufruídos. Estas características de terreno oferecem oportunidades únicas para um reino adicionar algo especial ao seu caráter nacional e podem melhorar uma ou mais estatísticas do reino. Alguns hexágonos oferecem benefícios exclusivos totalmente descritos na própria aventura; as características de terreno mais comuns estão apresentadas aqui."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Certas características de terreno restringem outras de compartilharem o mesmo hexágono. Características mutuamente exclusivas estão marcadas entre parênteses como **(restrita)**. Se você desejar construir uma característica em um hexágono que já contenha uma característica conflitante, deve primeiro [Limpar o Hexágono](#limpar-hexagono), salvo indicação contrária no texto."
+          },
+          {
+            "tipo": "lista",
+            "itens": [
+              "**Assentamento (restrita):** Um Assentamento pode ser uma aldeia, vila, cidade ou metrópole; veja [Assentamentos](#assentamentos) para todos os detalhes.",
+              "**Estrutura (restrita):** Você pode Estabelecer um Assentamento em um hexágono que contenha uma Estrutura, permitindo adicionar essa estrutura a um assentamento fundado lá, sem custo. Isto remove a característica Estrutura do hexágono. Cada área de encontro específica de hexágono na Trilha de Aventuras *Kingmaker* indica quaisquer tipos de estrutura que ela contém, conforme apropriado."
+            ]
+          },
+          {
+            "tipo": "lista",
+            "itens": [
+              "**Local de Trabalho (restrita):** Um Local de Trabalho gera materiais a cada turno de Reino depois que você o estabelece por meio de [Estabelecer Local de Trabalho](#estabelecer-local-de-trabalho). Um Local de Trabalho estabelecido em um hexágono comum gera 1 Madeira, 1 Pedra ou 1 Minério, dependendo do tipo de local. Um Local de Trabalho estabelecido em um hexágono de Recurso dobra sua produção de Materiais para 2. Materiais de Locais de Trabalho acumulam-se durante a fase de Manutenção de um turno de Reino. Alguns eventos de reino podem resultar na destruição de Locais de Trabalho. Quando isso acontece, o hexágono perde o estado de Local de Trabalho; para restaurá-lo, você deve realizar com sucesso a atividade Estabelecer Local de Trabalho no hexágono durante um turno de Reino futuro.",
+              "**Marco:** Um Marco é um local de grande orgulho, mistério ou maravilha, como um afloramento rochoso em formato de rosto humano, uma árvore sobrenaturalmente antiga ou um lago de cor incomum. Adicionar Marcos a um reino inspira seus artistas e eleva o moral do reino. Quando os PJs adicionam um hexágono de Marco a um reino, reduza a Desordem em 1d4 e, até o final do próximo turno de Reino, todos os testes de perícia baseados em Cultura e Economia recebem +2 de bônus de circunstância. Quando um reino reivindica seu primeiro hexágono de Marco, ele recebe 40 XP de reino como uma recompensa de conquista ([Recompensas de XP de Conquista](#recompensas-de-xp-de-conquista)).",
+              "**Ponte:** Um hexágono que contenha uma rota terrestre fácil sobre um rio (seja uma ponte ou um vau) ignora o aumento normal no custo de PR para [Construir Estradas](#construir-estradas) naquele hexágono. Um Assentamento pode ser construído em um hexágono com uma Ponte; fazê-lo permite que esse Assentamento comece com uma estrutura Ponte em uma fronteira de água.",
+              "**Recurso:** Qualquer hexágono indicado como sendo uma fonte particularmente densa ou lucrativa de Madeira, Minério ou Pedra é um excelente lugar para [Estabelecer Local de Trabalho](#estabelecer-local-de-trabalho). Se os PJs Estabelecerem um Local de Trabalho em tal hexágono focado no tipo apropriado de Material (conforme indicado no texto do encontro), todos os Materiais produzidos são dobrados.",
+              "**Refúgio:** Um Refúgio é um lugar onde as pessoas podem se abrigar em segurança, como um vale escondido, um sistema de cavernas, uma ilha no meio de um rio ou um local naturalmente defensável semelhante que pode ser usado como ponto seguro de recuo, depósito ou mesmo posto de guarda ou prisão. A critério do MJ, covis de criaturas podem funcionar como possíveis Refúgios quando reivindicados, desde que as criaturas que lá habitam sejam derrotadas ou aliadas. Quando você reivindica um hexágono de Refúgio, reduza uma das Ruínas do reino em 1 e, até o final do próximo turno de Reino, todos os testes de perícia baseados em Lealdade e Estabilidade recebem +2 de bônus de circunstância. Quando um reino reivindica seu primeiro hexágono de Refúgio, ele recebe 40 XP de reino como uma recompensa de conquista ([Recompensas de XP de Conquista](#recompensas-de-xp-de-conquista)).",
+              "**Ruínas (restrita):** Ruínas consistem em uma estrutura parcialmente destruída, muitas vezes tomada por bandidos, monstros ou semelhantes. Você pode Estabelecer um Assentamento em um hexágono com Ruínas, permitindo usar o que resta das Ruínas como base de um tipo apropriado de estrutura de Assentamento (conforme indicado no texto do encontro), reduzindo o custo dessa estrutura pela metade e removendo a característica Ruínas.",
+              "**Terra Agrícola (restrita):** Não existem hexágonos de Terra Agrícola nas Terras Roubadas no início de *Kingmaker*; eles devem ser criados pelos PJs por meio da atividade [Estabelecer Terra Agrícola](#estabelecer-terra-agricola). Cada hexágono de Terra Agrícola reduz o valor de Consumo de um reino em 1, contanto que a Terra Agrícola esteja na área de influência ([Influência](#influencia)) de um de seus assentamentos. Alguns eventos de reino podem resultar na destruição de Terra Agrícola. Quando isso acontece, o hexágono perde o estado de Terra Agrícola. Para restaurá-lo, um PJ deve usar com sucesso a atividade Estabelecer Terra Agrícola no hexágono durante um turno de Reino futuro.",
+              "**Terreno Livre (restrita):** Um Terreno Livre é um tipo especial de Assentamento — um que não faz parte do seu reino. Ele pode ser de qualquer tamanho, de uma aldeia a uma cidade. Se você conseguir convencer os moradores de que sua liderança é digna, eles podem escolher se juntar à sua nação e tornar-se seus cidadãos. Trazer um Terreno Livre para um reino exige uma ação de liderança bem-sucedida de [Juramento de Fidelidade](#juramento-de-fidelidade), após a qual ele se torna um assentamento. Quando um novo assentamento se junta a um reino, adicione imediatamente esse assentamento e suas estruturas ao reino (conforme detalhado no texto do encontro). O reino não ganha XP por quaisquer melhorias já construídas lá. Quaisquer melhorias futuras construídas lá concedem recompensas normais de XP."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fama-infamia-e-renome",
+        "titulo": "Fama, Infâmia e Renome",
+        "ancora": "fama-infamia-e-renome",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Fama, Infâmia e Renome representam a reputação de um reino conforme ele é visto por seus vizinhos. A **Fama** de um reino representa quão nobre e íntegro ele é considerado, sua **Infâmia** representa o quanto ele é temido e desprezado, e seu **Renome** reflete suas conquistas recentes. A cada dez pontos de Fama, a CD de testes pacíficos contra uma CD de negociação (geralmente com Governança) diminui em 1. A cada dez pontos de Infâmia, ocorre o efeito oposto, aumentando tais CDs em 1, enquanto também diminui em 1 as CDs de todos os testes hostis contra CDs de negociação (geralmente com Intriga e Artes Bélicas). Estruturas podem conceder estes pontos quando construídas caso possuam o traço Famoso ou Infame."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Reinos inicialmente possuem um máximo de 3 pontos de Renome ao mesmo tempo. Eles podem ser usados de uma de duas maneiras. Nenhuma delas é uma ação, mas o grupo inteiro deve concordar em gastar o ponto. Todos os pontos de Renome não gastos ao final de um turno de Reino são perdidos."
+          },
+          {
+            "tipo": "lista",
+            "itens": [
+              "**Gaste 1 ponto de Renome** para rerrolar um teste de perícia de Reino. Você deve usar o segundo resultado. Este é um efeito de fortuna (o que significa que você não pode usar mais de 1 ponto de Renome em um teste).",
+              "**Gaste todos os seus pontos de Renome** para evitar os efeitos de anarquia ou ruína. Você pode fazer isso se a Desordem de um reino fosse resultar em anarquia (neste caso, sua Desordem é definida 1 ponto abaixo do valor no qual a anarquia ocorre), ou se um aumento em uma Ruína fosse aumentar a penalidade de ruína (neste caso, a Ruína é definida 1 ponto abaixo do valor no qual uma penalidade de ruína se acumularia)."
+            ]
+          }
+        ],
+        "subsecoes": [
+          {
+            "id": "adquirindo-fama-infamia-e-renome",
+            "titulo": "Adquirindo Fama, Infâmia e Renome",
+            "ancora": "adquirindo-fama-infamia-e-renome",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Você recebe 1 ponto de Renome automaticamente no início de cada turno de Reino. Você pode receber pontos adicionais de Fama, Infâmia e Renome das seguintes maneiras:"
+              },
+              {
+                "tipo": "lista",
+                "itens": [
+                  "**Obtenha um Sucesso Crítico:** Sempre que rolar um sucesso crítico em um teste de perícia de Reino com uma CD derivada da CD de Controle, receba 1 ponto de Renome.",
+                  "**Construa uma Estrutura Famosa/Infame:** Certas estruturas de assentamento concedem 1 ponto de Fama ou Infâmia (à escolha dos jogadores) quando construídas.",
+                  "**Crie uma Obra-Prima:** Uma vez por turno de Reino, você pode tentar [Criar uma Obra-Prima](#criar-uma-obra-prima) para potencialmente receber Renome, correndo o risco de perder pontos.",
+                  "**Realize um Ato Notável:** A critério do MJ, um ato notável realizado por um PJ durante o jogo concede um ponto automático adicional de Fama ou Infâmia (conforme apropriado) no início do próximo turno de Reino."
+                ]
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Quando eventos e marcos de história mencionam conceder Fama ou Infâmia ao reino, o MJ deve julgar se concede Fama ou Infâmia, Renome, ou ambos, conforme parecer apropriado."
+              }
+            ],
+            "notas": [
+              {
+                "id": "construindo-exercitos",
+                "titulo": "Construindo Exércitos",
+                "ancora": "construindo-exercitos",
+                "conteudo": [
+                  {
+                    "tipo": "paragrafo",
+                    "texto": "Construir e manter exércitos encaixa-se no turno de Reino, mas estas regras podem ser em grande parte ignoradas durante tempos de paz. Durante guerras, uma segunda etapa — Atividades de Exército — ocorre ao final da fase de Atividade. As regras para exércitos e artes bélicas começam na página 61 do *Guia do Jogador de Kingmaker*."
+                  }
+                ],
+                "linhaInicio": 2161,
+                "linhaFim": 2164
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "administrandoUmReino": {
+    "titulo": "Administrando um Reino",
+    "ancora": "administrando-um-reino",
+    "introducao": [
+      {
+        "tipo": "paragrafo",
+        "texto": "A administração de um reino desenrola-se em turnos de Reino que ocorrem ao final de cada mês dentro do jogo. Cada turno de Reino é dividido em fases, e estas fases são divididas em etapas. O quadro [Estrutura do Turno de Reino](#estrutura-do-turno-de-reino) lista a sequência de cada fase e etapa para consulta rápida."
+      }
+    ],
+    "estruturaTurno": {
+      "id": "estrutura-do-turno-de-reino",
+      "titulo": "Estrutura do Turno de Reino",
+      "ancora": "estrutura-do-turno-de-reino",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Durante um turno de Reino, as fases e as etapas que as compõem ocorrem na seguinte ordem:"
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "**Fase de Manutenção**"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Etapa 1: [Designar Funções de Liderança](#etapa-1-designar-funcoes-de-lideranca)",
+            "Etapa 2: [Ajustar Desordem](#etapa-2-ajustar-desordem)",
+            "Etapa 3: [Coletar Recursos](#etapa-3-coletar-recursos)",
+            "Etapa 4: [Pagar o Consumo](#etapa-4-pagar-o-consumo)"
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "**Fase de Atividade**"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Etapa 1: [Atividades de Reino](#etapa-1-atividades-de-reino)",
+            "Etapa 2: Atividades de Exército (*Guia do Jogador de Kingmaker*, p. 61)"
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "**Fase de Construção**"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Etapa 1: [Construção em Andamento](#etapa-1-construcao-em-andamento)"
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "**Fase de Evento**"
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "Etapa 1: [Teste para um Evento Aleatório](#etapa-1-teste-para-um-evento-aleatorio)",
+            "Etapa 2: [Resolução de Evento](#etapa-2-resolucao-de-evento)",
+            "Etapa 3: [Aplicar XP de Reino](#etapa-3-aplicar-xp-de-reino)",
+            "Etapa 4: [Aumentar o Nível do Reino](#etapa-4-aumentar-o-nivel-do-reino)"
+          ]
+        }
+      ],
+      "linhaInicio": 2174,
+      "linhaFim": 2196
+    },
+    "fases": [
+      {
+        "id": "fase-de-manutencao",
+        "titulo": "Fase de Manutenção",
+        "ancora": "fase-de-manutencao",
+        "introducao": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Durante a fase de Manutenção, você ajusta as estatísticas do seu reino com base nas atividades realizadas durante o mês anterior. Lembre-se de que você recebe 1 ponto de Renome no início do seu turno."
+          }
+        ],
+        "tabelas": [],
+        "etapas": [
+          {
+            "id": "etapa-1-designar-funcoes-de-lideranca",
+            "titulo": "Etapa 1: Designar Funções de Liderança",
+            "ancora": "etapa-1-designar-funcoes-de-lideranca",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Para designar ou trocar os personagens associados às funções de liderança, faça isso agora usando a atividade de reino [Nova Liderança](#nova-lideranca). Você pode realizar esta atividade quantas vezes desejar durante esta etapa."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Em seguida, determine se alguma penalidade de desocupação se aplica ([Funções de Liderança](#funcoes-de-lideranca)). Quaisquer funções não designadas incorrem em suas penalidades de desocupação. Além disso, se um personagem designado para uma função de liderança não tiver passado a semana necessária de recesso naquela função ([Funções de Liderança](#funcoes-de-lideranca)) desde o final do último turno de Reino, ele deve ceder uma das atividades de reino que realizaria durante a etapa Atividades de Reino da fase de Atividade deste turno de Reino ou aplicar a penalidade de desocupação de sua função até o início do próximo turno de Reino. No caso incomum de um líder PdM não ter podido gastar o recesso necessário — veja [Funções de Liderança](#funcoes-de-lideranca) —, ele também deve aplicar a penalidade de desocupação. Se um líder foi substituído entre turnos de Reino devido a uma desocupação inesperada, contanto que um personagem ocupe atualmente a função e quaisquer personagens designados à função tenham coletivamente passado o recesso necessário, a penalidade de desocupação não se aplica."
+              }
+            ],
+            "formulas": []
+          },
+          {
+            "id": "etapa-2-ajustar-desordem",
+            "titulo": "Etapa 2: Ajustar Desordem",
+            "ancora": "etapa-2-ajustar-desordem",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "No seu primeiro turno de Reino, o valor de Desordem do seu reino é 0; pule para a próxima etapa."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Em todos os outros turnos, ajuste seu valor de Desordem: aumente-o em 1 para cada assentamento no seu reino que estiver Superlotado ([Estruturas](#estruturas)). Se você estiver em guerra, aumente-o em 1. Outros eventos contínuos também podem possuir ajustes contínuos de Desordem; faça-os neste momento."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Após realizar todos os ajustes, se a Desordem do seu reino for 10 ou maior, o reino recebe 1d10 pontos em suas Ruínas ([Ruína](#ruina)). Distribua estes pontos da maneira que desejar entre as quatro Ruínas. Além disso, faça um teste simples CD 11. Em uma falha, um hexágono do seu reino é perdido; os PJs escolhem qual hexágono. Veja [Perdendo Hexágonos](#perdendo-hexagonos) para mais informações."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Se a Desordem do seu reino for 20 ou maior, toda a nação também entra em anarquia. Enquanto estiver em anarquia, você só pode tentar atividades de [Reprimir Desordem](#reprimir-desordem), e os resultados de todos os testes de reino pioram em um grau de sucesso."
+              }
+            ],
+            "formulas": []
+          },
+          {
+            "id": "etapa-3-coletar-recursos",
+            "titulo": "Etapa 3: Coletar Recursos",
+            "ancora": "etapa-3-coletar-recursos",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "A quantidade exata de recursos à qual você pode recorrer a cada turno de Reino varia, pois a cada mês há inúmeros benefícios e contratempos inesperados na vida de cada cidadão que podem impactar como eles reforçam seus planos nacionais."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Primeiro, determine o número de Dados de Recursos que você tem direito a rolar no turno de Reino atual somando o nível do seu reino + 4 a quaisquer dados gerados pelos seus assentamentos e a quaisquer dados de bônus ou dados de penalidade obtidos no turno anterior. Você não pode ter menos de 0 Dados de Recursos."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Em seguida, role seus Dados de Recursos para determinar quantos Pontos de Recursos (PR) você tem disponíveis durante este turno. Seu PR é igual ao resultado da rolagem. (PR remanescentes no final do seu turno podem ser convertidos em Pontos de Experiência de reino.)"
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Por fim, se você tiver quaisquer Locais de Trabalho estabelecidos no seu reino, colete Materiais. Você recebe 1 Material de cada Local de Trabalho, ou o dobro disso se o Local de Trabalho estiver em um hexágono de Recurso. Quaisquer Materiais coletados em excesso à sua capacidade de armazenamento ([Materiais](#materiais)) são perdidos."
+              }
+            ],
+            "formulas": [
+              {
+                "id": "formula-3",
+                "expressoes": [
+                  "Dados de Recursos = nível do reino + 4 + dados de assentamento + dados de bônus - dados de penalidade"
+                ],
+                "linhaInicio": 2226,
+                "linhaFim": 2228
+              }
+            ]
+          },
+          {
+            "id": "etapa-4-pagar-o-consumo",
+            "titulo": "Etapa 4: Pagar o Consumo",
+            "ancora": "etapa-4-pagar-o-consumo",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Seus assentamentos e exércitos exigem uma certa quantidade de provisões, suprimentos e financiamento, bem como todas as necessidades básicas da vida."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "No seu primeiro turno de Reino, o valor de Consumo do seu reino é 0; pule para a próxima etapa. Em todos os outros turnos, calcule o valor de Consumo do seu reino. Ele é o total dos valores de Consumo dos seus assentamentos ([Tipos de Assentamento](#tipos-de-assentamento)) mais os valores de Consumo dos seus exércitos (*Guia do Jogador de Kingmaker*, página 65), menos a quantidade de hexágonos de Terra Agrícola que você possui dentro do alcance de influência dos seus assentamentos ([Influência](#influencia)), mais quaisquer modificadores de eventos de reino. O Consumo nunca pode ser negativo; ele sempre tem um valor mínimo de 0."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Gaste Materiais de Alimentos iguais ao Consumo do seu reino. Se você não puder ou escolher não gastar este custo de Material, pode gastar 5 PR por ponto não pago de Consumo ou aumentar a Desordem em 1d4."
+              }
+            ],
+            "formulas": [
+              {
+                "id": "formula-4",
+                "expressoes": [
+                  "Consumo de Reino = total de Consumo de assentamentos + total de Consumo de exércitos - hexágonos de Terra Agrícola influenciados por assentamentos + modificadores de eventos de reino"
+                ],
+                "linhaInicio": 2240,
+                "linhaFim": 2242
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fase-de-atividade",
+        "titulo": "Fase de Atividade",
+        "ancora": "fase-de-atividade",
+        "introducao": [
+          {
+            "tipo": "paragrafo",
+            "texto": "A fase de Atividade é quando você faz proclamações sobre a expansão do seu reino, declara feriados e gerencia seu território, assentamentos e recursos. É durante esta fase que a maior parte do crescimento do seu reino ocorre. Durante tempos de paz, há apenas 1 etapa."
+          }
+        ],
+        "tabelas": [],
+        "etapas": [
+          {
+            "id": "etapa-1-atividades-de-reino",
+            "titulo": "Etapa 1: Atividades de Reino",
+            "ancora": "etapa-1-atividades-de-reino",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Nesta etapa, os líderes do reino e o governo de seus assentamentos administram os assuntos cotidianos do reino. Existem três subdivisões básicas de atividades de Reino: atividades de Região, atividades Cívicas e atividades de Liderança. Cada líder possui um determinado número de ações com as quais realizar atividades por turno: três para líderes PJs e duas para líderes PdMs. O MJ pode escolher as ações de um líder PdM ou delegar a um jogador que o faça. A menos que uma atividade indique o contrário, um líder não pode tentar a mesma atividade mais de uma vez por turno de Reino."
+              },
+              {
+                "tipo": "lista",
+                "itens": [
+                  "**Atividades de Região** possuem o traço Região e ocorrem dentro de um hexágono especificado. Cada atividade de Região só pode ser tentada uma vez por hexágono a cada turno. Bônus de item de estruturas só se aplicam a atividades de Região se o hexágono onde a atividade ocorre estiver dentro da influência de um assentamento que contenha aquela estrutura.",
+                  "**Atividades Cívicas** possuem o traço Cívico e ocorrem dentro de um assentamento especificado. Líderes podem tentar no máximo uma atividade Cívica por turno em cada assentamento. Estruturas com o traço Cívico podem conceder ações adicionais a um assentamento; em qualquer caso, considera-se que um dos líderes está fazendo os testes. Alternativamente, o MJ pode opcionalmente criar um Prefeito PdM ou um Conselho do Assentamento para realizar tais testes com o Bônus de Liderança de um líder PdM padrão.",
+                  "**Atividades de Liderança** possuem o traço Liderança e compreendem todas as demais atividades realizadas durante esta etapa. Líderes e assentamentos com uma estrutura Cívica podem realizar seus turnos na ordem que desejarem. Ao realizar uma atividade de liderança, um líder escolhe um assentamento a partir do qual a ação é sediada — isso determina quais bônus de item de estruturas, se houver, aplicam-se à atividade. Atividades de liderança com o traço Mercantil só podem ser tentadas uma vez cada por turno de Reino."
+                ]
+              }
+            ],
+            "formulas": []
+          }
+        ]
+      },
+      {
+        "id": "fase-de-construcao",
+        "titulo": "Fase de Construção",
+        "ancora": "fase-de-construcao",
+        "introducao": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Nesta fase, projetos de construção que não foram concluídos em turnos de Reino anteriores continuam. A atividade [Construir Estrutura](#construir-estrutura) representa a construção inicial de uma estrutura, mas, para projetos mais elaborados, pode levar muitos turnos de Reino até que sejam finalizados. Um reino pode gastar até o dobro do tamanho do seu Dado de Recursos na construção de qualquer estrutura específica por turno. Alguns traços e a presença de certas estruturas podem alterar este limite; veja as tabelas a seguir."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Esta fase é menos essencial do que as outras fases de um turno de Reino — um grupo que não faça questão de diferenciar projetos maiores de projetos menores pode suprimi-la ignorando as referências ao PR Máximo gasto em uma estrutura a cada turno e removendo a atividade de reino [Acelerar Projeto](#acelerar-projeto); nesse caso, a atividade de reino Construir Estrutura resolve-se e a estrutura é concluída assim que a atividade for bem-sucedida."
+          }
+        ],
+        "tabelas": [
+          {
+            "id": "pr-maximo-base-de-construcao",
+            "titulo": "PR Máximo Base de Construção por Turno",
+            "ancora": "pr-maximo-base-de-construcao",
+            "colunas": [
+              "Dado de Recursos",
+              "Normal",
+              "Residencial",
+              "Infraestrutura",
+              "Edifício"
+            ],
+            "alinhamentos": [
+              "center",
+              "center",
+              "center",
+              "center",
+              "center"
+            ],
+            "linhas": [
+              [
+                "d4",
+                "8",
+                "12",
+                "4",
+                "4"
+              ],
+              [
+                "d6",
+                "12",
+                "18",
+                "6",
+                "6"
+              ],
+              [
+                "d8",
+                "16",
+                "24",
+                "8",
+                "8"
+              ],
+              [
+                "d10",
+                "20",
+                "30",
+                "10",
+                "10"
+              ],
+              [
+                "d12",
+                "24",
+                "36",
+                "12",
+                "12"
+              ]
+            ],
+            "rodape": null,
+            "linhaInicio": 2271,
+            "linhaFim": 2277
+          },
+          {
+            "id": "pr-maximo-com-canteiro-de-obras",
+            "titulo": "PR Máximo com Canteiro de Obras",
+            "ancora": "pr-maximo-com-canteiro-de-obras",
+            "colunas": [
+              "Dado de Recursos",
+              "Normal",
+              "Residencial",
+              "Infraestrutura",
+              "Edifício"
+            ],
+            "alinhamentos": [
+              "center",
+              "center",
+              "center",
+              "center",
+              "center"
+            ],
+            "linhas": [
+              [
+                "d4",
+                "10",
+                "15",
+                "6",
+                "5"
+              ],
+              [
+                "d6",
+                "14",
+                "21",
+                "8",
+                "7"
+              ],
+              [
+                "d8",
+                "18",
+                "27",
+                "10",
+                "9"
+              ],
+              [
+                "d10",
+                "22",
+                "33",
+                "12",
+                "11"
+              ],
+              [
+                "d12",
+                "26",
+                "39",
+                "14",
+                "13"
+              ]
+            ],
+            "rodape": null,
+            "linhaInicio": 2280,
+            "linhaFim": 2286
+          }
+        ],
+        "etapas": [
+          {
+            "id": "etapa-1-construcao-em-andamento",
+            "titulo": "Etapa 1: Construção em Andamento",
+            "ancora": "etapa-1-construcao-em-andamento",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Para cada estrutura incompleta (uma estrutura cujo limite máximo de gasto de PR do reino foi atingido após um teste bem-sucedido de [Construir Estrutura](#construir-estrutura) sem pagar o custo integral da estrutura em um turno anterior) em qualquer assentamento, o reino pode gastar PR em direção à sua construção, até o máximo por turno listado acima."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Uma estrutura que teve sua construção iniciada por meio de uma atividade Construir Estrutura bem-sucedida no mesmo turno de uma determinada fase de Construção não é elegível para receber PR durante a Construção em Andamento naquele turno. Não há limite para o número de estruturas incompletas que um assentamento ou o reino pode ter. Não há um mínimo de PR exigido para ser gasto a cada turno de Reino, mas estruturas incompletas não têm efeito. Se você estiver aprimorando uma estrutura existente, os benefícios da estrutura existente continuam disponíveis até que a construção seja concluída. Assim que o custo integral de PR de uma estrutura for pago, a estrutura é concluída imediatamente."
+              }
+            ],
+            "formulas": []
+          }
+        ]
+      },
+      {
+        "id": "fase-de-evento",
+        "titulo": "Fase de Evento",
+        "ancora": "fase-de-evento",
+        "introducao": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Eventos aleatórios representam acontecimentos inesperados no seu reino e são uma boa forma de manter as coisas dinâmicas e adicionar momentos marcantes à história. Embora a maioria dos eventos seja resolvida nesta fase durante a etapa Resolução de Evento, alguns eventos apresentam oportunidades para sair em modo de exploração ou de encontro para lidar com um monstro enfurecido ou algo semelhante. Se um evento contínuo foi rolado neste turno, tente resolvê-lo durante esta fase. Se o evento não for resolvido e o grupo quiser lidar com ele pessoalmente, o MJ pode criar uma pequena aventura para resolvê-lo. A descrição de cada evento Contínuo individual fornecerá orientações sobre o que é necessário."
+          }
+        ],
+        "tabelas": [],
+        "etapas": [
+          {
+            "id": "etapa-1-teste-para-um-evento-aleatorio",
+            "titulo": "Etapa 1: Teste para um Evento Aleatório",
+            "ancora": "etapa-1-teste-para-um-evento-aleatorio",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Faça um teste simples CD 16. Em um sucesso, ocorre um evento aleatório de reino (veja [Eventos de Reino](#eventos-de-reino)). Se nenhum evento aleatório ocorrer, a CD deste teste no próximo turno de Reino é reduzida em 5. Assim que um evento ocorrer, a CD é redefinida para 16."
+              }
+            ],
+            "formulas": []
+          },
+          {
+            "id": "etapa-2-resolucao-de-evento",
+            "titulo": "Etapa 2: Resolução de Evento",
+            "ancora": "etapa-2-resolucao-de-evento",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Eventos aleatórios apresentam oportunidades para sair em modo de exploração ou de encontro para lidar com um monstro enfurecido ou algo semelhante; estes são resolvidos agora. Em alguns capítulos da Trilha de Aventuras *Kingmaker*, eventos específicos de história são apresentados fora dos turnos de Reino; estes são resolvidos quando ocorrem."
+              }
+            ],
+            "formulas": []
+          },
+          {
+            "id": "etapa-3-aplicar-xp-de-reino",
+            "titulo": "Etapa 3: Aplicar XP de Reino",
+            "ancora": "etapa-3-aplicar-xp-de-reino",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "O MJ agora concede qualquer XP de reino ganho durante aquele turno. Se o reino vivenciou um evento aleatório, recebe XP com base no nível do evento. No primeiro turno de Reino em que seu reino gastar 100 PR, receba 80 XP de reino como uma recompensa de conquista (veja abaixo)."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Além disso, qualquer PR que permanecer não gasto é agora convertido em XP de reino, conforme detalhado na [Tabela de Proporções de Conversão de PR para XP](#tabela-proporcoes-de-conversao-de-pr-para-xp)."
+              }
+            ],
+            "formulas": []
+          },
+          {
+            "id": "etapa-4-aumentar-o-nivel-do-reino",
+            "titulo": "Etapa 4: Aumentar o Nível do Reino",
+            "ancora": "etapa-4-aumentar-o-nivel-do-reino",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Se o total de XP do seu reino for superior a 1.000 e seu reino não estiver em seu nível máximo ([Subindo Seu Reino de Nível](#subindo-seu-reino-de-nivel)), aumente o nível do seu reino em 1 e subtraia 1.000 do seu total de XP. Veja [Subindo Seu Reino de Nível](#subindo-seu-reino-de-nivel) para as regras completas de subida de nível."
+              }
+            ],
+            "formulas": []
+          }
+        ]
+      }
+    ]
+  },
+  "experiencia": {
+    "titulo": "Adquirindo Experiência de Reino",
+    "ancora": "adquirindo-experiencia-de-reino",
+    "introducao": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Um reino adquire experiência (XP) reivindicando hexágonos, construindo estruturas, alcançando conquistas, enfrentando eventos de reino ou convertendo PR excedente ao final de um turno de Reino."
+      }
+    ],
+    "secoes": [
+      {
+        "id": "recompensas-de-xp-por-hexagono-reivindicado",
+        "titulo": "Recompensas de XP por Hexágono Reivindicado",
+        "ancora": "recompensas-de-xp-por-hexagono-reivindicado",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Cada vez que um reino reivindica um hexágono, ele recebe XP de reino conforme descrito na tabela a seguir. Se este hexágono for perdido em uma data posterior, o reino não perde o XP ganho por reivindicá-lo. Por outro lado, se o reino recuperar um hexágono perdido, não recebe XP por recuperá-lo."
+          }
+        ],
+        "tabelas": [
+          {
+            "id": "recompensas-de-xp-por-hexagono-reivindicado",
+            "titulo": "Recompensas de XP por Hexágono Reivindicado",
+            "ancora": "recompensas-de-xp-por-hexagono-reivindicado",
+            "colunas": [
+              "Tamanho do Reino",
+              "Recompensa de XP"
+            ],
+            "alinhamentos": [
+              "center",
+              "left"
+            ],
+            "linhas": [
+              [
+                "1–9",
+                "100 XP por hexágono Reivindicado"
+              ],
+              [
+                "10–24",
+                "50 XP por hexágono Reivindicado"
+              ],
+              [
+                "25–49",
+                "25 XP por hexágono Reivindicado"
+              ],
+              [
+                "50–99",
+                "10 XP por hexágono Reivindicado"
+              ],
+              [
+                "100+",
+                "5 XP por hexágono Reivindicado"
+              ]
+            ],
+            "rodape": null,
+            "linhaInicio": 2329,
+            "linhaFim": 2335
+          }
+        ]
+      },
+      {
+        "id": "recompensas-de-xp-de-construcao",
+        "titulo": "Recompensas de XP de Construção",
+        "ancora": "recompensas-de-xp-de-construcao",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Construir melhorias de terreno e estruturas também concede XP de reino. Cada hexágono de Local de Trabalho e de Terra Agrícola que o reino construir além do primeiro (de cada) concede 10 XP de reino. Cada hexágono de estradas além do primeiro concede 5 XP de reino. Por fim, cada estrutura construída em um assentamento concede 5 XP de reino ao ser concluída, mais 5 por cada 10 PR completos do seu custo."
+          }
+        ]
+      },
+      {
+        "id": "recompensas-de-xp-de-evento",
+        "titulo": "Recompensas de XP de Evento",
+        "ancora": "recompensas-de-xp-de-evento",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Eventos de história concedem XP conforme descrito no evento. O XP que um reino recebe por resolver um evento aleatório é o mesmo que um grupo receberia por derrotar um adversário do mesmo nível relativo (veja a tabela na página 57 do *Pathfinder Livro do Mestre*), independentemente do resultado do evento."
+          }
+        ]
+      },
+      {
+        "id": "recompensas-de-xp-diversas",
+        "titulo": "Recompensas de XP Diversas",
+        "ancora": "recompensas-de-xp-diversas",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Às vezes, o XP concedido não provém de uma das categorias listadas acima. Pode ser XP concedido pelo MJ por concluir um grande marco da história, XP de uma atividade de perícia de reino específica ou alguma outra fonte."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Cada [Solução Sobrenatural](#solucao-sobrenatural), [Solução Criativa](#solucao-criativa) e [Solução Abençoada](#solucao-abencoada) que permanecer sem uso ao final de um turno de Reino concede 10 XP de reino e é então perdida."
+          }
+        ]
+      },
+      {
+        "id": "recompensas-de-xp-por-pr-excedente",
+        "titulo": "Recompensas de XP por PR Excedente",
+        "ancora": "recompensas-de-xp-por-pr-excedente",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Qualquer PR restante não gasto ao final de um turno de Reino é convertido em XP a uma taxa variável dependendo do seu nível (veja a tabela a seguir), até um máximo de 120 XP por turno de Reino."
+          }
+        ],
+        "tabelas": [
+          {
+            "id": "proporcoes-de-conversao-de-pr-para-xp",
+            "titulo": "Proporções de Conversão de PR para XP",
+            "ancora": "proporcoes-de-conversao-de-pr-para-xp",
+            "colunas": [
+              "Nível do Reino",
+              "Taxa de Conversão de PR para XP"
+            ],
+            "alinhamentos": [
+              "center",
+              "center"
+            ],
+            "linhas": [
+              [
+                "1–4",
+                "10"
+              ],
+              [
+                "5–8",
+                "7"
+              ],
+              [
+                "9–12",
+                "5"
+              ],
+              [
+                "13–16",
+                "2"
+              ],
+              [
+                "17+",
+                "1"
+              ]
+            ],
+            "rodape": null,
+            "linhaInicio": 2356,
+            "linhaFim": 2362
+          }
+        ]
+      },
+      {
+        "id": "recompensas-de-xp-de-conquista",
+        "titulo": "Recompensas de XP de Conquista",
+        "ancora": "recompensas-de-xp-de-conquista",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Conforme o reino cresce, ele recebe XP na primeira vez em que alcança uma conquista. Estas recompensas de XP são concedidas apenas uma vez, na primeira ocasião em que cada conquista é atingida."
+          }
+        ],
+        "tabelas": [
+          {
+            "id": "recompensas-de-xp-de-conquista-de-reino",
+            "titulo": "Recompensas de XP de Conquista de Reino",
+            "ancora": "recompensas-de-xp-de-conquista-de-reino",
+            "colunas": [
+              "Recompensa de XP",
+              "Conquista"
+            ],
+            "alinhamentos": [
+              "center",
+              "left"
+            ],
+            "linhas": [
+              [
+                "20",
+                "Construir Estradas pela primeira vez"
+              ],
+              [
+                "20",
+                "Comemorar seu primeiro Feriado bem-sucedido"
+              ],
+              [
+                "20",
+                "Reivindicar Hexágono com sucesso pela primeira vez"
+              ],
+              [
+                "20",
+                "Concluir sua primeira Infiltração bem-sucedida"
+              ],
+              [
+                "20",
+                "Concluir sua primeira Obra-Prima"
+              ],
+              [
+                "20",
+                "Estabelecer sua primeira Terra Agrícola"
+              ],
+              [
+                "20",
+                "Estabelecer seu primeiro Acampamento Madeireiro"
+              ],
+              [
+                "20",
+                "Estabelecer sua primeira Mina"
+              ],
+              [
+                "20",
+                "Estabelecer sua primeira Pedreira"
+              ],
+              [
+                "20",
+                "Fortificar seu primeiro Hexágono"
+              ],
+              [
+                "20",
+                "Usar com sucesso sua primeira Solução Criativa"
+              ],
+              [
+                "20",
+                "Usar com sucesso sua primeira Solução Sobrenatural"
+              ],
+              [
+                "40",
+                "Construir sua primeira estrutura que exija Especialista em uma perícia de Reino"
+              ],
+              [
+                "40",
+                "Construir sua primeira estrutura Famosa ou Infame"
+              ],
+              [
+                "40",
+                "Construir sua primeira estrutura Cívica"
+              ],
+              [
+                "40",
+                "Reivindicar seu primeiro Marco ([Características de Terreno](#caracteristicas-de-terreno))"
+              ],
+              [
+                "40",
+                "Reivindicar seu primeiro Refúgio ([Características de Terreno](#caracteristicas-de-terreno))"
+              ],
+              [
+                "40",
+                "Estabelecer sua primeira aldeia ([Assentamentos](#assentamentos))"
+              ],
+              [
+                "40",
+                "Estabelecer sua segunda aldeia"
+              ],
+              [
+                "40",
+                "Alcançar o Tamanho 10 de reino ([Tamanho do Reino](#tamanho-do-reino))"
+              ],
+              [
+                "40",
+                "Recrutar seu primeiro exército básico"
+              ],
+              [
+                "60",
+                "Resolver com sucesso um evento aleatório de Reino"
+              ],
+              [
+                "60",
+                "Estabelecer relações diplomáticas pela primeira vez"
+              ],
+              [
+                "60",
+                "Todas as oito funções de liderança designadas"
+              ],
+              [
+                "60",
+                "Construir sua primeira estrutura que exija proficiência Mestre em uma perícia de Reino"
+              ],
+              [
+                "60",
+                "Expandir uma aldeia para a sua primeira vila"
+              ],
+              [
+                "60",
+                "Alcançar o Tamanho 25 de reino"
+              ],
+              [
+                "60",
+                "Recrutar seu primeiro exército especializado"
+              ],
+              [
+                "60",
+                "Vencer seu primeiro encontro de Guerra"
+              ],
+              [
+                "60",
+                "Alcançar seu primeiro Juramento de Fidelidade bem-sucedido"
+              ],
+              [
+                "80",
+                "Estabelecer seu primeiro acordo comercial"
+              ],
+              [
+                "80",
+                "Expandir uma vila para a sua primeira cidade"
+              ],
+              [
+                "80",
+                "Alcançar o Tamanho 50 de reino"
+              ],
+              [
+                "80",
+                "Gastar 100 PR durante um turno de Reino"
+              ],
+              [
+                "120",
+                "Expandir uma cidade para a sua primeira metrópole"
+              ],
+              [
+                "120",
+                "Alcançar o Tamanho 100 de reino"
+              ]
+            ],
+            "rodape": null,
+            "linhaInicio": 2371,
+            "linhaFim": 2408
+          }
+        ]
+      }
+    ]
+  },
+  "assentamentos": {
+    "titulo": "Assentamentos",
+    "ancora": "assentamentos",
+    "introducao": [
+      {
+        "tipo": "paragrafo",
+        "texto": "O território de um governante fornece a tela sobre a qual ele pode construir um reino, mas a verdadeira arte da liderança manifesta-se na forma como se estabelecem e desenvolvem os assentamentos onde os cidadãos se reúnem e vivem suas vidas. Embora cidadãos individuais como armadilheiros, caçadores, pescadores e fazendeiros possam viver sozinhos ou com suas famílias nos arredores de um assentamento, a maioria do povo de um reino vive nas aldeias, vilas, cidades e metrópoles construídas para ele."
+      }
+    ],
+    "secoes": [
+      {
+        "id": "o-mapa-urbano",
+        "titulo": "O Mapa Urbano",
+        "ancora": "o-mapa-urbano",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "O Mapa Urbano apresenta uma representação gráfica simples de um assentamento (veja a página 83 do *Guia do Jogador de Kingmaker* para um exemplo). A malha divide um assentamento em 9 grandes distritos (blocos) organizados em um quadrado de 3 por 3. Cada distrito abrange 4 bairros individuais (lotes) organizados em um quadrado de 2 por 2. É nestes lotes de bairro que você construirá estruturas para aprimorar o seu assentamento."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Embora o Mapa Urbano diagrame seu assentamento como um quadrado, isto é simplesmente uma abstração organizacional — não significa que seus assentamentos sejam literalmente quadrados. Se ajudar no seu senso de verossimilhança, sinta-se à vontade para recortar o Mapa Urbano e organizar os blocos de quatro lotes no formato que desejar. Para uma cidade abraçando as margens de uma grande baía, você pode desenhar a baía e simplesmente colar os blocos em uma longa fileira acompanhando o litoral, ou em qualquer outro arranjo que agrade ao seu gosto."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Embora o Mapa Urbano represente 9 blocos para cada assentamento, o número de blocos nos quais você pode construir é limitado pela categoria do assentamento: uma aldeia consiste em apenas um único bloco (podendo comportar no máximo apenas 4 lotes de estruturas), enquanto uma cidade pode se expandir para todos os 9 blocos (podendo comportar até 36 lotes de estruturas). É até possível que seu assentamento se torne uma metrópole, expandindo-se para mais de um Mapa Urbano! (Veja [Tipos de Assentamento](#tipos-de-assentamento) para detalhes completos sobre as categorias de assentamento.)"
+          }
+        ],
+        "subsecoes": [
+          {
+            "id": "fronteiras-do-mapa-urbano",
+            "titulo": "Fronteiras do Mapa Urbano",
+            "ancora": "fronteiras-do-mapa-urbano",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Os quatro lados do Mapa Urbano são onde você registra os tipos de fronteiras que seu assentamento possui."
+              },
+              {
+                "tipo": "lista",
+                "itens": [
+                  "**Fronteiras de Terra:** Por padrão, todas as fronteiras do seu assentamento são transições comuns da área urbana para o interior — elas são conhecidas como Fronteiras de Terra. Você sofre -1 de penalidade de item cumulativa em testes de Comércio para cada assentamento no seu reino que não possua Fronteiras de Terra, a menos que possua pelo menos uma Fronteira de Água com uma Ponte ([Ponte](#ponte)).",
+                  "**Fronteiras de Água:** Quando você posiciona um assentamento em um hexágono que possui terreno de lago, rio ou pântano, pode localizá-lo de modo que tenha Fronteiras de Água. Fronteiras de Água fornecem defesas naturais ao seu assentamento durante Artes Bélicas, e algumas estruturas só podem ser construídas em lotes adjacentes a Fronteiras de Água. No entanto, atravessar Fronteiras de Água que não possuam Pontes leva muito tempo (veja [Percorrendo um Mapa Urbano](#percorrendo-um-mapa-urbano)). Se um assentamento tiver apenas Fronteiras de Água, ele está em uma ilha; até que você construa pelo menos uma Ponte, a influência ([Influência](#influencia)) desse assentamento é 0.",
+                  "**Fronteiras Muradas:** Construir Muralhas ([Muralha de Madeira](#muralha-de-madeira) e [Muralha de Pedra](#muralha-de-pedra)) em suas fronteiras reforça a defesa do seu assentamento em certos eventos e em Artes Bélicas."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "percorrendo-um-mapa-urbano",
+            "titulo": "Percorrendo um Mapa Urbano",
+            "ancora": "percorrendo-um-mapa-urbano",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Você pode simular o deslocamento em um assentamento usando o Mapa Urbano para aproximar distâncias. Como mover-se por um assentamento exige que um personagem siga ruas sinuosas, atravesse multidões ou enfrente pequenas distrações pelo caminho, leva 15 minutos para mover-se de um lote a um lote adjacente, ou para cruzar uma fronteira (incluindo sair do assentamento). Se o assentamento possuir [Ruas Pavimentadas](#ruas-pavimentadas), este tempo de viagem é reduzido para 5 minutos. Cruzar uma Fronteira de Água que não possua uma Ponte leva uma hora."
+              }
+            ],
+            "tabelas": [
+              {
+                "id": "dados-de-recursos-bonus-de-assentamentos",
+                "titulo": "Dados de Recursos Bônus de Assentamentos",
+                "ancora": "dados-de-recursos-bonus-de-assentamentos",
+                "colunas": [
+                  "Assentamento",
+                  "Sem Estrutura Cívica",
+                  "Prefeitura",
+                  "Castelo",
+                  "Palácio"
+                ],
+                "alinhamentos": [
+                  "left",
+                  "center",
+                  "center",
+                  "center",
+                  "center"
+                ],
+                "linhas": [
+                  [
+                    "Aldeia",
+                    "—",
+                    "—",
+                    "—",
+                    "—"
+                  ],
+                  [
+                    "Vila",
+                    "—",
+                    "1",
+                    "1",
+                    "1"
+                  ],
+                  [
+                    "Cidade",
+                    "1",
+                    "2",
+                    "2",
+                    "2"
+                  ],
+                  [
+                    "Metrópole",
+                    "1",
+                    "2",
+                    "3",
+                    "4"
+                  ]
+                ],
+                "rodape": null,
+                "linhaInicio": 2441,
+                "linhaFim": 2446
+              },
+              {
+                "id": "limitacoes-de-construir-estrutura",
+                "titulo": "Limitações de Construir Estrutura por Assentamento",
+                "ancora": "limitacoes-de-construir-estrutura",
+                "colunas": [
+                  "Estrutura Cívica",
+                  "Total Permitido de Construir Estrutura",
+                  "Atividades Irrestritas de Construir Estrutura",
+                  "Apenas Infraestrutura"
+                ],
+                "alinhamentos": [
+                  "left",
+                  "center",
+                  "center",
+                  "center"
+                ],
+                "linhas": [
+                  [
+                    "Nenhuma",
+                    "1",
+                    "1",
+                    "—"
+                  ],
+                  [
+                    "Prefeitura",
+                    "2",
+                    "1",
+                    "1"
+                  ],
+                  [
+                    "Castelo",
+                    "3",
+                    "2",
+                    "1"
+                  ],
+                  [
+                    "Palácio",
+                    "3",
+                    "1 + 1*",
+                    "1"
+                  ]
+                ],
+                "rodape": "* Esta ação pode ser realizada em qualquer lugar do reino.",
+                "linhaInicio": 2449,
+                "linhaFim": 2454
+              },
+              {
+                "id": "acoes-de-assentamento-bonus",
+                "titulo": "Ações de Assentamento Bônus",
+                "ancora": "acoes-de-assentamento-bonus",
+                "colunas": [
+                  "Estrutura Cívica",
+                  "Ação Irrestrita Cívica ou de Região"
+                ],
+                "alinhamentos": [
+                  "left",
+                  "center"
+                ],
+                "linhas": [
+                  [
+                    "Nenhuma",
+                    "—"
+                  ],
+                  [
+                    "Prefeitura",
+                    "1"
+                  ],
+                  [
+                    "Castelo",
+                    "2"
+                  ],
+                  [
+                    "Palácio",
+                    "2"
+                  ]
+                ],
+                "rodape": null,
+                "linhaInicio": 2458,
+                "linhaFim": 2463
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "tipos-de-assentamento",
+        "titulo": "Tipos de Assentamento",
+        "ancora": "tipos-de-assentamento",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Conforme seu reino sobe de nível e seus assentamentos crescem, o tipo de um assentamento pode mudar, fornecendo diferentes benefícios e custos para o seu reino (veja a [Tabela de Tipos de Assentamento](#tabela-tipos-de-assentamento) e as descrições abaixo)."
+          }
+        ],
+        "tabelas": [
+          {
+            "id": "tipos-de-assentamento",
+            "titulo": "Tipos de Assentamento",
+            "ancora": "tipos-de-assentamento",
+            "colunas": [
+              "Assentamento",
+              "Tamanho",
+              "População",
+              "Nível",
+              "Consumo",
+              "Bônus Máx. de Item",
+              "Influência"
+            ],
+            "alinhamentos": [
+              "left",
+              "center",
+              "center",
+              "center",
+              "center",
+              "center",
+              "center"
+            ],
+            "linhas": [
+              [
+                "Aldeia (1º)",
+                "1 bloco",
+                "400 ou menos",
+                "1",
+                "1",
+                "+1",
+                "0"
+              ],
+              [
+                "Vila (3º)",
+                "4 blocos",
+                "401–2.000",
+                "2–4",
+                "2",
+                "+1",
+                "1 hexágono"
+              ],
+              [
+                "Cidade (9º)",
+                "9 blocos",
+                "2.001–25.000",
+                "5–9",
+                "4",
+                "+2",
+                "2 hexágonos"
+              ],
+              [
+                "Metrópole (15º)",
+                "10+ blocos",
+                "25.001+",
+                "10+",
+                "4 + 2 por mapa adicional*",
+                "+3",
+                "3 hexágonos"
+              ]
+            ],
+            "rodape": "* O Consumo de uma metrópole é igual a 4 mais 2 por Mapa Urbano além do primeiro.",
+            "linhaInicio": 2468,
+            "linhaFim": 2473
+          }
+        ],
+        "subsecoes": [
+          {
+            "id": "assentamento",
+            "titulo": "Assentamento",
+            "ancora": "assentamento",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Isto indica o tipo de assentamento, com o nível mínimo de reino para comportar tal assentamento entre parênteses."
+              },
+              {
+                "tipo": "lista",
+                "itens": [
+                  "**Aldeia:** Assentamentos começam como aldeias, consistindo em um único bloco de 4 lotes. Quando você [Constrói uma Estrutura](#construir-estrutura) em um lote, deve selecionar um lote naquele bloco.",
+                  "**Vila:** Assim que seu reino atingir o 3º nível e você tiver preenchido todos os quatro lotes da sua aldeia, contanto que o assentamento não esteja Superlotado ([Estruturas](#estruturas)), na próxima vez que você Construir uma Estrutura em um lote, pode escolher um lote em qualquer bloco adjacente ao seu bloco atual. Ao fazê-lo, sua aldeia torna-se uma vila. Uma vila consiste em 2 a 4 blocos de 4 lotes cada. Os blocos devem ser contíguos, mas não precisam formar um quadrado — eles podem formar um T, L ou S, se você desejar. Quando seu reino adquire sua primeira vila, receba 60 XP de reino como uma recompensa de conquista ([Recompensas de XP de Conquista](#recompensas-de-xp-de-conquista)).",
+                  "**Cidade:** Assim que seu reino atingir o 9º nível e você tiver preenchido pelo menos dois lotes em cada um dos 4 blocos da sua vila, se o assentamento não estiver Superlotado, você pode escolher um lote em qualquer lugar do Mapa Urbano quando Construir uma Estrutura em um lote. Na primeira vez em que fizer isso, a vila transforma-se em uma cidade. Assim que um assentamento se torna uma cidade, ele gera um Dado de Recursos extra por turno de Reino; isto é adicional a qualquer dado adicionado por uma estrutura Cívica no assentamento (veja [Etapa 1: Atividades de Reino](#etapa-1-atividades-de-reino)). Quando seu reino adquire sua primeira cidade, receba 80 XP de reino como uma recompensa de conquista.",
+                  "**Metrópole:** Quando seu reino atinge o 15º nível e você preencheu pelo menos dois lotes em cada bloco da sua cidade, se o assentamento não estiver Superlotado, você pode expandir para uma metrópole adicionando um segundo Mapa Urbano. (Você pode, em vez disso, continuar preenchendo os lotes restantes e permanecer uma cidade.) Nesse ponto, você pode posicionar novas estruturas em qualquer lote que desejar no Mapa Urbano recém-adicionado. Você pode adicionar Mapas Urbanos adicionais cada vez que tiver construído pelo menos dois lotes de estruturas em cada bloco disponível e não estiver Superlotado, mas não existem outros tipos de assentamento além de metrópole a serem alcançados. Quando seu reino adquire sua primeira metrópole, receba 120 XP de reino como uma recompensa de conquista."
+                ]
+              }
+            ]
+          },
+          {
+            "id": "tamanho",
+            "titulo": "Tamanho",
+            "ancora": "tamanho",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Indica o número máximo de blocos que o assentamento pode ocupar em um Mapa Urbano. A capital de um reino tem permissão para crescer uma (e apenas uma) categoria de tamanho acima das restrições normais."
+              }
+            ]
+          },
+          {
+            "id": "populacao",
+            "titulo": "População",
+            "ancora": "populacao",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "A população exata de um assentamento é deixada intencionalmente abstrata, mas, se desejar estimar os números, você pode usar os valores aqui como diretrizes. A densidade populacional aumenta conforme um Assentamento cresce. Em uma aldeia, cada lote concluído tem uma população média de 100 pessoas ou menos. A população média de uma vila aumenta para 125 pessoas por lote concluído, enquanto a população média de uma cidade por lote aumenta para cerca de 700. Uma metrópole pode ter uma população média de 1.000 pessoas ou mais por lote concluído."
+              }
+            ]
+          },
+          {
+            "id": "nivel",
+            "titulo": "Nível",
+            "ancora": "nivel",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "O nível do assentamento geralmente cai dentro da faixa listada aqui, e é sempre igual ao número de blocos que possuem pelo menos uma estrutura (até um máximo de 20). O nível de um assentamento é separado do nível de reino e é usado principalmente para determinar tarefas potenciais no assentamento (*Pathfinder Livro do Jogador*, página 229). O nível de um assentamento também limita quais níveis de itens estão comumente disponíveis para compra em lojas ou no mercado. A presença ou ausência de algumas estruturas pode modificar o nível de itens disponíveis a partir do limite normal do assentamento. Quando estruturas no assentamento fornecem um aumento no nível efetivo do assentamento para fins de itens disponíveis, elas só se acumulam se uma das estruturas indicar isso especificamente."
+              }
+            ]
+          },
+          {
+            "id": "consumo",
+            "titulo": "Consumo",
+            "ancora": "consumo",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Consumo é um valor numérico que indica os materiais de Alimentos de que o assentamento necessita para permanecer viável e funcional. O número fornecido aqui mostra o consumo base do assentamento; estruturas específicas no assentamento podem aumentar ou diminuir seu Consumo (até um mínimo de 0)."
+              }
+            ]
+          },
+          {
+            "id": "bonus-maximo-de-item",
+            "titulo": "Bônus Máximo de Item",
+            "ancora": "bonus-maximo-de-item",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Muitas estruturas dentro de um assentamento concedem um bônus de item a atividades de reino específicas. Normalmente, bônus de item não se acumulam, mas, se você construir múltiplas estruturas que concedam um bônus de item a uma atividade de perícia de Reino específica, seus bônus de item se acumulam até este limite. Em um caso no qual dois assentamentos possuam influências sobrepostas de estruturas idênticas, apenas o maior bônus de item das estruturas de um único assentamento se aplica."
+              }
+            ]
+          },
+          {
+            "id": "influencia",
+            "titulo": "Influência",
+            "ancora": "influencia",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "A área de influência de um assentamento é a área ao redor de um assentamento onde atividades econômicas e produtivas significativas podem ocorrer, bem como até onde se estendem os efeitos benéficos do assentamento. O valor numérico indica o número de hexágonos pelos quais a influência do assentamento se estende. Assim, uma aldeia influencia apenas o hexágono onde está localizada, enquanto uma vila influencia todos os hexágonos adjacentes. A capital de um reino sempre possui uma influência mínima de 1. No entanto, se qualquer assentamento possuir apenas Fronteiras de Água e nenhuma Ponte, a influência desse assentamento é 0 independentemente do seu tipo de assentamento."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Certas atividades e o impacto de alguns eventos de reino são limitados à influência de um assentamento. Estruturas em um assentamento que fornecem um bônus de item específico o fazem para todos os hexágonos reivindicados influenciados pelo seu assentamento. Hexágonos não reivindicados pelo seu reino nunca fazem parte das áreas de influência dos seus assentamentos, mesmo que estejam dentro da distância mencionada acima. Um hexágono pode ser influenciado por múltiplos assentamentos."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "fundando-uma-aldeia",
+        "titulo": "Fundando uma Aldeia",
+        "ancora": "fundando-uma-aldeia",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "O primeiro assentamento do seu reino é fundado automaticamente no [Passo 8: Primeira Aldeia](#passo-8-primeira-aldeia) da Criação de Reino. Você pode fundar novos assentamentos e expandir assentamentos existentes durante a etapa [Atividades de Reino](#etapa-1-atividades-de-reino) da fase de Atividade do turno de Reino."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Quando fundar uma aldeia, siga os quatro passos apresentados abaixo para começar."
+          }
+        ],
+        "subsecoes": [
+          {
+            "id": "passo-1-selecione-um-hexagono",
+            "titulo": "Passo 1: Selecione um Hexágono",
+            "ancora": "passo-1-selecione-um-hexagono",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Selecione um Hexágono Reivindicado no seu reino que ainda não possua um assentamento como local para o seu novo assentamento. Trabalhe com seu MJ para selecionar a localização específica do seu assentamento dentro do hexágono. Se ele contiver terreno de lago, rio ou pântano, leve em consideração a quantidade de [Fronteiras de Água](#fronteiras-do-mapa-urbano) que você tem em mente para o seu assentamento."
+              }
+            ]
+          },
+          {
+            "id": "passo-2-estabeleca-sua-aldeia",
+            "titulo": "Passo 2: Estabeleça Sua Aldeia",
+            "ancora": "passo-2-estabeleca-sua-aldeia",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Você deve primeiro [Limpar o Hexágono](#limpar-hexagono) para prepará-lo para a sua aldeia. Devido aos requerimentos de [Estabelecer Assentamento](#estabelecer-assentamento), você precisa esperar até o turno de Reino seguinte ao que Limpou o Hexágono para efetivamente fundar o assentamento."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Isto simula o tempo que leva para a preparação, como erguer alojamentos temporários ou cidades de tendas, cavar trincheiras sanitárias, reunir materiais e gerenciar todas as outras pequenas tarefas para deixar tudo pronto para construir."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Se o seu hexágono contiver terreno de lago, rio ou pântano, você pode escolher quais de suas fronteiras são Fronteiras de Terra e quais são Fronteiras de Água (veja [Fronteiras do Mapa Urbano](#fronteiras-do-mapa-urbano)). No Mapa Urbano, marque a caixa \"Água\" ao lado de quantas fronteiras desejar; você não pode alterar esta decisão posteriormente."
+              },
+              {
+                "tipo": "paragrafo",
+                "texto": "Se o seu hexágono contiver Ruínas ou uma Estrutura, você pode incorporar essa construção ao seu assentamento a custo reduzido (para Ruínas) ou gratuitamente (para Estruturas). O tipo exato de estrutura está indicado no texto de encontro daquele hexágono no Capítulo 2 — o MJ possui informações completas sobre estas estruturas e ruínas e sobre como elas podem impactar assentamentos."
+              }
+            ]
+          },
+          {
+            "id": "passo-3-de-um-nome-a-aldeia",
+            "titulo": "Passo 3: Dê um Nome à Aldeia",
+            "ancora": "passo-3-de-um-nome-a-aldeia",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Cada assentamento precisa de um nome. Alguns líderes nomeiam assentamentos com seus próprios nomes ou de suas famílias, mas o nome pode ser qualquer coisa adequada para a campanha e agradável aos PJs."
+              }
+            ]
+          },
+          {
+            "id": "passo-4-comece-a-construir",
+            "titulo": "Passo 4: Comece a Construir!",
+            "ancora": "passo-4-comece-a-construir",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "Sua nova aldeia está pronta para crescer! Uma aldeia deve preencher um único bloco de 4 lotes antes de poder se expandir, então selecione um bloco no Mapa Urbano para o desenvolvimento da sua aldeia. A cada turno de Reino, durante a etapa [Atividades de Reino](#etapa-1-atividades-de-reino) da fase de Atividade, os líderes podem realizar uma atividade Cívica no assentamento, que pode ser usada para [Construir Estruturas](#construir-estrutura). Estruturas com o traço Cívico podem aumentar o limite de atividades Cívicas por turno em um assentamento."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "estruturas",
+        "titulo": "Estruturas",
+        "ancora": "estruturas",
+        "conteudo": [
+          {
+            "tipo": "paragrafo",
+            "texto": "Você constrói estruturas usando a atividade [Construir Estrutura](#construir-estrutura) durante a etapa [Atividades de Reino](#etapa-1-atividades-de-reino) da fase de Atividade do turno de Reino."
+          },
+          {
+            "tipo": "paragrafo",
+            "texto": "Quando você constrói em um lote dentro de um dos seus assentamentos, raramente está erguendo literalmente um único prédio. Embora uma arena ou catedral possa erguer-se sozinha como um edifício imponente, a maioria dos lotes representa uma série de construções cujo foco é dar suporte ao tipo de melhoria que aquele lote representa. Por exemplo, uma cervejaria pode representar um conjunto de cervejeiros e engarrafadores e as famílias que os sustentam, enquanto uma loja de luxo representaria várias lojas especializadas. Mesmo melhorias extensas e amplas como lixões, cemitérios ou parques podem incluir moradias ou cabanas próximas para aqueles que cuidam e administram a área ou vivem em suas margens."
+          },
+          {
+            "tipo": "lista",
+            "itens": [
+              "**Lotes Residenciais e Superlotação:** Embora quase toda estrutura presumivelmente inclua uma pequena quantidade de alojamento, você precisa construir lotes Residenciais para dar aos seus cidadãos lugares suficientes para morar. Você faz isso construindo uma estrutura que possua o traço Residencial em um lote escolhido. Assentamentos exigem um número de lotes Residenciais igual ao número de blocos que possuam quaisquer estruturas construídas neles, embora estes lotes residenciais não precisem estar localizados um por bloco. Por exemplo, quando uma aldeia se expande para uma vila, ela ocupa inicialmente 2 blocos. Ela precisa de 2 lotes Residenciais no total entre esses 2 blocos, sejam ambos em um bloco ou um em cada bloco. Um assentamento sem este número mínimo de lotes Residenciais fica **Superlotado** (marque a caixa \"Superlotado\" no seu Mapa Urbano) e gera 1 de Desordem para o reino durante a fase de Manutenção de cada turno de Reino ([Etapa 2: Ajustar Desordem](#etapa-2-ajustar-desordem)).",
+              "**Reduzido a Detrito:** É possível que estruturas em um assentamento sejam reduzidas a detrito por uma tentativa fracassada de [Demolir](#demolir) uma estrutura ou por um resultado ruim de um evento de reino. Quando uma estrutura é reduzida a detrito, substitua os lotes que a estrutura ocupava no Mapa Urbano por [Detrito](#detrito). Ter detrito em um lote não impacta negativamente a Desordem ou outras estatísticas de um reino por si só, mas impede que você construa naqueles lotes. Você deve Demolir aquele lote antes de poder construir lá novamente. Quando um único lote que contém parte de uma estrutura de múltiplos lotes é reduzido a detrito, cada um dos lotes que continham aquela estrutura é substituído por lotes individuais de detrito."
+            ]
+          }
+        ],
+        "subsecoes": [
+          {
+            "id": "descricao-de-estruturas",
+            "titulo": "Descrição de Estruturas",
+            "ancora": "descricao-de-estruturas",
+            "conteudo": [
+              {
+                "tipo": "paragrafo",
+                "texto": "As estruturas são descritas no formato a seguir."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "estatisticas": {
+    "totalTabelas": 10,
+    "totalNotas": 2,
+    "totalFormulas": 2,
+    "totalBlocosRegras": 1
+  }
+}

@@ -1,0 +1,610 @@
+{
+  "metadados": {
+    "watermark": "Regras de Reino de Vance & Kerenshara — Versão 1.2",
+    "titulo": "Regras de Construção de Reino Remasterizadas (V&K)",
+    "cabecalho": {
+      "titulo": "Regras de Construção de Reino Remasterizadas",
+      "ancora": "regras-de-reino",
+      "subtitulos": [
+        "*Documento Integrado de Regras — Versão 1.2*",
+        "*Suplementos de Kingmaker por VanceMadrox e Kerenshara — Editado por crow kid*"
+      ],
+      "linhaInicio": 11,
+      "linhaFim": 17
+    }
+  },
+  "agradecimentos": {
+    "titulo": "Agradecimentos",
+    "ancora": "agradecimentos",
+    "conteudo": [
+      {
+        "tipo": "paragrafo",
+        "texto": "*Kingmaker* é uma campanha épica, lançada originalmente há quase 16 anos, com inúmeras pessoas contribuindo com ideias e materiais caseiros ao longo da última década e meia. Compreendemos que nosso trabalho se apoia em todos aqueles que vieram antes e gostaríamos de reconhecê-los e expressar nossa gratidão. Portanto, nossos agradecimentos a todos estes:"
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          "À Paizo e a James Jacobs em particular, por criarem uma campanha que capturou nossa imaginação não apenas uma, mas duas vezes, quando a trouxeram de volta para a 2ª Edição.",
+          "A Jason Nelson, por desenvolver as Regras de Construção de Reino iniciais e expandi-las com a Legendary Games para não 1, não 2, mas 3 conjuntos de regras diferentes.",
+          "À Owlcat Games, por criar o excelente CRPG *Kingmaker*, que adicionou muito à história — parte do que a Paizo incorporou à versão de RPG de mesa da 2ª Edição, e ainda mais elementos que MJs individuais adaptaram.",
+          "A Bernard \"Putty\" Posselt, por adicionar nossas alterações ao seu módulo de Foundry para *Kingmaker*, permitindo que inúmeros outros grupos utilizem nossas modificações.",
+          "A crow kid, por todo o trabalho de compilar e editar os 4 documentos diferentes neste único arquivo, além de se tornar uma terceira voz em nosso processo criativo para nos ajudar a manter o foco."
+        ]
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          "A Lifeinsteps, pela ajuda com CSS e HTML.",
+          "À equipe do PF2.tools, pela ferramenta Scribe.",
+          "A todo o pessoal do nosso servidor de MJs de *Kingmaker*, que ajudou a moldar ideias e revisar documentos.",
+          "A todos que contribuíram com suas ideias para *Kingmaker* ao longo dos anos para a comunidade mais ampla, enriquecendo todos os nossos jogos.",
+          "E, por fim, a todos na comunidade que demonstraram interesse em nosso trabalho. O retorno e o incentivo de vocês foram o que nos manteve seguindo em frente e nos levou a concluir tudo. Cada vez que alguém nos disse que nosso trabalho transformou sua campanha para melhor, todo o esforço valeu a pena."
+        ]
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Obrigado por tudo e boa Construção de Reino!"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "*S// VanceMadrox e Kerenshara*"
+      }
+    ]
+  },
+  "visaoGeral": {
+    "cabecalho": {
+      "titulo": "Visão Geral dos Reinos",
+      "ancora": "visao-geral-dos-reinos",
+      "subtitulos": [
+        "Este documento contém as regras para construção e gerenciamento de reinos da Trilha de Aventuras *Kingmaker* de *Pathfinder Segunda Edição*, juntamente com as populares modificações feitas por fãs por VanceMadrox e Kerenshara (originalmente marcadas em azul no documento-fonte). As regras também foram atualizadas para se adequarem à terminologia e às fontes do Remaster."
+      ],
+      "linhaInicio": 45,
+      "linhaFim": 49
+    },
+    "conteudo": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Embora você não comece *Kingmaker* com um reino próprio, não demorará muito até que seu grupo receba uma licença para fundar sua própria nação e começar a povoar as Terras Roubadas. As regras a seguir fornecem informações sem spoilers e regras sobre como estabelecer e administrar o seu próprio reino!"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Governar um reino toma muito tempo, com a maior parte da jogabilidade efetiva de administrar o reino acontecendo durante o recesso. Estas mecânicas tratam o próprio reino como um tipo de personagem adicional do grupo, então jogadores que souberem como lidar e subir de nível seus próprios personagens devem considerar o gerenciamento de um reino relativamente simples."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Embora estas regras usem o termo \"reino\" para se referir à nação governada pelos PJs, o governo não precisa ser uma monarquia. Da mesma forma, títulos como \"rainha\" ou \"rei\" podem diferir dos termos que os PJs escolhem para seus líderes (e, em qualquer caso, o gênero não tem função mecânica nas regras de reino)."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Estas regras são focadas especificamente na Trilha de Aventuras *Kingmaker* e, portanto, incluem apenas elementos apropriados para seu cenário e enredo. Você não encontrará regras para construir reinos no deserto ou no oceano, nem eventos envolvendo monstros que não façam sentido nas Terras Roubadas ou construções que não sejam tematicamente apropriadas para o cenário. Além disso, embora estas regras sejam apresentadas em um tom que se dirige ao MJ, elas permanecem livres de spoilers para que os jogadores as leiam e se familiarizem com elas, preparando-se para seu tempo como reis e rainhas!"
+      }
+    ]
+  },
+  "introducaoCriacao": {
+    "titulo": "Criação de Reino",
+    "ancora": "criacao-de-reino",
+    "conteudo": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Os processos de criar e administrar um reino são semelhantes a criar e interpretar um personagem. Um reino tem vários sistemas mecânicos diferentes que o definem e o descrevem, incluindo modificadores de atributo, perícias e talentos."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Estes se desenvolvem ao longo da campanha, então você deve mantê-los registrados em uma ficha de reino, como a da página 82 do *Guia do Jogador de Kingmaker*. O MJ e os outros jogadores devem trabalhar juntos para determinar a melhor forma de manter o registro do reino."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "O MJ deve manter o registro de tudo? Um jogador (talvez aquele na função de liderança [Governante](#governante)) deve sempre ser responsável por preencher a ficha de reino, enquanto outros jogadores ficam responsáveis pelos Mapas Urbanos (*Guia do Jogador de Kingmaker*, página 83) de diferentes assentamentos? A ficha de reino deve passar de um jogador para o outro a cada sessão ou cada vez que o reino subir de nível?"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Desde que todas as estatísticas do reino estejam disponíveis para todos durante o jogo, não há uma única resposta certa, então use a solução que funcionar melhor para o seu grupo."
+      }
+    ]
+  },
+  "atributos": {
+    "titulo": "Atributos do Reino",
+    "ancora": "atributos-do-reino",
+    "introducao": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Um reino tem quatro atributos: Cultura, Economia, Lealdade e Estabilidade. Eles funcionam como os atributos de um personagem, fornecendo modificadores em rolagens de dados e testes. Conforme o reino prospera e cresce, estes modificadores podem aumentar. E, se a nação passar por tempos difíceis ou por corrupção, escândalo, derrota ou desastre, ela acumulará Ruína, que prejudica estes atributos (veja [Ruína](#ruina))."
+      }
+    ],
+    "lista": [
+      {
+        "id": "cultura",
+        "nome": "Cultura",
+        "ancora": "cultura",
+        "descricao": [
+          {
+            "tipo": "paragrafo",
+            "texto": "A Cultura mede o interesse e a dedicação da sua nação e do seu povo às artes e às ciências, à religião e à razão, e aos assuntos que a sua sociedade escolhe aprender e ensinar. O seu povo é bem versado em retórica e filosofia? Valoriza o aprendizado e a pesquisa, a música e a dança? Abraça a sociedade em todo o seu esplendor diverso? Se sim, seu reino provavelmente tem um robusto valor de Cultura."
+          }
+        ]
+      },
+      {
+        "id": "economia",
+        "nome": "Economia",
+        "ancora": "economia",
+        "descricao": [
+          {
+            "tipo": "paragrafo",
+            "texto": "A Economia mede o funcionamento prático e cotidiano da sua sociedade quando ela se reúne para fazer o trabalho de fabricar e construir, comprar e vender. Quão diligente é a sua população? Ela é devotada a construir mais, maior e melhor, comercializando mercadorias, serviços e ideias? Se sim, seu reino provavelmente tem um robusto valor de Economia."
+          }
+        ]
+      },
+      {
+        "id": "lealdade",
+        "nome": "Lealdade",
+        "ancora": "lealdade",
+        "descricao": [
+          {
+            "tipo": "paragrafo",
+            "texto": "A Lealdade mede a vontade coletiva, o espírito e o senso de camaradagem que os cidadãos da sua nação possuem. O quanto eles confiam e dependem uns dos outros? Como respondem quando você convoca às armas ou promulga novas leis? Como reagem quando outras nações enviam espiões ou provocadores para as suas terras para causar problemas? Se eles apoiam a liderança do reino, o próprio reino tem um robusto valor de Lealdade."
+          }
+        ]
+      },
+      {
+        "id": "estabilidade",
+        "nome": "Estabilidade",
+        "ancora": "estabilidade",
+        "descricao": [
+          {
+            "tipo": "paragrafo",
+            "texto": "A Estabilidade mede a saúde física e o bem-estar da sua nação. Isto inclui sua infraestrutura e construções, o bem-estar do seu povo e o quão bem as coisas são protegidas e preservadas sob o seu governo. Quão cuidadosamente você preserva seus estoques e reservas, repara coisas quebradas e supre as necessidades da vida? Quão rápido você consegue se mobilizar para proteger seus cidadãos do perigo? Um reino que consegue lidar com prosperidade e desastre de maneira eficiente e efetiva tem um robusto valor de Estabilidade."
+          }
+        ]
+      }
+    ],
+    "visaoGeralModificadores": {
+      "titulo": "Visão Geral dos Modificadores de Atributo do Reino",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Cada modificador de atributo do Reino começa em 0, representando a média, mas, conforme as escolhas de criação de reino são feitas, estes valores mudam. Aplique melhorias de atributo (que aumentam um modificador em 1) ou defeitos de atributo (que diminuem um modificador em 1), da mesma maneira que melhorias e defeitos são aplicados aos modificadores de atributo de personagens. Os modificadores de atributo de Reino funcionam da mesma forma que os modificadores de atributo de personagens, conforme resumido na página 19 do *Pathfinder Livro do Jogador*."
+        }
+      ]
+    }
+  },
+  "passos": [
+    {
+      "numero": 1,
+      "id": "passo-1-conceito-do-reino",
+      "titulo": "Passo 1: Conceito do Reino",
+      "ancora": "passo-1-conceito-do-reino",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Construir um reino é uma experiência cooperativa que é otimizada quando todo o grupo está envolvido. Quando os PJs receberem uma licença para explorar e povoar uma parte das Terras Roubadas, os jogadores devem receber as regras de reino e trabalhar juntos para decidir o tipo de reino que querem estabelecer."
+        }
+      ],
+      "notas": [],
+      "formulas": []
+    },
+    {
+      "numero": 2,
+      "id": "passo-2-selecione-uma-licenca",
+      "titulo": "Passo 2: Selecione uma Licença",
+      "ancora": "passo-2-selecione-uma-licenca",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Começar um reino novo é um desafio intimidador, que exige quantidades significativas de financiamento e apoio para fazer tudo funcionar. Uma licença fornecida por uma entidade estabelecida concede ao reino um reforço muito necessário logo no início, normalmente manifestando-se como melhorias em dois modificadores de atributo do reino e um defeito em um terceiro valor. Na prática, uma licença reforça dois aspectos de um reino, mas um outro aspecto fica retido em benefício do titular da licença."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "A maioria das licenças aplica um defeito a um modificador de atributo específico, uma melhoria a outro modificador de atributo específico e uma melhoria \"livre\", que pode ser aplicada a qualquer atributo que a licença não afete especificamente. Por exemplo, a licença de conquista concede especificamente uma melhoria em Lealdade e um defeito em Cultura, então a melhoria livre pode ser aplicada em Economia ou Estabilidade."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "A maioria das licenças também concede ao reino a graduação de proficiência treinado em uma perícia predeterminada, mais um treinamento de perícia adicional que pode ser aplicado livremente a qualquer outra perícia. Se o reino já fosse se tornar treinado em uma perícia concedida pela sua escolha de licença, em vez disso ele se torna treinado em outra perícia à escolha dos jogadores."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Em *Kingmaker*, os PJs recebem a licença de Jamandi Aldori como agradecimento por lidarem com a ameaça representada pelo Lorde Gamo. (Fora de *Kingmaker*, o método pelo qual um reino garante uma licença pode variar, mas o método mais orgânico é o MJ conceder uma na forma de recompensa de missão.) De qualquer maneira, os PJs escolhem uma das cinco formas para sua licença, detalhadas a seguir."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Com o tempo, o reino dos PJs pode se tornar mais independente ou eles podem conseguir mais auxílio e apoio de outras nações. Nenhum destes desenvolvimentos substituirá ou ajustará as importantes melhorias e defeito iniciais que eles obtêm logo no início da história do reino — uma vez que os PJs tenham escolhido sua licença, as melhorias e o defeito que ela concede são permanentes."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Na ficha de reino, registre o tipo de licença que os PJs escolheram. Em uma folha separada, registre quais três atributos do reino receberam melhorias ou um defeito neste passo; consulte-a ao finalizar os modificadores de atributo no Passo 5."
+        }
+      ],
+      "notas": [],
+      "formulas": []
+    },
+    {
+      "numero": 3,
+      "id": "passo-3-escolha-uma-regiao-central",
+      "titulo": "Passo 3: Escolha uma Região Central",
+      "ancora": "passo-3-escolha-uma-regiao-central",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "O novo reino consiste em um único hexágono. Os PJs podem escolher qualquer hexágono (sujeito à aprovação do MJ) que eles tenham Reconhecido. Diga aos jogadores que é mais sensato selecionar um hexágono que já possua uma estrutura, já que seu primeiro assentamento — a capital — será localizado neste hexágono inicial. Observe que características de terreno podem conceder outros benefícios ao reino quando reivindicadas; veja [Características de Terreno](#caracteristicas-de-terreno)."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "A região central concede uma melhoria adicional a um dos modificadores de atributo do reino com base em uma característica de terreno significativa presente naquele hexágono. Se o hexágono possuir mais de uma característica de terreno, os PJs devem escolher apenas uma delas para fornecer a melhoria."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "A região central escolhida também influenciará os meios de subsistência dos habitantes do reino, concedendo a graduação de proficiência treinado em uma perícia predeterminada associada ao terreno, mais um treinamento de perícia adicional que pode ser aplicado livremente a qualquer outra perícia. Se o reino já fosse se tornar treinado em uma perícia concedida pela sua escolha de região central, em vez disso ele se torna treinado em outra perícia à escolha dos jogadores."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "A escolha de terreno feita aqui influencia o funcionamento da habilidade de reino [Região Predileta](#regiao-predileta)."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Na ficha de reino, registre o terreno de região central que os PJs escolheram. Em uma folha separada, registre qual atributo do reino recebeu uma melhoria neste passo; consulte-a ao finalizar os modificadores de atributo no Passo 5."
+        }
+      ],
+      "notas": [
+        {
+          "id": "fazendo-grandes-mudancas",
+          "titulo": "Fazendo Grandes Mudanças",
+          "ancora": "fazendo-grandes-mudancas",
+          "conteudo": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Em *Kingmaker*, o tipo de governo de um reino não pode ser alterado depois de escolhido. Caso o MJ deseje permitir uma mudança completa de regime, ela deve causar eventos significativos envolvendo uma aventura à parte ou, pelo menos, deve forçar os líderes PJs a enfrentarem vários turnos de Reino de anarquia. Uma exploração completa do potencial narrativo das mudanças de regime está além do escopo destas regras e da Trilha de Aventuras *Kingmaker*."
+            },
+            {
+              "tipo": "paragrafo",
+              "texto": "Dito isso, se os PJs estiverem realmente insatisfeitos com uma escolha que fizeram anteriormente em relação ao governo do reino — ou a qualquer outra escolha que não possa ser alterada com a atividade de reino [Retreinar](#retreinar) —, você deve considerar simplesmente deixar os jogadores refazerem suas escolhas e reconstruírem o reino com uma nova escolha de governo para manter a sua campanha em andamento!"
+            }
+          ],
+          "linhaInicio": 255,
+          "linhaFim": 260
+        }
+      ],
+      "formulas": []
+    },
+    {
+      "numero": 4,
+      "id": "passo-4-escolha-um-governo",
+      "titulo": "Passo 4: Escolha um Governo",
+      "ancora": "passo-4-escolha-um-governo",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Embora a terminologia usada em *Kingmaker* presuma que os PJs estabeleçam um reino feudal no qual um monarca governa a região, o feudalismo não é a única forma de governo disponível. Se os PJs decidirem por um tipo diferente de governo, ajuste os nomes de certas funções de liderança como desejar. As mecânicas destas regras permanecem as mesmas."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "A escolha de governo concede três melhorias aos modificadores de atributo do reino. Duas melhoram atributos específicos, enquanto a terceira é uma melhoria livre que pode ser aplicada a qualquer modificador de atributo que não seja um dos dois que foram melhorados especificamente. O tipo de governo também concede ao reino a graduação de proficiência treinado em duas perícias específicas e concede um [Talento de Reino](#talentos-de-reino) bônus, ignorando seu requisito de nível."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Na ficha de reino, registre o tipo de governo que os PJs escolheram, quais duas perícias receberam treinamento e qual talento de Reino os PJs receberam. Em uma folha separada, registre quais três atributos do reino receberam uma melhoria neste passo; consulte-a ao finalizar os modificadores de atributo no Passo 5."
+        }
+      ],
+      "notas": [],
+      "formulas": []
+    },
+    {
+      "numero": 5,
+      "id": "passo-5-finalize-os-modificadores-de-atributo",
+      "titulo": "Passo 5: Finalize os Modificadores de Atributo",
+      "ancora": "passo-5-finalize-os-modificadores-de-atributo",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Quando os jogadores tiverem escolhido a licença, a região central e o governo do reino, finalize os modificadores de atributo do reino. Primeiro, escolha três atributos de reino diferentes para receber melhorias adicionais. Em seguida, some as melhorias e os defeitos que o reino recebeu para cada atributo e registre o modificador de atributo final na ficha de reino."
+        }
+      ],
+      "notas": [],
+      "formulas": []
+    },
+    {
+      "numero": 6,
+      "id": "passo-6-registre-os-detalhes-do-reino",
+      "titulo": "Passo 6: Registre os Detalhes do Reino",
+      "ancora": "passo-6-registre-os-detalhes-do-reino",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Os PJs devem escolher um nome para o seu reino. Registre-o na ficha de reino junto com as estatísticas iniciais a seguir."
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "O nível do reino (veja [Subindo Seu Reino de Nível](#subindo-seu-reino-de-nivel)) é 1, e seu nível máximo é igual ao nível do grupo.",
+            "O Tamanho do reino ([Tamanho do Reino](#tamanho-do-reino)) é 1.",
+            "O Dado de Recursos do reino ([Dado de Recursos](#dado-de-recursos)) é um d4, e seu total de Dados de Recursos é 5.",
+            "A CD de Controle do reino ([CD de Controle](#cd-de-controle)) é 14.",
+            "O Consumo do reino ([Pagar o Consumo](#pagar-o-consumo)) é 0.",
+            "A Desordem do reino ([Desordem](#desordem)) é 0.",
+            "Todas as quatro Ruínas ([Ruína](#ruina)) começam em 0, e o limiar inicial de cada Ruína é 8.",
+            "Os estoques iniciais de materiais do reino ([Materiais](#materiais)) são 0, e o limite máximo de armazenamento para cada um é 4."
+          ]
+        }
+      ],
+      "notas": [],
+      "formulas": []
+    },
+    {
+      "numero": 7,
+      "id": "passo-7-escolha-os-lideres",
+      "titulo": "Passo 7: Escolha os Líderes",
+      "ancora": "passo-7-escolha-os-lideres",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Todo reino precisa de líderes e, em *Kingmaker*, pressupõe-se que estes líderes incluem os PJs (embora, se o grupo tiver mais de oito PJs, nem todos os PJs terão funções de liderança). As regras completas para funções de liderança começam em [Funções de Liderança](#funcoes-de-lideranca)."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Primeiro, atribua uma função de liderança diferente para cada PJ. É melhor que o grupo trabalhe junto para designar estas funções. Depois, atribua quaisquer funções remanescentes a PdMs com os quais os PJs tenham se aliado e que sejam capazes e estejam dispostos a servir em uma função de liderança. Assim que todas as oito funções de liderança forem designadas, os PJs recebem 60 XP de reino como uma recompensa de conquista ([Recompensas de XP de Conquista](#recompensas-de-xp-de-conquista)); registre-o na ficha de reino."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Estas atribuições iniciais de liderança acontecem como parte da fundação do reino e não exigem uma atividade de reino para ocorrer. Uma vez que o reino esteja estabelecido, ajustar a liderança exige o uso da atividade de reino [Nova Liderança](#nova-lideranca)."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Em seguida, aplique a graduação de proficiência treinado a 4 [Perícias de Reino](#pericias-de-reino) diferentes. Você não pode escolher perícias que já tenham recebido treinamento pela sua escolha de licença, tipo de governo ou região central. Estas graduações de proficiência não podem ser reatribuídas posteriormente."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Na ficha de reino, registre o líder que você designou para cada função. Por fim, registre as quatro perícias nas quais sua nação recebeu treinamento."
+        }
+      ],
+      "notas": [],
+      "formulas": []
+    },
+    {
+      "numero": 8,
+      "id": "passo-8-primeira-aldeia",
+      "titulo": "Passo 8: Primeira Aldeia",
+      "ancora": "passo-8-primeira-aldeia",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Em algum lugar nesse hexágono da região central encontra-se a primeira aldeia do reino — a capital. As regras para fundar assentamentos começam em [Assentamentos](#assentamentos), mas os jogadores podem pular o Passo 1 e o Passo 2 desse processo ao fundar esta aldeia. Como esta é a primeira aldeia deles, os PJs recebem 40 XP de reino como uma recompensa de conquista ([Recompensas de XP de Conquista](#recompensas-de-xp-de-conquista)); registre-o na ficha de reino, junto com o nome da capital. Se o local que os PJs escolheram possuir quaisquer estruturas estabelecidas listadas nos recursos do hexágono no Capítulo 2, posicione-as nos blocos escolhidos pelos PJs em um [Mapa Urbano](#o-mapa-urbano). (Os PJs não adicionarão novas estruturas ao assentamento antes do primeiro turno de Reino.)"
+        }
+      ],
+      "notas": [],
+      "formulas": []
+    },
+    {
+      "numero": 9,
+      "id": "passo-9-calcule-os-modificadores-de-pericia",
+      "titulo": "Passo 9: Calcule os Modificadores de Perícia",
+      "ancora": "passo-9-calcule-os-modificadores-de-pericia",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Com as grandes decisões tomadas, é hora de calcular os modificadores para cada uma das perícias do reino. Cada perícia está associada a um atributo específico (veja [Perícias de Reino](#pericias-de-reino)), e o modificador inicial de cada perícia consiste no modificador de atributo do atributo associado mais um bônus de proficiência. (Há vários outros tipos de bônus e penalidades que podem afetar os modificadores de perícia posteriormente na campanha; deixe esses espaços vazios por enquanto.)"
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Se um reino não for proficiente em uma perícia, o bônus de proficiência é +0; se um reino for treinado em uma perícia, o bônus de proficiência é o nível desse reino mais 2. (Não é possível alcançar graduações de proficiência além de treinado até o 2º nível.)"
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Por exemplo, a perícia Agricultura está associada à Estabilidade. Se o modificador de Estabilidade do reino for +1 e ele for destreinado em Agricultura, então seu modificador de perícia de Agricultura é +1. Porém, se esse reino de 1º nível for treinado em Agricultura, adicione a isso um bônus de proficiência de 3 (o nível do reino mais 2)."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Calcule os modificadores iniciais de todas as perícias e registre-os na ficha de reino."
+        }
+      ],
+      "notas": [],
+      "formulas": [
+        {
+          "id": "formula",
+          "expressoes": [
+            "Modificador Inicial = modificador do atributo chave da perícia + bônus de proficiência"
+          ],
+          "linhaInicio": 401,
+          "linhaFim": 403
+        }
+      ]
+    },
+    {
+      "numero": 10,
+      "id": "passo-10-fama-ou-infamia",
+      "titulo": "Passo 10: Fama ou Infâmia?",
+      "ancora": "passo-10-fama-ou-infamia",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Por fim, os PJs devem decidir se querem que o reino comece com fama ou infâmia. Um reino famoso procura estimular seus cidadãos, forjar alianças com vizinhos ou se opor ao avanço da crueldade, enquanto um reino infame usa seus cidadãos como recursos, enfraquece e sabota seus vizinhos ou busca ativamente a guerra. É uma simplificação excessiva chamar um reino famoso de reino \"bom\" ou um reino infame de reino \"maligno\", e elementos perturbadores como crime ou corrupção prejudicarão um reino infame tão certamente quanto um famoso. Escolha Fama ou Infâmia e adicione um ponto ao marcador apropriado na ficha de reino."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Por fim, adicione neste momento um campo na ficha de reino para registrar o Renome."
+        }
+      ],
+      "notas": [],
+      "formulas": []
+    }
+  ],
+  "licencas": [
+    {
+      "id": "aberta",
+      "slug": "aberta",
+      "nome": "Aberta",
+      "subtitulo": "Licença",
+      "descricao": "Se preferir ser um verdadeiro agente livre e desbravador fazendo valer seu próprio direito, você pode simplesmente escolher uma licença aberta sem restrições — e sem nenhum apoio direto. Neste caso, a Senhora Jamandi aplaude a sua coragem e autoconfiança, mas alerta que estabelecer um reino não é uma tarefa fácil. Uma licença aberta concede uma única melhoria de atributo para qualquer modificador de atributo, e a nova nação não possui nenhum defeito de atributo integrado.",
+      "melhoriasAtributo": "uma melhoria de atributo livre",
+      "defeitoAtributo": "nenhum",
+      "periciasConcedidas": "dois treinamentos de perícia livres",
+      "linhaInicio": 117,
+      "linhaFim": 129
+    },
+    {
+      "id": "concessao",
+      "slug": "concessao",
+      "nome": "Concessão",
+      "subtitulo": "Licença",
+      "descricao": "Seu patrono concede uma grande quantia de financiamento e outros recursos sem restrições quanto à natureza do desenvolvimento do seu reino — mas exige que você empregue muitos dos cidadãos e aliados dele. A riqueza e os suprimentos da sua nação estão garantidos, mas uma parcela dos residentes do seu reino tem lealdades divididas entre a sua nação e a do seu patrocinador.",
+      "melhoriasAtributo": "Economia, mais uma melhoria de atributo livre",
+      "defeitoAtributo": "Lealdade",
+      "periciasConcedidas": "Indústria, mais um treinamento de perícia livre",
+      "linhaInicio": 133,
+      "linhaFim": 145
+    },
+    {
+      "id": "conquista",
+      "slug": "conquista",
+      "nome": "Conquista",
+      "subtitulo": "Licença",
+      "descricao": "Seus patrocinadores conquistaram uma área e seus líderes anteriores foram derrotados ou até mesmo mortos. Esta licença coloca você no comando de parte deste território conquistado (ou terra abandonada pelo inimigo derrotado) e ordena que você a mantenha e pacifique em nome do seu patrono. O povo é particularmente dedicado e favorável ao seu governo (mesmo que parcialmente por medo), mas a ameaça constante de uma possível guerra prejudica as artes e torna difícil para os cidadãos relaxarem de verdade. Se optar por esta licença, será solicitado que você estruture seu reino contra Pitax.",
+      "melhoriasAtributo": "Lealdade, mais uma melhoria de atributo livre",
+      "defeitoAtributo": "Cultura",
+      "periciasConcedidas": "Artes Bélicas, mais um treinamento de perícia livre",
+      "linhaInicio": 147,
+      "linhaFim": 159
+    },
+    {
+      "id": "expansao",
+      "slug": "expansao",
+      "nome": "Expansão",
+      "subtitulo": "Licença",
+      "descricao": "Seu patrono coloca você no comando de um domínio adjacente a terras já povoadas, com a expectativa de que sua nação permaneça uma forte aliada. O maior apoio da nação do seu patrono ajuda a fortalecer a sociedade do seu próprio reino, mas esta dependência maior significa que oscilações nas fortunas do seu aliado podem prejudicar a segurança do seu próprio reino. Se selecionar esta licença, a Senhora Jamandi espera que você continue sendo um forte aliado de Restov.",
+      "melhoriasAtributo": "Cultura, mais uma melhoria de atributo livre",
+      "defeitoAtributo": "Estabilidade",
+      "periciasConcedidas": "Exploração, mais um treinamento de perícia livre",
+      "linhaInicio": 161,
+      "linhaFim": 173
+    },
+    {
+      "id": "exploracao",
+      "slug": "exploracao",
+      "nome": "Exploração",
+      "subtitulo": "Licença",
+      "descricao": "Seu patrocinador quer que você explore, limpe e povoe uma área selvagem ao longo da fronteira do próprio território dele. Sua licença ajuda a garantir estruturas iniciais (ou suprimentos para criá-las), ao custo de contrair dívidas financeiras.",
+      "melhoriasAtributo": "Estabilidade, mais uma melhoria de atributo livre",
+      "defeitoAtributo": "Economia",
+      "periciasConcedidas": "Ecossistema, mais um treinamento de perícia livre",
+      "linhaInicio": 175,
+      "linhaFim": 187
+    }
+  ],
+  "regioesCentrais": [
+    {
+      "id": "colina-ou-planicie",
+      "slug": "colina-ou-planicie",
+      "nome": "Colina ou Planície",
+      "subtitulo": "Região Central",
+      "descricao": "Sua nação começa em uma área fácil de atravessar. Isto se reflete no temperamento dos seus cidadãos; eles valorizam o fato de sua escolha tornar a vida deles um pouco mais fácil.",
+      "melhoriaAtributo": "Lealdade",
+      "periciasConcedidas": "Agricultura, mais um treinamento de perícia livre",
+      "linhaInicio": 205,
+      "linhaFim": 215
+    },
+    {
+      "id": "floresta-ou-pantano",
+      "slug": "floresta-ou-pantano",
+      "nome": "Floresta ou Pântano",
+      "subtitulo": "Região Central",
+      "descricao": "Sua nação começa em zonas arborizadas ou pantanosas, então não há escassez de recursos naturais ou maravilhas para estimular a imaginação e o humor dos seus cidadãos.",
+      "melhoriaAtributo": "Cultura",
+      "periciasConcedidas": "Ecossistema, mais um treinamento de perícia livre",
+      "linhaInicio": 217,
+      "linhaFim": 227
+    },
+    {
+      "id": "lago-ou-rio",
+      "slug": "lago-ou-rio",
+      "nome": "Lago ou Rio",
+      "subtitulo": "Região Central",
+      "descricao": "Ao estabelecer sua nação nas margens de um lago ou rio, você garante um mecanismo integrado para o comércio. Mesmo antes de uma estrada ser construída, mercadores e viajantes podem chegar ao seu assentamento com relativa facilidade de barco.",
+      "melhoriaAtributo": "Economia",
+      "periciasConcedidas": "Náutica, mais um treinamento de perícia livre",
+      "linhaInicio": 229,
+      "linhaFim": 239
+    },
+    {
+      "id": "montanha-ou-ruinas",
+      "slug": "montanha-ou-ruinas",
+      "nome": "Montanha ou Ruínas",
+      "subtitulo": "Região Central",
+      "descricao": "Sua nação é fundada nas montanhas ou inclui um local significativo em ruínas, e usa estas características naturais ou artificiais para reforçar a defesa. Seus cidadãos tendem a ser fortes e resistentes, quando não obstinados ao extremo.",
+      "melhoriaAtributo": "Estabilidade",
+      "periciasConcedidas": "Defesa, mais um treinamento de perícia livre",
+      "linhaInicio": 241,
+      "linhaFim": 251
+    }
+  ],
+  "governos": [
+    {
+      "id": "despotismo",
+      "slug": "despotismo",
+      "nome": "Despotismo",
+      "subtitulo": "Governo",
+      "descricao": "O governo da sua nação é centrado em um único indivíduo que tomou ou herdou o comando e cuja autoridade é absoluta. O governante deste reino ainda mantém conselheiros e assistentes, mas apenas enquanto obedecerem aos caprichos do governante.",
+      "melhoriasAtributo": "Estabilidade e Economia, mais uma melhoria de atributo livre",
+      "proficienciasPericia": "Intriga e Artes Bélicas",
+      "talentoBonus": "Coibir Dissidência",
+      "linhaInicio": 270,
+      "linhaFim": 282
+    },
+    {
+      "id": "feudalismo",
+      "slug": "feudalismo",
+      "nome": "Feudalismo",
+      "subtitulo": "Governo",
+      "descricao": "O governo da sua nação pertence a uma família real dinástica, embora boa parte do poder real seja distribuída entre seus vassalos e feudos.",
+      "melhoriasAtributo": "Estabilidade e Cultura, mais uma melhoria de atributo livre",
+      "proficienciasPericia": "Defesa e Comércio",
+      "talentoBonus": "Feudos Fortificados",
+      "linhaInicio": 284,
+      "linhaFim": 296
+    },
+    {
+      "id": "oligarquia",
+      "slug": "oligarquia",
+      "nome": "Oligarquia",
+      "subtitulo": "Governo",
+      "descricao": "O governo da sua nação é determinado por um conselho de líderes influentes que tomam decisões por todos os demais.",
+      "melhoriasAtributo": "Lealdade e Economia, mais uma melhoria de atributo livre",
+      "proficienciasPericia": "Artes e Indústria",
+      "talentoBonus": "Comercialização Privilegiada",
+      "linhaInicio": 302,
+      "linhaFim": 314
+    },
+    {
+      "id": "republica",
+      "slug": "republica",
+      "nome": "República",
+      "subtitulo": "Governo",
+      "descricao": "Sua nação escolhe a liderança entre seus próprios cidadãos. Representantes eleitos se reúnem em órgãos parlamentares para guiar a nação.",
+      "melhoriasAtributo": "Estabilidade e Lealdade, mais uma melhoria de atributo livre",
+      "proficienciasPericia": "Engenharia e Política",
+      "talentoBonus": "Unir Esforços",
+      "linhaInicio": 316,
+      "linhaFim": 328
+    },
+    {
+      "id": "taumocracia",
+      "slug": "taumocracia",
+      "nome": "Taumocracia",
+      "subtitulo": "Governo",
+      "descricao": "Sua nação é governada pelos mais competentes em magia, usando o conhecimento e o poder que possuem para determinar as melhores maneiras de governar. Embora o tipo de magia exercida pelos governantes da nação possa ajustar seus temas (ou até mesmo seu nome — uma taumocracia dirigida por conjuradores divinos seria uma teocracia, por exemplo), os detalhes abaixo permanecem os mesmos, quer se trate de magia arcana, divina, ocultista, primal ou qualquer combinação das quatro.",
+      "melhoriasAtributo": "Economia e Cultura, mais uma melhoria de atributo livre",
+      "proficienciasPericia": "Folclore e Magia",
+      "talentoBonus": "Magia Pragmática",
+      "linhaInicio": 330,
+      "linhaFim": 342
+    },
+    {
+      "id": "campesinato",
+      "slug": "campesinato",
+      "nome": "Campesinato",
+      "subtitulo": "Governo",
+      "descricao": "Sua nação é descentralizada e depende de líderes e cidadãos locais para lidar com questões governamentais, enviando representantes entre si conforme necessário para tratar de assuntos que dizem respeito a mais de uma localidade.",
+      "melhoriasAtributo": "Lealdade e Cultura, mais uma melhoria de atributo livre",
+      "proficienciasPericia": "Agricultura e Ecossistema",
+      "talentoBonus": "Dar um Jeito",
+      "linhaInicio": 344,
+      "linhaFim": 356
+    }
+  ]
+}

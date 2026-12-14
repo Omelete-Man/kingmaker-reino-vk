@@ -1,0 +1,260 @@
+@import "./styles/fonts.css";
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: 'Taroca', 'Cinzel', Georgia, serif;
+  --font-heading: 'FF Good Pro Wide', 'Oswald', sans-serif;
+  --font-body: 'Sabon', 'Crimson Pro', Georgia, serif;
+  --font-ui: 'FF Good Pro Wide', 'Barlow', system-ui, sans-serif;
+}
+
+:root {
+  /* Tema Claro — Pergaminho Pathfinder */
+  --bg-page: #f6f1e4;
+  --bg-surface: #fbf8f1;
+  --bg-subtle: #ede4ce;
+  --bg-elevated: #efe7d3;
+  --bg-rules: #efe9da;
+  --bg-math: #f0e8d5;
+  --border-color: #d8cca8;
+  --border-strong: #c5a059;
+  --text-primary: #1f1a17;
+  --text-secondary: #574d45;
+  --text-muted: #6f6255;
+  --accent: #5e0000;
+  --accent-hover: #7a1414;
+  --accent-soft: #f1dfdf;
+  --secondary: #234b3a;
+  --secondary-soft: #dfece6;
+  --gold: #c5a059;
+  --gold-border: #d8be82;
+  --gold-soft: #f3e9cf;
+  --trait-bg: #522e2c;
+  --trait-green-bg: #234b3a;
+  --table-head-bg: #5e0000;
+  --table-head-text: #fbf8f1;
+  --table-row-alt: #efe7d3;
+}
+
+.dark {
+  /* Tema Escuro — Couro e Bronze */
+  --bg-page: #181512;
+  --bg-surface: #221e1a;
+  --bg-subtle: #2b2520;
+  --bg-elevated: #29241f;
+  --bg-rules: #2b2520;
+  --bg-math: #2b2520;
+  --border-color: #3f362c;
+  --border-strong: #6e5a3d;
+  --text-primary: #efe6d5;
+  --text-secondary: #b8ac99;
+  --text-muted: #988b78;
+  --accent: #a8322d;
+  --accent-hover: #c2423d;
+  --accent-soft: #3a1f1d;
+  --secondary: #3d7a5f;
+  --secondary-soft: #1f332a;
+  --gold: #d4b06a;
+  --gold-border: #d4b06a;
+  --gold-soft: #342a1b;
+  --trait-bg: #5a2523;
+  --trait-green-bg: #27513e;
+  --table-head-bg: #4d1715;
+  --table-head-text: #efe6d5;
+  --table-row-alt: #28231e;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--bg-page);
+    color: var(--text-primary);
+    -webkit-font-smoothing: antialiased;
+  }
+
+  body {
+    background-color: var(--bg-page);
+    background-image:
+      radial-gradient(ellipse at 20% 0%, rgba(197, 160, 89, 0.08), transparent 55%),
+      radial-gradient(ellipse at 85% 100%, rgba(94, 0, 0, 0.05), transparent 55%);
+    color: var(--text-primary);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  .dark body {
+    background-image:
+      radial-gradient(ellipse at 20% 0%, rgba(212, 176, 106, 0.05), transparent 55%),
+      radial-gradient(ellipse at 85% 100%, rgba(168, 50, 45, 0.06), transparent 55%);
+  }
+
+  input,
+  select,
+  button,
+  table {
+    font-family: var(--font-ui);
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-ui {
+  font-family: var(--font-ui);
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  background-color: var(--bg-surface);
+  border: 1px solid var(--border-color);
+}
+
+.surface-subtle {
+  background-color: var(--bg-subtle);
+  border: 1px solid var(--border-color);
+}
+
+.surface-elevated {
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border-color);
+}
+
+.text-ink {
+  color: var(--text-primary);
+}
+
+.text-ink-secondary {
+  color: var(--text-secondary);
+}
+
+.text-ink-muted {
+  color: var(--text-muted);
+}
+
+.text-crimson {
+  color: var(--accent);
+}
+
+.text-kingmaker {
+  color: var(--secondary);
+}
+
+.text-gold {
+  color: var(--gold);
+}
+
+.border-parchment {
+  border-color: var(--border-color);
+}
+
+/* Blocos icônicos PF2e */
+.pf-item-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding-bottom: 0.35rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+.pf-item-title {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.025em;
+  color: var(--accent);
+  line-height: 1.2;
+}
+
+.dark .pf-item-title {
+  color: #e8b9a9;
+}
+
+.pf-item-type {
+  font-family: var(--font-heading);
+  text-transform: uppercase;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--accent);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.dark .pf-item-type {
+  color: var(--gold);
+}
+
+.pf-trait {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.125rem 0.45rem;
+  font-family: var(--font-heading);
+  font-size: 11px;
+  line-height: 1.15;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #ffffff;
+  background-color: var(--trait-bg);
+  border: 2px solid var(--gold-border);
+  border-radius: 2px;
+}
+
+.pf-trait-green {
+  background-color: var(--trait-green-bg);
+}
+
+.pf-hanging {
+  padding-left: 1rem;
+  text-indent: -1rem;
+}
+
+.pf-note-box {
+  background-color: var(--bg-subtle);
+  border-top: 3px solid var(--secondary);
+  border-bottom: 3px solid var(--secondary);
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+}
+
+.pf-rules-box {
+  background-color: var(--bg-rules);
+  border: 1px solid var(--border-color);
+  border-left: 4px solid var(--accent);
+}
+
+.pf-math-box {
+  background-color: var(--bg-math);
+  border: 3px double var(--gold);
+  text-align: center;
+}
+
+/* Barra de rolagem discreta */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 9999px;
+}

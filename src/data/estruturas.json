@@ -1,0 +1,4049 @@
+{
+  "titulo": "Estruturas de Assentamento",
+  "ancora": "estruturas-de-assentamento",
+  "introducao": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Apresentados a seguir estão os blocos de estatísticas para uma ampla variedade de estruturas que servem a diversos propósitos em assentamentos, tanto para reforçar as estatísticas do reino quanto os recursos dos PJs. Incentive seus PJs a criarem nomes específicos e evocativos para as estruturas individuais que construírem!"
+    }
+  ],
+  "formatoEstrutura": {
+    "id": "nome-da-estrutura",
+    "titulo": "Nome da Estrutura",
+    "subtitulo": "Estrutura Nível",
+    "descricao": "O nível de uma estrutura indica o nível mínimo de reino necessário para construí-la. Cada estrutura possui traços que transmitem suas propriedades. **Requerimentos** são restrições ao assentamento, bloco ou lote no qual a estrutura será construída que devem ser atendidas antes do início da construção. O traço **Imóvel** indica que a estrutura é um conjunto de locais fechados, enquanto o traço **Pátio** indica que a estrutura é primariamente um local ao ar livre. **Infraestrutura** indica que a estrutura beneficia todos os lotes em um Mapa Urbano sem ocupar um lote. (Para uma metrópole, isso significa que você precisará construir Infraestrutura separadamente para cada Mapa Urbano que compõe o assentamento.) Cada estrutura desse tipo só pode ser construída uma vez por Mapa Urbano, a menos que a descrição individual da estrutura especifique o contrário. Você só pode gastar PR igual ao tamanho do seu Dado de Recursos em estruturas com o traço Infraestrutura. O traço **Edifício** concede seus benefícios a um assentamento apenas uma vez; se você construir essa estrutura uma vez adicional no mesmo assentamento, ela é puramente cosmética. Você só pode gastar PR igual ao tamanho do seu Dado de Recursos a cada turno ao construir estruturas com o traço Edifício. Uma estrutura com o traço **Cívico** concede múltiplos benefícios, sendo o principal deles conceder a um assentamento seu próprio turno durante a fase de Atividade, que ele pode gastar em atividades Cívicas dentro do assentamento e em atividades de Região em sua área de influência; qualquer assentamento só pode se beneficiar de uma única estrutura com o traço Cívico. Uma estrutura **Residencial** ajuda a abrigar os cidadãos do assentamento; um assentamento exige pelo menos um lote Residencial por bloco para evitar ficar Superlotado. Você pode gastar PR igual a três vezes o tamanho do seu Dado de Recursos ao construir estruturas com o traço Residencial. O traço **Famoso** aumenta seu valor de Fama quando a estrutura é construída, enquanto o traço **Infame** faz o mesmo para seu valor de Infâmia. Algumas estruturas possuem tanto o traço Famoso quanto o traço Infame; neste caso, os PJs escolhem um dos dois para aumentar. Um breve texto descritivo completa o topo do bloco de estatísticas da estrutura.",
+    "lotes": "O número de lotes contíguos que a estrutura ocupa no Mapa Urbano.",
+    "custo": "O custo em PR (ou seu PR máximo de construção por turno, se for menor) e Materiais (se houver) que você deve gastar para tentar o teste de Construir Estrutura.",
+    "construcao": "Esta entrada lista a perícia, a graduação de proficiência e a CD necessárias para o teste de Construir Estrutura.",
+    "aprimora": "Algumas estruturas podem ser aprimoradas para uma forma mais avançada da estrutura existente, como aprimorar um Santuário para um Templo. Se você aprimorar uma estrutura, subtraia o custo em PR e Materiais usado para construir a estrutura original do custo da nova estrutura. Quando a nova estrutura estiver completa, seus efeitos substituem os da estrutura anterior. Você não pode aprimorar uma estrutura para uma que ocupe mais lotes se não houver espaço no bloco para o tamanho da nova estrutura. (Você não precisa construir a forma inferior de uma estrutura antes de construir a forma avançada.)",
+    "bonusDeItem": "Esta entrada indica os bônus de item que a estrutura concede para atividades específicas realizadas no assentamento ou na área de influência dele. Estes são bônus de item, mas acumulam-se com os concedidos por estruturas dentro do mesmo assentamento, até o bônus de item máximo daquele assentamento ([Tipos de Assentamento](#tipos-de-assentamento)).",
+    "ruina": "Algumas estruturas impactam a sociedade negativamente. Se esta estrutura fizer isso, ela aumentará uma ou mais das Ruínas do seu reino quando for construída; este aumento ocorre apenas uma vez, quando a estrutura é construída. Aumentos de Ruína aplicados desta forma não são removidos se a estrutura for demolida posteriormente.",
+    "efeitos": "Todos os efeitos de jogo adicionais que a estrutura concede ao seu reino são listados aqui. Em muitos casos, estes efeitos concedem bônus de item aos PJs enquanto estiverem no assentamento, mas, diferentemente daqueles concedidos pelo Bônus de Item acima, os bônus de item encontrados nesta seção do bloco de estatísticas não se acumulam com outros bônus de item. Salvo indicação contrária, os efeitos nesta seção aplicam-se apenas dentro deste assentamento; eles não se aplicam às áreas influenciadas por este assentamento.",
+    "linhaInicio": 2568,
+    "linhaFim": 2588
+  },
+  "estruturas": [
+    {
+      "id": "conjunto-habitacional",
+      "slug": "conjunto-habitacional",
+      "nome": "Conjunto Habitacional",
+      "ancora": "conjunto-habitacional",
+      "subtitulo": "Estrutura 0",
+      "nivel": 0,
+      "nivelTexto": "0",
+      "tracos": [
+        "imóvel",
+        "residencial"
+      ],
+      "requerimentos": null,
+      "descricao": "Conjuntos habitacionais são favelas construídas às pressas com habitações multifamiliares densamente agrupadas que são baratas e rápidas de construir.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "1 PR, 1 Madeira",
+        "pr": 1,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria CD 14",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "destreinado",
+        "cd": 14
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "casas"
+      ],
+      "aprimoraParaTexto": "casas",
+      "bonusDeItem": null,
+      "ruina": "+1 em uma Ruína à sua escolha",
+      "efeitos": "Na primeira vez em que você construir conjuntos habitacionais a cada turno de Reino, reduza a Desordem em 1.",
+      "linhaInicio": 2600,
+      "linhaFim": 2617
+    },
+    {
+      "id": "detrito",
+      "slug": "detrito",
+      "nome": "Detrito",
+      "ancora": "detrito",
+      "subtitulo": "Estrutura —",
+      "nivel": null,
+      "nivelTexto": "—",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma pilha desagradável de detritos preenche este lote.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "—",
+        "pr": null,
+        "materiais": []
+      },
+      "construcao": {
+        "texto": "—",
+        "pericias": [],
+        "graduacao": null,
+        "cd": null
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": null,
+      "ruina": null,
+      "efeitos": "Detrito é criado acidentalmente, como resultado de certos eventos de reino ou de uma atividade Demolir fracassada. Você não pode construir em um lote com detrito; ele deve ser removido por meio de uma atividade Demolir bem-sucedida.",
+      "linhaInicio": 2619,
+      "linhaFim": 2632
+    },
+    {
+      "id": "casas",
+      "slug": "casas",
+      "nome": "Casas",
+      "ancora": "casas",
+      "subtitulo": "Estrutura 1",
+      "nivel": 1,
+      "nivelTexto": "1",
+      "tracos": [
+        "imóvel",
+        "residencial"
+      ],
+      "requerimentos": null,
+      "descricao": "Casas fornecem um bairro de habitações unifamiliares e multifamiliares para seus cidadãos.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "3 PR, 1 Madeira",
+        "pr": 3,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria CD 15",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "destreinado",
+        "cd": 15
+      },
+      "aprimoraDe": [
+        "conjunto habitacional"
+      ],
+      "aprimoraDeTexto": "conjunto habitacional",
+      "aprimoraPara": [
+        "mansão",
+        "orfanato"
+      ],
+      "aprimoraParaTexto": "mansão ou orfanato",
+      "bonusDeItem": null,
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir casas a cada turno de Reino, reduza a Desordem em 1.",
+      "linhaInicio": 2636,
+      "linhaFim": 2653
+    },
+    {
+      "id": "celeiro",
+      "slug": "celeiro",
+      "nome": "Celeiro",
+      "ancora": "celeiro",
+      "subtitulo": "Estrutura 1",
+      "nivel": 1,
+      "nivelTexto": "1",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um celeiro consiste em silos e armazéns para o armazenamento de grãos e outros alimentos conservados.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "12 PR, 2 Madeira",
+        "pr": 12,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Agricultura (treinado) CD 15",
+        "pericias": [
+          "Agricultura"
+        ],
+        "graduacao": "treinado",
+        "cd": 15
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Estabelecer Terra Agrícola",
+      "ruina": null,
+      "efeitos": "Cada celeiro no seu reino aumenta sua capacidade máxima de Material de Alimentos em 1.",
+      "linhaInicio": 2655,
+      "linhaFim": 2670
+    },
+    {
+      "id": "cemiterio",
+      "slug": "cemiterio",
+      "nome": "Cemitério",
+      "ancora": "cemiterio",
+      "subtitulo": "Estrutura 1",
+      "nivel": 1,
+      "nivelTexto": "1",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": null,
+      "descricao": "Um cemitério reserva um terreno para enterrar os mortos e também pode incluir criptas na superfície ou catacumbas subterrâneas.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "4 PR, 1 Pedra",
+        "pr": 4,
+        "materiais": [
+          {
+            "tipo": "Pedra",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Folclore CD 15",
+        "pericias": [
+          "Folclore"
+        ],
+        "graduacao": "destreinado",
+        "cd": 15
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": null,
+      "ruina": null,
+      "efeitos": "Dar aos cidadãos um lugar para enterrar e lembrar seus entes queridos falecidos ajuda a amenizar a Desordem adquirida em eventos perigosos. Se você tiver pelo menos um cemitério em um assentamento, reduza a Desordem adquirida em quaisquer eventos perigosos de assentamento naquele assentamento específico em 1 (até o máximo de 4 para quatro cemitérios). A presença de um cemitério fornece efeitos adicionais durante certos eventos de reino.",
+      "linhaInicio": 2672,
+      "linhaFim": 2685
+    },
+    {
+      "id": "cervejaria",
+      "slug": "cervejaria",
+      "nome": "Cervejaria",
+      "ancora": "cervejaria",
+      "subtitulo": "Estrutura 1",
+      "nivel": 1,
+      "nivelTexto": "1",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma cervejaria é dedicada à manufatura de bebidas alcoólicas, seja cerveja, vinho ou destilados. Esta construção pode representar engarrafadores, vinhedos ou até mesmo estruturas que produzem bebidas não alcoólicas.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "6 PR, 2 Madeira",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Agricultura CD 15",
+        "pericias": [
+          "Agricultura"
+        ],
+        "graduacao": "destreinado",
+        "cd": 15
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Estabelecer Acordo Comercial",
+      "ruina": null,
+      "efeitos": "Quando você construir uma cervejaria, reduza a Desordem em 1, contanto que tenha menos de 4 cervejarias no assentamento naquele momento.",
+      "linhaInicio": 2689,
+      "linhaFim": 2704
+    },
+    {
+      "id": "estalagem",
+      "slug": "estalagem",
+      "nome": "Estalagem",
+      "ancora": "estalagem",
+      "subtitulo": "Estrutura 1",
+      "nivel": 1,
+      "nivelTexto": "1",
+      "tracos": [
+        "imóvel",
+        "residencial"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma estalagem fornece um local seguro e protegido para os visitantes de um assentamento descansarem.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "10 PR, 2 Madeira",
+        "pr": 10,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio CD 15",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "destreinado",
+        "cd": 15
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Contratar Aventureiros e em Limpar Hexágono (Exploração)",
+      "ruina": null,
+      "efeitos": null,
+      "linhaInicio": 2706,
+      "linhaFim": 2719
+    },
+    {
+      "id": "herbalista",
+      "slug": "herbalista",
+      "nome": "Herbalista",
+      "ancora": "herbalista",
+      "subtitulo": "Estrutura 1",
+      "nivel": 1,
+      "nivelTexto": "1",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um herbalista consiste em pequenas hortas medicinais cuidadas por aqueles com conhecimento sobre ervas e seus usos para curar ou ferir, bem como uma vitrine para clientes.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "8 PR, 1 Madeira",
+        "pr": 8,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Ecossistema CD 15",
+        "pericias": [
+          "Ecossistema"
+        ],
+        "graduacao": "destreinado",
+        "cd": 15
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "hospital"
+      ],
+      "aprimoraParaTexto": "hospital",
+      "bonusDeItem": "+1 de bônus de item em Prestar Cuidados",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos 1 herbalista trata seu nível como dois níveis mais alto que seu nível real para fins de determinar quais poções comuns com o traço cura estão prontamente disponíveis para venda naquele assentamento.",
+      "linhaInicio": 2721,
+      "linhaFim": 2738
+    },
+    {
+      "id": "loja",
+      "slug": "loja",
+      "nome": "Loja",
+      "ancora": "loja",
+      "subtitulo": "Estrutura 1",
+      "nivel": 1,
+      "nivelTexto": "1",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "8 PR, 1 Madeira",
+        "pr": 8,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio CD 15",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "destreinado",
+        "cd": 15
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "loja de luxo",
+        "mercado"
+      ],
+      "aprimoraParaTexto": "loja de luxo, mercado",
+      "bonusDeItem": null,
+      "ruina": null,
+      "efeitos": "Um assentamento sem uma loja ou mercado reduz seu nível em 2 para fins de determinar quais itens podem ser comprados lá.",
+      "linhaInicio": 2740,
+      "linhaFim": 2754
+    },
+    {
+      "id": "muralha-de-madeira",
+      "slug": "muralha-de-madeira",
+      "nome": "Muralha de Madeira",
+      "ancora": "muralha-de-madeira",
+      "subtitulo": "Estrutura 1",
+      "nivel": 1,
+      "nivelTexto": "1",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": null,
+      "descricao": "Muralhas de madeira fornecem defesas práticas a um assentamento.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "2 PR, 4 Madeira",
+        "pr": 2,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 4
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Defesa CD 15",
+        "pericias": [
+          "Defesa"
+        ],
+        "graduacao": "destreinado",
+        "cd": 15
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "muralha de pedra"
+      ],
+      "aprimoraParaTexto": "muralha de pedra",
+      "bonusDeItem": null,
+      "ruina": null,
+      "efeitos": "Uma muralha de madeira é construída ao longo da fronteira de um dos Mapas Urbanos do seu assentamento. Na primeira vez em que você construir uma muralha de madeira em cada assentamento, reduza a Desordem em 1. Quando construir uma muralha de madeira, escolha uma fronteira no seu Mapa Urbano e marque a caixa de seleção apropriada.\n\nUm Mapa Urbano pode ter até 4 muralhas (de madeira ou de pedra), uma em cada lado.",
+      "linhaInicio": 2756,
+      "linhaFim": 2773
+    },
+    {
+      "id": "santuario",
+      "slug": "santuario",
+      "nome": "Santuário",
+      "ancora": "santuario",
+      "subtitulo": "Estrutura 1",
+      "nivel": 1,
+      "nivelTexto": "1",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um santuário é uma pequena construção devotada à adoração de uma divindade ou fé. Ele pode ser mantido por sacerdotes residentes ou clero visitante.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "8 PR, 2 Madeira, 1 Pedra",
+        "pr": 8,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Folclore (treinado) CD 15",
+        "pericias": [
+          "Folclore"
+        ],
+        "graduacao": "treinado",
+        "cd": 15
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "templo"
+      ],
+      "aprimoraParaTexto": "templo",
+      "bonusDeItem": "+1 de bônus de item em Comemorar Feriado",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos um santuário trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens mágicos de cura divinos comuns estão prontamente disponíveis para venda naquele assentamento. Itens mágicos divinos comuns incluem qualquer item comum com os traços divino e cura, cajados e varinhas comuns com magias da tradição divina com o traço cura e quaisquer itens mágicos comuns com efeitos semelhantes a tais magias, sujeito ao critério do MJ. Isto aumenta para dois níveis mais alto para quaisquer itens mágicos consumíveis comuns que atendam aos critérios listados.",
+      "linhaInicio": 2779,
+      "linhaFim": 2796
+    },
+    {
+      "id": "taverna-pe-sujo",
+      "slug": "taverna-pe-sujo",
+      "nome": "Taverna Pé-Sujo",
+      "ancora": "taverna-pe-sujo",
+      "subtitulo": "Estrutura 1",
+      "nivel": 1,
+      "nivelTexto": "1",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma taverna pé-sujo é um estabelecimento turbulento para entretenimento, comida e bebida.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "12 PR, 1 Madeira",
+        "pr": 12,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (treinado) CD 15",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "treinado",
+        "cd": 15
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "taverna popular"
+      ],
+      "aprimoraParaTexto": "taverna popular",
+      "bonusDeItem": "+1 de bônus de item em Limpar Hexágono (Exploração)",
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir uma taverna pé-sujo em um turno de Reino, reduza a Desordem em 1, mas aumente o Crime em 1.",
+      "linhaInicio": 2798,
+      "linhaFim": 2815
+    },
+    {
+      "id": "biblioteca",
+      "slug": "biblioteca",
+      "nome": "Biblioteca",
+      "ancora": "biblioteca",
+      "subtitulo": "Estrutura 2",
+      "nivel": 2,
+      "nivelTexto": "2",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma biblioteca contém coleções de livros, pergaminhos, escritos e registros propícios à pesquisa. Algumas bibliotecas especializam-se em determinados tópicos, mas é melhor presumir que estas bibliotecas são bem equilibradas nos livros que abrangem.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "6 PR, 4 Madeira, 2 Pedra",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 4
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Erudição (treinado) CD 16",
+        "pericias": [
+          "Erudição"
+        ],
+        "graduacao": "treinado",
+        "cd": 16
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "academia"
+      ],
+      "aprimoraParaTexto": "academia",
+      "bonusDeItem": "+1 de bônus de item em Solução Criativa e em Descansar e Relaxar usando testes de Erudição",
+      "ruina": null,
+      "efeitos": "Enquanto estiver em um assentamento com uma biblioteca, você recebe +1 de bônus de item em testes de Saber feitos para Recordar Conhecimento enquanto Investiga, bem como para Pesquisar (*Pathfinder Livro do Mestre*, página 190) e para Decifrar Escrita.",
+      "linhaInicio": 2819,
+      "linhaFim": 2836
+    },
+    {
+      "id": "lixao",
+      "slug": "lixao",
+      "nome": "Lixão",
+      "ancora": "lixao",
+      "subtitulo": "Estrutura 2",
+      "nivel": 2,
+      "nivelTexto": "2",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": null,
+      "descricao": "Um lixão é um local centralizado para o descarte de lixo, muitas vezes incluindo um casebre para um zelador morar.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "4 PR",
+        "pr": 4,
+        "materiais": []
+      },
+      "construcao": {
+        "texto": "Indústria CD 16",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "destreinado",
+        "cd": 16
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Demolir",
+      "ruina": null,
+      "efeitos": "Certos eventos causam um impacto mais perigoso em assentamentos que não incluem um lixão. Um lixão não pode compartilhar um bloco com quaisquer estruturas Residenciais.",
+      "linhaInicio": 2838,
+      "linhaFim": 2853
+    },
+    {
+      "id": "moinho",
+      "slug": "moinho",
+      "nome": "Moinho",
+      "ancora": "moinho",
+      "subtitulo": "Estrutura 2",
+      "nivel": 2,
+      "nivelTexto": "2",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um moinho mói grãos usando a força do vento, da água ou de animais de carga.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "6 PR, 2 Madeira, 1 Pedra",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria (treinado) CD 16",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "treinado",
+        "cd": 16
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Colher Plantações",
+      "ruina": null,
+      "efeitos": "Se um assentamento incluir pelo menos um moinho construído em um lote adjacente a uma Fronteira de Água, a maior eficiência destes moinhos reduz o Consumo do assentamento em 1 (até o mínimo de 0).",
+      "linhaInicio": 2857,
+      "linhaFim": 2872
+    },
+    {
+      "id": "orfanato",
+      "slug": "orfanato",
+      "nome": "Orfanato",
+      "ancora": "orfanato",
+      "subtitulo": "Estrutura 2",
+      "nivel": 2,
+      "nivelTexto": "2",
+      "tracos": [
+        "imóvel",
+        "residencial"
+      ],
+      "requerimentos": null,
+      "descricao": "Esta ampla construção residencial fornece moradia para órfãos ou até mesmo cidadãos sem-teto, podendo também ajudar a fornecer abrigo para refugiados — de preferência não todos ao mesmo tempo!",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "6 PR, 2 Madeira",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria CD 16",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "destreinado",
+        "cd": 16
+      },
+      "aprimoraDe": [
+        "casas"
+      ],
+      "aprimoraDeTexto": "casas",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": null,
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir um orfanato a cada turno de Reino, reduza a Desordem em 1.",
+      "linhaInicio": 2874,
+      "linhaFim": 2889
+    },
+    {
+      "id": "ponte",
+      "slug": "ponte",
+      "nome": "Ponte",
+      "ancora": "ponte",
+      "subtitulo": "Estrutura 2",
+      "nivel": 2,
+      "nivelTexto": "2",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": null,
+      "descricao": "Pontes fornecem uma conexão com a terra a assentamentos que possuem fronteiras de água (mas, a critério do MJ, uma fronteira com um lago pode não permitir o uso de pontes).",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "6 PR, 1 Madeira ou 1 Pedra",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1,
+            "alternativa": true
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 1,
+            "alternativa": true
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Engenharia CD 16",
+        "pericias": [
+          "Engenharia"
+        ],
+        "graduacao": "destreinado",
+        "cd": 16
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": null,
+      "ruina": null,
+      "efeitos": "Uma ponte permite que um assentamento insular forneça influência (veja [Influência](#influencia)), anula a penalidade de Comércio para assentamentos insulares (veja [Fronteiras do Mapa Urbano](#fronteiras-do-mapa-urbano)) e permite o deslocamento fácil pela Fronteira de Água associada (veja [Percorrendo um Mapa Urbano](#percorrendo-um-mapa-urbano)). Pontes só podem ser construídas em Fronteiras de Água. Quando construir uma ponte, marque a caixa \"Ponte\" em uma das Fronteiras de Água no seu Mapa Urbano para indicar sua localização.\n\nUm Mapa Urbano pode ter uma quantidade de Pontes até o número de Fronteiras de Água que possuir.",
+      "linhaInicio": 2891,
+      "linhaFim": 2906
+    },
+    {
+      "id": "prefeitura",
+      "slug": "prefeitura",
+      "nome": "Prefeitura",
+      "ancora": "prefeitura",
+      "subtitulo": "Estrutura 2",
+      "nivel": 2,
+      "nivelTexto": "2",
+      "tracos": [
+        "cívico",
+        "edifício",
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma prefeitura é um local público para reuniões da cidade e um repositório para a história e os registros do assentamento.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "22 PR, 4 Madeira, 4 Pedra",
+        "pr": 22,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 4
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 4
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Defesa (treinado), Governança (treinado), Indústria (treinado) ou Magia (treinado) CD 16",
+        "pericias": [
+          "Defesa",
+          "Governança",
+          "Indústria",
+          "Magia"
+        ],
+        "graduacao": "treinado",
+        "cd": 16
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "castelo"
+      ],
+      "aprimoraParaTexto": "castelo",
+      "bonusDeItem": "+1 de bônus de item em Administrar Acordos Comerciais e Retreinar",
+      "ruina": null,
+      "efeitos": "Um assentamento com uma Prefeitura recebe uma ação de assentamento por turno e aumenta o limite de atividades Cívicas por turno naquele assentamento de uma para duas.\n\nSe duas atividades Construir Estrutura forem realizadas no Assentamento em um turno (seja usando as ações do assentamento ou a ação de um líder), pelo menos uma das duas deve ser usada para construir uma Estrutura com o traço infraestrutura. A menos que o assentamento seja uma aldeia, ele produz um Dado de Recursos por turno de Reino. Este Dado de Recursos é cumulativo com aqueles que uma cidade e uma metrópole já produzem. Na primeira vez em que você construir uma prefeitura a cada turno de Reino, reduza a Desordem em 1.",
+      "linhaInicio": 2908,
+      "linhaFim": 2927
+    },
+    {
+      "id": "prisao",
+      "slug": "prisao",
+      "nome": "Prisão",
+      "ancora": "prisao",
+      "subtitulo": "Estrutura 2",
+      "nivel": 2,
+      "nivelTexto": "2",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma prisão é uma estrutura fortificada que abriga criminosos, prisioneiros ou monstros perigosos separados do resto da sociedade.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "14 PR, 4 Madeira, 2 Minério, 4 Pedra",
+        "pr": 14,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 4
+          },
+          {
+            "tipo": "Minério",
+            "quantidade": 2
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 4
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Defesa CD 16",
+        "pericias": [
+          "Defesa"
+        ],
+        "graduacao": "destreinado",
+        "cd": 16
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Reprimir Desordem usando Intriga",
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir uma prisão a cada turno de Reino, reduza o Crime em 1.",
+      "linhaInicio": 2933,
+      "linhaFim": 2948
+    },
+    {
+      "id": "cais",
+      "slug": "cais",
+      "nome": "Cais",
+      "ancora": "cais",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": "Um cais deve ser construído em um lote adjacente a uma Fronteira de Água.",
+      "descricao": "Vários cais de madeira permitem fácil acesso à pesca e fornecem um local conveniente para atracar barcos.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "16 PR, 2 Madeira",
+        "pr": 16,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Náutica CD 18",
+        "pericias": [
+          "Náutica"
+        ],
+        "graduacao": "destreinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "zona portuária"
+      ],
+      "aprimoraParaTexto": "zona portuária",
+      "bonusDeItem": "+1 de bônus de item em Pescar",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos 1 Cais reduz seu Consumo em 1.",
+      "linhaInicio": 2952,
+      "linhaFim": 2970
+    },
+    {
+      "id": "cantaria",
+      "slug": "cantaria",
+      "nome": "Cantaria",
+      "ancora": "cantaria",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma cantaria é uma grande construção usada para armazenar e trabalhar pedra extraída de pedreiras para prepará-la para a construção.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "16 PR, 2 Madeira",
+        "pr": 16,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria (treinado) CD 18",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Estabelecer Local de Trabalho (pedreira)",
+      "ruina": null,
+      "efeitos": "Cada cantaria no seu reino aumenta sua capacidade máxima de Material de Pedra em 1.",
+      "linhaInicio": 2972,
+      "linhaFim": 2987
+    },
+    {
+      "id": "casa-de-festivais",
+      "slug": "casa-de-festivais",
+      "nome": "Casa de Festivais",
+      "ancora": "casa-de-festivais",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma casa de festivais é uma pequena construção que oferece aos artistas um espaço para se apresentarem e aos cidadãos um lugar para se reunirem em celebrações ou simplesmente para relaxar.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "7 PR, 3 Madeira",
+        "pr": 7,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 3
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Artes CD 18",
+        "pericias": [
+          "Artes"
+        ],
+        "graduacao": "destreinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "teatro"
+      ],
+      "aprimoraParaTexto": "teatro",
+      "bonusDeItem": "+1 de bônus de item em Comemorar Feriado, Reprimir Desordem (Artes) e Descansar e Relaxar usando Artes",
+      "ruina": null,
+      "efeitos": null,
+      "linhaInicio": 2989,
+      "linhaFim": 3004
+    },
+    {
+      "id": "curral",
+      "slug": "curral",
+      "nome": "Curral",
+      "ancora": "curral",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": null,
+      "descricao": "Um curral inclui vários celeiros e cercados usados para abrigar gado e prepará-lo para o abate.",
+      "lotes": 4,
+      "lotesTexto": "4",
+      "custo": {
+        "texto": "20 PR, 4 Madeira",
+        "pr": 20,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 4
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria CD 18",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "destreinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Juntar Gado",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos um curral reduz seu Consumo em 1.",
+      "linhaInicio": 3006,
+      "linhaFim": 3021
+    },
+    {
+      "id": "curtume",
+      "slug": "curtume",
+      "nome": "Curtume",
+      "ancora": "curtume",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um curtume é uma fábrica equipada com prateleiras, cubas e ferramentas para a preparação de peles e couro.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "6 PR, 2 Madeira",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria (treinado) CD 18",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Negociar Materiais",
+      "ruina": null,
+      "efeitos": "Um curtume não pode compartilhar um bloco com qualquer estrutura Residencial, exceto conjuntos habitacionais.",
+      "linhaInicio": 3025,
+      "linhaFim": 3040
+    },
+    {
+      "id": "escritorio-de-planejamento",
+      "slug": "escritorio-de-planejamento",
+      "nome": "Escritório de Planejamento",
+      "ancora": "escritorio-de-planejamento",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": "O assentamento possui uma estrutura com o traço Cívico e não é uma aldeia.",
+      "descricao": "Um escritório de planejamento é um escritório dentro de uma estrutura Cívica reservado como espaço para planejar a expansão.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "6 PR, 1 Madeira",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Engenharia (treinado) CD 18",
+        "pericias": [
+          "Engenharia"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "departamento de planejamento"
+      ],
+      "aprimoraParaTexto": "departamento de planejamento",
+      "bonusDeItem": "+1 de bônus de item em Acelerar Projeto e Reparar Reputação (Deterioração)",
+      "ruina": null,
+      "efeitos": "Na primeira vez em um turno em que Deterioração seria adquirida devido a uma falha crítica, reduza a Deterioração adquirida em 1. Isto aplica-se apenas a atividades de Liderança realizadas no assentamento, atividades Cívicas no assentamento e atividades de Região dentro da influência do assentamento. Um assentamento só pode ter um único escritório de planejamento e não pode ter tanto um escritório de planejamento quanto um departamento de planejamento.",
+      "linhaInicio": 3042,
+      "linhaFim": 3060
+    },
+    {
+      "id": "escritorio-de-publicidade",
+      "slug": "escritorio-de-publicidade",
+      "nome": "Escritório de Publicidade",
+      "ancora": "escritorio-de-publicidade",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": "O assentamento possui uma estrutura com o traço Cívico e não é uma aldeia.",
+      "descricao": "Um escritório de publicidade é um escritório dentro de uma estrutura Cívica reservado como espaço para o público conhecer os planos do governo.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "6 PR, 1 Madeira",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Intriga (treinado) CD 18",
+        "pericias": [
+          "Intriga"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "departamento de informação"
+      ],
+      "aprimoraParaTexto": "departamento de informação",
+      "bonusDeItem": "+1 de bônus de item em Reparar Reputação (Conflito)",
+      "ruina": null,
+      "efeitos": "Na primeira vez em um turno em que Conflito seria adquirido devido a uma falha crítica, reduza o Conflito adquirido em 1. Isto aplica-se apenas a atividades de Liderança realizadas no assentamento, atividades Cívicas no assentamento e atividades de Região dentro da influência do assentamento. Um assentamento só pode ter um único escritório de publicidade e não pode ter tanto um escritório de publicidade quanto um departamento de informação.",
+      "linhaInicio": 3062,
+      "linhaFim": 3080
+    },
+    {
+      "id": "estabulo",
+      "slug": "estabulo",
+      "nome": "Estábulo",
+      "ancora": "estabulo",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": null,
+      "descricao": "Um estábulo consiste em um pátio e estruturas menores para abrigar, treinar e vender montarias.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "10 PR, 2 Madeira",
+        "pr": 10,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Ecossistema (treinado) CD 18",
+        "pericias": [
+          "Ecossistema"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Estabelecer Acordo Comercial",
+      "ruina": null,
+      "efeitos": null,
+      "linhaInicio": 3082,
+      "linhaFim": 3095
+    },
+    {
+      "id": "forja",
+      "slug": "forja",
+      "nome": "Forja",
+      "ancora": "forja",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma forja consiste em oficinas e fornalhas.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "8 PR, 2 Madeira, 1 Minério, 1 Pedra",
+        "pr": 8,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          },
+          {
+            "tipo": "Minério",
+            "quantidade": 1
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria (treinado) CD 18",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Negociar Materiais e Limpar Hexágono (Engenharia), +1 de bônus de item em Equipar Exército (veja a seção iniciada na página 61 do *Guia do Jogador de Kingmaker*)",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos 1 forja trata seu nível como um nível mais alto que seu nível real para fins de determinar quais armaduras, escudos e armas comuns estão prontamente disponíveis para venda naquele assentamento. Enquanto estiver em um assentamento com uma forja, você recebe +1 de bônus de item em testes de Manufatura feitos para trabalhar com metal.",
+      "linhaInicio": 3101,
+      "linhaFim": 3116
+    },
+    {
+      "id": "fundicao",
+      "slug": "fundicao",
+      "nome": "Fundição",
+      "ancora": "fundicao",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma fundição é uma instalação usada para refinar minério em metal acabado.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "16 PR, 5 Madeira, 2 Minério, 3 Pedra",
+        "pr": 16,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 5
+          },
+          {
+            "tipo": "Minério",
+            "quantidade": 2
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 3
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria (treinado) CD 18",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Estabelecer Local de Trabalho (mina)",
+      "ruina": null,
+      "efeitos": "Ao processar minério em uma fundição, seus assentamentos tornam-se mais eficientes em armazenar os Materiais do seu reino. Cada fundição no seu reino aumenta sua capacidade máxima de Material de Minério em 1. Uma fundição não pode compartilhar um bloco com uma estrutura Residencial.",
+      "linhaInicio": 3118,
+      "linhaFim": 3133
+    },
+    {
+      "id": "guarda-da-vila",
+      "slug": "guarda-da-vila",
+      "nome": "Guarda da Vila",
+      "ancora": "guarda-da-vila",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": "O assentamento possui uma estrutura com o traço Cívico e não é uma aldeia.",
+      "descricao": "Uma guarda da vila é uma seção de uma estrutura Cívica dedicada à organização da segurança.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "6 PR, 1 Madeira",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (treinado) CD 18",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "guarda da cidade"
+      ],
+      "aprimoraParaTexto": "guarda da cidade",
+      "bonusDeItem": "+1 de bônus de item em Reparar Reputação (Crime)",
+      "ruina": null,
+      "efeitos": "Na primeira vez em um turno em que Crime seria adquirido devido a uma falha crítica, reduza o Crime adquirido em 1. Isto aplica-se apenas a atividades de Liderança realizadas no assentamento, atividades Cívicas no assentamento e atividades de Região dentro da influência do assentamento. Um assentamento só pode ter uma única guarda da vila e não pode ter tanto uma guarda da vila quanto uma guarda da cidade.",
+      "linhaInicio": 3135,
+      "linhaFim": 3153
+    },
+    {
+      "id": "laboratorio-de-alquimia",
+      "slug": "laboratorio-de-alquimia",
+      "nome": "Laboratório de Alquimia",
+      "ancora": "laboratorio-de-alquimia",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um laboratório de alquimia funciona como uma fábrica para alquimistas e seus aprendizes manufaturarem poções, elixires e todo tipo de itens alquímicos. O laboratório de um reino infame também pode se especializar em venenos.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "18 PR, 2 Minério, 5 Pedra",
+        "pr": 18,
+        "materiais": [
+          {
+            "tipo": "Minério",
+            "quantidade": 2
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 5
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria (treinado) CD 16",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "treinado",
+        "cd": 16
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Demolir",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos 1 laboratório de alquimia trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens alquímicos estão prontamente disponíveis para venda naquele assentamento. Isto aumenta para dois níveis mais alto para quaisquer itens alquímicos consumíveis comuns. Testes tentados para Identificar Alquimia em qualquer assentamento com pelo menos um laboratório de alquimia recebem +1 de bônus de item.",
+      "linhaInicio": 3155,
+      "linhaFim": 3170
+    },
+    {
+      "id": "loja-comercial",
+      "slug": "loja-comercial",
+      "nome": "Loja Comercial",
+      "ancora": "loja-comercial",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma loja comercial é um estabelecimento focado na prestação de serviços.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "10 PR, 2 Madeira",
+        "pr": 10,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (treinado) CD 18",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "salão de guilda"
+      ],
+      "aprimoraParaTexto": "salão de guilda",
+      "bonusDeItem": "+1 de bônus de item em Comprar Materiais",
+      "ruina": null,
+      "efeitos": "Quando construir uma loja comercial, indique o tipo de loja que ela é, como padaria, carpintaria, alfaiataria e assim por diante. Enquanto estiver em um assentamento com uma loja comercial, você recebe +1 de bônus de item em todos os testes de Manufatura associados.",
+      "linhaInicio": 3174,
+      "linhaFim": 3191
+    },
+    {
+      "id": "madeireira",
+      "slug": "madeireira",
+      "nome": "Madeireira",
+      "ancora": "madeireira",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": "Uma madeireira deve ser construída em um lote adjacente a uma fronteira de água para acionar suas serras e facilitar o transporte de árvores até o pátio.",
+      "descricao": "Uma madeireira é uma área aberta usada para armazenar madeira adicional. O pátio inclui uma serraria usada para processar troncos em pranchas para fins de construção.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "16 PR, 5 Madeira, 1 Minério",
+        "pr": 16,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 5
+          },
+          {
+            "tipo": "Minério",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria (treinado) CD 18",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Estabelecer Local de Trabalho (acampamento madeireiro)",
+      "ruina": null,
+      "efeitos": "Cada madeireira no seu reino aumenta sua capacidade máxima de Material de Madeira em 1.",
+      "linhaInicio": 3193,
+      "linhaFim": 3209
+    },
+    {
+      "id": "monumento",
+      "slug": "monumento",
+      "nome": "Monumento",
+      "ancora": "monumento",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "edifício",
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um monumento é uma impressionante estrutura de pedra construída para celebrar um evento histórico, homenagear um líder querido, preservar a memória de uma tragédia ou simplesmente servir como exibição artística.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "6 PR, 1 Pedra",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Pedra",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Artes (treinado) CD 18",
+        "pericias": [
+          "Artes"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Criar uma Obra-Prima",
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir um monumento a cada turno de Reino, reduza a Desordem em 1 e reduza uma Ruína à sua escolha em 1.",
+      "linhaInicio": 3211,
+      "linhaFim": 3226
+    },
+    {
+      "id": "parque",
+      "slug": "parque",
+      "nome": "Parque",
+      "ancora": "parque",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": null,
+      "descricao": "Um parque é um lote de terreno não urbanizado reservado para uso público. Este lote pode ser deixado como está ou alterado por paisagismo para ter uma aparência ou tipo de terreno específicos.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "5 PR",
+        "pr": 5,
+        "materiais": []
+      },
+      "construcao": {
+        "texto": "Ecossistema CD 18",
+        "pericias": [
+          "Ecossistema"
+        ],
+        "graduacao": "destreinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "viveiro"
+      ],
+      "aprimoraParaTexto": "viveiro",
+      "bonusDeItem": "+1 de bônus de item em Descansar e Relaxar usando testes de Ecossistema",
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir um parque a cada turno de Reino, reduza a Desordem em 1.",
+      "linhaInicio": 3228,
+      "linhaFim": 3245
+    },
+    {
+      "id": "praca-central",
+      "slug": "praca-central",
+      "nome": "Praça Central",
+      "ancora": "praca-central",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": "O assentamento possui uma estrutura com o traço Cívico e não é uma aldeia.",
+      "descricao": "Uma praça central é um pequeno espaço ao ar livre logo do lado de fora de uma construção Cívica que pode ser usado para reuniões, apresentações ou outros encontros.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "6 PR, 1 Madeira",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Artes (treinado) CD 18",
+        "pericias": [
+          "Artes"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "fórum público"
+      ],
+      "aprimoraParaTexto": "fórum público",
+      "bonusDeItem": "+1 de bônus de item em Reparar Reputação (Corrupção)",
+      "ruina": null,
+      "efeitos": "Na primeira vez em um turno em que Corrupção seria adquirida devido a uma falha crítica, reduza a Corrupção adquirida em 1. Isto aplica-se apenas a atividades de Liderança realizadas no assentamento, atividades Cívicas no assentamento e atividades de Região dentro da influência do assentamento. Um assentamento só pode ter uma única praça central e não pode ter tanto uma praça central quanto um fórum público.",
+      "linhaInicio": 3251,
+      "linhaFim": 3269
+    },
+    {
+      "id": "quartel",
+      "slug": "quartel",
+      "nome": "Quartel",
+      "ancora": "quartel",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "imóvel",
+        "residencial"
+      ],
+      "requerimentos": null,
+      "descricao": "Quartéis são focados em abrigar e treinar guardas, milícia, soldados e forças militares.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "6 PR, 2 Madeira, 1 Pedra",
+        "pr": 6,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Defesa CD 16",
+        "pericias": [
+          "Defesa"
+        ],
+        "graduacao": "destreinado",
+        "cd": 16
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "guarnição"
+      ],
+      "aprimoraParaTexto": "guarnição",
+      "bonusDeItem": "+1 de bônus de item em Guarnecer com Exército, Recuperar Exército ou Recrutar Exército (veja a seção iniciada na página 61 do *Guia do Jogador de Kingmaker*)",
+      "ruina": null,
+      "efeitos": "Quartéis auxiliam no recrutamento de exércitos e em ajudar soldados a se recuperarem da batalha. Na primeira vez em que você construir um quartel em qualquer assentamento, reduza a Desordem em 1.",
+      "linhaInicio": 3271,
+      "linhaFim": 3288
+    },
+    {
+      "id": "taverna-popular",
+      "slug": "taverna-popular",
+      "nome": "Taverna Popular",
+      "ancora": "taverna-popular",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma taverna popular é um estabelecimento respeitável para entretenimento, comida e bebida.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "24 PR, 6 Madeira, 2 Pedra",
+        "pr": 24,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (especialista) CD 18",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "especialista",
+        "cd": 18
+      },
+      "aprimoraDe": [
+        "taverna pé-sujo"
+      ],
+      "aprimoraDeTexto": "taverna pé-sujo",
+      "aprimoraPara": [
+        "taverna ostentosa"
+      ],
+      "aprimoraParaTexto": "taverna ostentosa",
+      "bonusDeItem": "+1 de bônus de item em Contratar Aventureiros, Reconhecer Hexágono e em Descansar e Relaxar usando Comércio",
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir uma taverna popular em um turno de Reino, reduza a Desordem em 2. Se tentar um teste de Performance para Ganhar Proventos em um assentamento com uma taverna popular, você recebe +1 de bônus de item no teste. Todos os testes feitos para Obter Informações em um assentamento com pelo menos uma taverna popular recebem +1 de bônus de item.",
+      "linhaInicio": 3290,
+      "linhaFim": 3309
+    },
+    {
+      "id": "torre-de-vigia",
+      "slug": "torre-de-vigia",
+      "nome": "Torre de Vigia",
+      "ancora": "torre-de-vigia",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma torre de vigia serve como posto de guarda que concede ao assentamento aviso antecipado sobre eventos perigosos iminentes.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "12 PR, 4 Madeira ou 4 Pedra",
+        "pr": 12,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 4,
+            "alternativa": true
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 4,
+            "alternativa": true
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Defesa (treinado) CD 18",
+        "pericias": [
+          "Defesa"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em testes para resolver eventos que afetam o assentamento",
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir uma torre de vigia a cada turno de Reino, diminua a Desordem em 1.",
+      "linhaInicio": 3311,
+      "linhaFim": 3326
+    },
+    {
+      "id": "torreao",
+      "slug": "torreao",
+      "nome": "Torreão",
+      "ancora": "torreao",
+      "subtitulo": "Estrutura 3",
+      "nivel": 3,
+      "nivelTexto": "3",
+      "tracos": [
+        "edifício",
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um torreão é uma estrutura defensiva de muralhas altas que guarda o coração de um assentamento. Ele inclui pátios de treinamento e mobilização, bem como um refúgio para seus líderes caso o perigo atinja o assentamento.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "32 PR, 8 Madeira, 8 Pedra",
+        "pr": 32,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 8
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 8
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Defesa (treinado) CD 18",
+        "pericias": [
+          "Defesa"
+        ],
+        "graduacao": "treinado",
+        "cd": 18
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Deslocar Exército, Guarnecer com Exército ou Treinar Exército (veja a seção iniciada na página 61 do *Guia do Jogador de Kingmaker*)",
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir um torreão a cada turno de Reino, reduza a Desordem em 1.",
+      "linhaInicio": 3330,
+      "linhaFim": 3345
+    },
+    {
+      "id": "artesao-especializado",
+      "slug": "artesao-especializado",
+      "nome": "Artesão Especializado",
+      "ancora": "artesao-especializado",
+      "subtitulo": "Estrutura 4",
+      "nivel": 4,
+      "nivelTexto": "4",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Estas lojas e moradias são dedicadas a artesãos que criam joias finas, artigos de vidro, mecanismos e semelhantes.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "10 PR, 4 Madeira, 1 Luxo",
+        "pr": 10,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 4
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (especialista) CD 19",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "especialista",
+        "cd": 19
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Manufaturar Luxos",
+      "ruina": null,
+      "efeitos": "Enquanto estiver em um assentamento com um artesão especializado, você recebe +1 de bônus de item em testes de Manufatura feitos para fabricar bens especializados, como joias.",
+      "linhaInicio": 3349,
+      "linhaFim": 3364
+    },
+    {
+      "id": "mercado",
+      "slug": "mercado",
+      "nome": "Mercado",
+      "ancora": "mercado",
+      "subtitulo": "Estrutura 4",
+      "nivel": 4,
+      "nivelTexto": "4",
+      "tracos": [
+        "imóvel",
+        "residencial"
+      ],
+      "requerimentos": null,
+      "descricao": "Um mercado é um grande bairro de lojas gerenciadas por vendedores locais ao redor de uma área aberta para mercadores itinerantes e agricultores venderem seus produtos.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "48 PR, 4 Madeira",
+        "pr": 48,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 4
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (treinado) CD 19",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "treinado",
+        "cd": 19
+      },
+      "aprimoraDe": [
+        "loja"
+      ],
+      "aprimoraDeTexto": "loja",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Estabelecer Acordo Comercial",
+      "ruina": null,
+      "efeitos": "Um assentamento sem uma loja ou mercado reduz seu nível em 2 para fins de determinar quais itens podem ser comprados lá. Um assentamento com pelo menos um mercado trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens comuns, não alquímicos e não mágicos estão prontamente disponíveis para venda naquele assentamento. Isto aumenta para dois níveis mais alto para quaisquer itens consumíveis que atendam aos critérios listados.",
+      "linhaInicio": 3366,
+      "linhaFim": 3383
+    },
+    {
+      "id": "ruas-pavimentadas",
+      "slug": "ruas-pavimentadas",
+      "nome": "Ruas Pavimentadas",
+      "ancora": "ruas-pavimentadas",
+      "subtitulo": "Estrutura 4",
+      "nivel": 4,
+      "nivelTexto": "4",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": null,
+      "descricao": "Ruas de tijolos ou paralelepípedos aceleram o transporte e facilitam a passagem de pessoas, montarias e veículos.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "12 PR, 6 Pedra",
+        "pr": 12,
+        "materiais": [
+          {
+            "tipo": "Pedra",
+            "quantidade": 6
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria (treinado) CD 19",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "treinado",
+        "cd": 19
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": null,
+      "ruina": null,
+      "efeitos": "Um personagem leva apenas 5 minutos para se mover de um lote para um lote adjacente em um Mapa Urbano ao deslocar-se por ruas pavimentadas. Quando construir ruas pavimentadas, marque a caixa de seleção de ruas pavimentadas no seu Mapa Urbano.",
+      "linhaInicio": 3385,
+      "linhaFim": 3398
+    },
+    {
+      "id": "banco",
+      "slug": "banco",
+      "nome": "Banco",
+      "ancora": "banco",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um banco é uma construção segura para guardar bens valiosos, conceder empréstimos e recolher e transferir depósitos.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "28 PR, 4 Minério, 6 Pedra",
+        "pr": 28,
+        "materiais": [
+          {
+            "tipo": "Minério",
+            "quantidade": 4
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 6
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (treinado) CD 20",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "treinado",
+        "cd": 20
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Utilizar Tesouro Nacional, Investimento de Capital e Coletar Impostos",
+      "ruina": null,
+      "efeitos": "A atividade de Liderança Investimento de Capital só pode ser usada na capital ou dentro da área de influência de um assentamento com um banco.",
+      "linhaInicio": 3406,
+      "linhaFim": 3421
+    },
+    {
+      "id": "bosque-sagrado",
+      "slug": "bosque-sagrado",
+      "nome": "Bosque Sagrado",
+      "ancora": "bosque-sagrado",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": null,
+      "descricao": "Esta terra intocada foi abençoada por espíritos primais, druidas amigáveis ao seu assentamento ou criaturas feéricas aliadas.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "36 PR",
+        "pr": 36,
+        "materiais": []
+      },
+      "construcao": {
+        "texto": "Ecossistema (treinado) CD 20",
+        "pericias": [
+          "Ecossistema"
+        ],
+        "graduacao": "treinado",
+        "cd": 20
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Solução Abençoada, Observar Costumes e Reprimir Desordem usando Folclore",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos um bosque sagrado trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens mágicos primais comuns estão prontamente disponíveis para venda naquele assentamento. Itens mágicos primais incluem qualquer item com o traço primal, cajados e varinhas com magias da tradição primal e quaisquer itens mágicos com efeitos semelhantes a tais magias, sujeito ao critério do MJ. Isto aumenta para dois níveis mais alto para quaisquer itens mágicos consumíveis que atendam aos critérios listados.",
+      "linhaInicio": 3423,
+      "linhaFim": 3438
+    },
+    {
+      "id": "emporio-de-curiosidades",
+      "slug": "emporio-de-curiosidades",
+      "nome": "Empório de Curiosidades",
+      "ancora": "emporio-de-curiosidades",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um empório de curiosidades é o lar e a loja de um praticante ocultista, como um astrólogo, adivinho, cartomante de harrow ou psíquico.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "34 PR, 3 Madeira, 2 Luxo",
+        "pr": 34,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 3
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Magia (treinado) CD 20",
+        "pericias": [
+          "Magia"
+        ],
+        "graduacao": "treinado",
+        "cd": 20
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [
+        "loja de magia"
+      ],
+      "aprimoraParaTexto": "loja de magia",
+      "bonusDeItem": "+1 de bônus de item em Prognosticar e Solução Sobrenatural",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos um empório de curiosidades trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens mágicos ocultistas comuns estão prontamente disponíveis para venda naquele assentamento. Itens mágicos ocultistas incluem qualquer item com o traço ocultista, cajados e varinhas com magias da tradição ocultista e quaisquer itens mágicos com efeitos semelhantes a tais magias, sujeito ao critério do MJ. Isto aumenta para dois níveis mais alto para quaisquer itens mágicos consumíveis que atendam aos critérios listados, bem como para todos os talismãs comuns. Enquanto estiver em um assentamento com um empório de curiosidades, você recebe +1 de bônus de item em testes de Saber de Astronomia e Saber de Adivinhação.",
+      "linhaInicio": 3440,
+      "linhaFim": 3457
+    },
+    {
+      "id": "frotas-pesqueiras",
+      "slug": "frotas-pesqueiras",
+      "nome": "Frotas Pesqueiras",
+      "ancora": "frotas-pesqueiras",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": "O assentamento deve conter um cais, zona portuária ou ambos, e deve ter um hexágono contendo um grande corpo d'água dentro de sua influência.",
+      "descricao": "Uma frota de barcos pesqueiros fornece alimentos para o assentamento.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "10 PR, 2 Madeira",
+        "pr": 10,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Náutica (treinado) CD 20",
+        "pericias": [
+          "Náutica"
+        ],
+        "graduacao": "treinado",
+        "cd": 20
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Pescar e em Descansar e Relaxar usando Náutica",
+      "ruina": null,
+      "efeitos": "Um assentamento que contenha uma frota pesqueira reduz seu Consumo em 1 por frota pesqueira no assentamento (até o mínimo de 0).\n\nUm assentamento normalmente só pode ter uma frota pesqueira. Se o reino possuir proficiência especialista em Náutica e o assentamento contar tanto com uma zona portuária quanto com um segundo hexágono contendo um grande corpo d'água dentro de sua influência, pode construir uma segunda frota pesqueira. Com proficiência mestre e três hexágonos qualificados, isto aumenta para três frotas pesqueiras.\n\nApenas um assentamento pode se beneficiar de qualquer hexágono individual para fins de frotas pesqueiras.",
+      "linhaInicio": 3461,
+      "linhaFim": 3481
+    },
+    {
+      "id": "guarnicao",
+      "slug": "guarnicao",
+      "nome": "Guarnição",
+      "ancora": "guarnicao",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "imóvel",
+        "residencial"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma guarnição é um complexo de quartéis, pátios de treinamento e armazenamento e reparo de armas para manter suas forças armadas.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "28 PR, 6 Madeira, 3 Pedra",
+        "pr": 28,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 3
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Artes Bélicas (treinado) CD 20",
+        "pericias": [
+          "Artes Bélicas"
+        ],
+        "graduacao": "treinado",
+        "cd": 20
+      },
+      "aprimoraDe": [
+        "quartel"
+      ],
+      "aprimoraDeTexto": "quartel",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Fortificar Hexágono e +1 de bônus de item em Equipar Exército ou Treinar Exército (veja a seção iniciada na página 61 do *Guia do Jogador de Kingmaker*)",
+      "ruina": null,
+      "efeitos": "Uma guarnição ajuda a equipar exércitos com novos equipamentos ou a treiná-los. Quando construir uma guarnição, reduza a Desordem em 1.",
+      "linhaInicio": 3483,
+      "linhaFim": 3500
+    },
+    {
+      "id": "guilda-de-ladroes",
+      "slug": "guilda-de-ladroes",
+      "nome": "Guilda de Ladrões",
+      "ancora": "guilda-de-ladroes",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "imóvel",
+        "infame"
+      ],
+      "requerimentos": null,
+      "descricao": "O governo sabe que este grupo existe, mas permite que ele continue operando seus negócios contanto que a guilda não ultrapasse seus limites.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "25 PR, 4 Madeira",
+        "pr": 25,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 4
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Intriga (treinado) CD 20",
+        "pericias": [
+          "Intriga"
+        ],
+        "graduacao": "treinado",
+        "cd": 20
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Infiltração",
+      "ruina": "+1 Crime",
+      "efeitos": "Enquanto estiver em um assentamento com uma guilda de ladrões, você recebe +1 de bônus de item para Criar Falsificação.",
+      "linhaInicio": 3502,
+      "linhaFim": 3519
+    },
+    {
+      "id": "mansao",
+      "slug": "mansao",
+      "nome": "Mansão",
+      "ancora": "mansao",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "imóvel",
+        "residencial"
+      ],
+      "requerimentos": null,
+      "descricao": "Esta grande casa senhorial abriga uma família abastada.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "10 PR, 6 Madeira, 6 Luxo, 3 Pedra",
+        "pr": 10,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 3
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria (treinado) CD 20",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "treinado",
+        "cd": 20
+      },
+      "aprimoraDe": [
+        "casas"
+      ],
+      "aprimoraDeTexto": "casas",
+      "aprimoraPara": [
+        "vivenda nobre"
+      ],
+      "aprimoraParaTexto": "vivenda nobre",
+      "bonusDeItem": "+1 de bônus de item em Melhorar Estilo de Vida",
+      "ruina": null,
+      "efeitos": null,
+      "linhaInicio": 3521,
+      "linhaFim": 3538
+    },
+    {
+      "id": "muralha-de-pedra",
+      "slug": "muralha-de-pedra",
+      "nome": "Muralha de Pedra",
+      "ancora": "muralha-de-pedra",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": null,
+      "descricao": "Muralhas de pedra fornecem defesas sólidas para as fronteiras de um assentamento.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "4 PR, 8 Pedra",
+        "pr": 4,
+        "materiais": [
+          {
+            "tipo": "Pedra",
+            "quantidade": 8
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Defesa (treinado) CD 20",
+        "pericias": [
+          "Defesa"
+        ],
+        "graduacao": "treinado",
+        "cd": 20
+      },
+      "aprimoraDe": [
+        "muralha de madeira"
+      ],
+      "aprimoraDeTexto": "muralha de madeira",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": null,
+      "ruina": null,
+      "efeitos": "Uma muralha de pedra é construída ao longo da fronteira de um dos Mapas Urbanos do seu assentamento. Na primeira vez em que você construir uma muralha de pedra em cada assentamento, reduza a Desordem em 1. Quando construir uma muralha de pedra, escolha uma fronteira no seu Mapa Urbano e marque a caixa de seleção apropriada; ao aprimorar de uma muralha de madeira, desmarque aquela caixa.\n\nUm Mapa Urbano pode ter até 4 muralhas (de madeira ou de pedra), uma em cada lado.",
+      "linhaInicio": 3544,
+      "linhaFim": 3561
+    },
+    {
+      "id": "museu",
+      "slug": "museu",
+      "nome": "Museu",
+      "ancora": "museu",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "famoso",
+        "imóvel",
+        "infame"
+      ],
+      "requerimentos": null,
+      "descricao": "Um museu exibe arte, objetos de importante relevância cultural, maravilhas do mundo natural e outros prodígios em um local onde os cidadãos podem observar e aprender.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "30 PR, 6 Madeira, 2 Pedra",
+        "pr": 30,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 2
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Exploração (treinado) CD 20",
+        "pericias": [
+          "Exploração"
+        ],
+        "graduacao": "treinado",
+        "cd": 20
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Descansar e Relaxar usando Artes",
+      "ruina": null,
+      "efeitos": "Um item mágico de nível 6 ou superior que possua importância particular ou valor histórico ou regional significativo (a critério do MJ) pode ser doado a um museu. Cada vez que tal item for doado, reduza a Desordem em 1. Se esse item for posteriormente removido de exibição, aumente a Desordem em 1.",
+      "linhaInicio": 3563,
+      "linhaFim": 3578
+    },
+    {
+      "id": "postes-de-luz-magica",
+      "slug": "postes-de-luz-magica",
+      "nome": "Postes de Luz Mágica",
+      "ancora": "postes-de-luz-magica",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": null,
+      "descricao": "Postes de luz mágica são tochas da chama eterna que foram instaladas em postes ao longo das ruas. À sua escolha, estas luzes mágicas podem até ser esferas de luz flutuantes ou outras formas incomuns de iluminação.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "20 PR",
+        "pr": 20,
+        "materiais": []
+      },
+      "construcao": {
+        "texto": "Magia (especialista) CD 20",
+        "pericias": [
+          "Magia"
+        ],
+        "graduacao": "especialista",
+        "cd": 20
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": null,
+      "ruina": null,
+      "efeitos": "Postes de luz mágica fornecem iluminação noturna para um Mapa Urbano inteiro. Quando construir postes de luz mágica, marque a caixa de seleção de postes de luz mágica no seu Mapa Urbano. Na primeira vez em que você construir postes de luz mágica em um turno de Reino, reduza o Crime em 1.",
+      "linhaInicio": 3580,
+      "linhaFim": 3593
+    },
+    {
+      "id": "salao-de-guilda",
+      "slug": "salao-de-guilda",
+      "nome": "Salão de Guilda",
+      "ancora": "salao-de-guilda",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um salão de guilda serve como sede para uma guilda comercial ou organização semelhante. Ele inclui escritórios para seus líderes e funcionários, bem como oficinas para seus artesãos e uma vitrine para clientes. Salões de guilda sempre se especializam em um certo tipo de comércio ou ofício, mas normalmente apenas as maiores cidades possuem múltiplos salões de guilda. Assentamentos menores tendem a focar em um comércio específico.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "34 PR, 8 Madeira",
+        "pr": 34,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 8
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (especialista) CD 20",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "especialista",
+        "cd": 20
+      },
+      "aprimoraDe": [
+        "loja comercial"
+      ],
+      "aprimoraDeTexto": "loja comercial",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em testes de perícia de Economia associados ao foco comercial específico do salão de guilda",
+      "ruina": null,
+      "efeitos": "Quando construir um salão de guilda, indique para que tipo de organização (como padeiros, merceeiros, ferreiros etc.) ele serve como sede. Enquanto estiver em um assentamento com um salão de guilda, você recebe +1 de bônus de item em todos os testes de perícia relacionados para Ganhar Proventos ou para Reparar.",
+      "linhaInicio": 3597,
+      "linhaFim": 3614
+    },
+    {
+      "id": "templo",
+      "slug": "templo",
+      "nome": "Templo",
+      "ancora": "templo",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "famoso",
+        "imóvel",
+        "infame"
+      ],
+      "requerimentos": null,
+      "descricao": "Um templo é uma construção dedicada à adoração de uma divindade ou fé.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "32 PR, 6 Madeira, 6 Pedra",
+        "pr": 32,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 6
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Folclore (especialista) CD 20",
+        "pericias": [
+          "Folclore"
+        ],
+        "graduacao": "especialista",
+        "cd": 20
+      },
+      "aprimoraDe": [
+        "santuário"
+      ],
+      "aprimoraDeTexto": "santuário",
+      "aprimoraPara": [
+        "catedral"
+      ],
+      "aprimoraParaTexto": "catedral",
+      "bonusDeItem": "+1 de bônus de item em Solução Abençoada, Comemorar Feriado, Observar Costumes e Prestar Cuidados",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos um templo trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens mágicos divinos comuns estão prontamente disponíveis para venda naquele assentamento. Itens mágicos divinos incluem qualquer item com o traço divino, cajados e varinhas com magias da tradição divina e quaisquer itens mágicos com efeitos semelhantes a tais magias, sujeito ao critério do MJ. Isto aumenta para dois níveis mais alto para quaisquer itens mágicos consumíveis que atendam aos critérios listados. Na primeira vez em que você construir um templo a cada turno de Reino, reduza a Desordem em 2.",
+      "linhaInicio": 3616,
+      "linhaFim": 3635
+    },
+    {
+      "id": "torre-do-arcanista",
+      "slug": "torre-do-arcanista",
+      "nome": "Torre do Arcanista",
+      "ancora": "torre-do-arcanista",
+      "subtitulo": "Estrutura 5",
+      "nivel": 5,
+      "nivelTexto": "5",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma torre do arcanista é o lar e o laboratório de um conjurador arcano (geralmente um mago) e de seus aprendizes, servos e estudantes.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "30 PR, 6 Pedra",
+        "pr": 30,
+        "materiais": [
+          {
+            "tipo": "Pedra",
+            "quantidade": 6
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Magia (treinado) CD 20",
+        "pericias": [
+          "Magia"
+        ],
+        "graduacao": "treinado",
+        "cd": 20
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Reprimir Desordem usando Magia e em Solução Sobrenatural",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos uma torre do arcanista trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens mágicos arcanos comuns estão prontamente disponíveis para venda naquele assentamento. Itens mágicos arcanos incluem qualquer item com o traço arcano, cajados e varinhas com magias da tradição arcana e quaisquer itens mágicos com efeitos semelhantes a tais magias, sujeito ao critério do MJ. Isto aumenta para dois níveis mais alto para quaisquer itens mágicos consumíveis que atendam aos critérios listados. Enquanto estiver em um assentamento com uma torre do arcanista, você recebe +1 de bônus de item em testes feitos para Emprestar uma Magia Arcana ou Aprender uma Magia.",
+      "linhaInicio": 3637,
+      "linhaFim": 3652
+    },
+    {
+      "id": "armazem-seguro",
+      "slug": "armazem-seguro",
+      "nome": "Armazém Seguro",
+      "ancora": "armazem-seguro",
+      "subtitulo": "Estrutura 6",
+      "nivel": 6,
+      "nivelTexto": "6",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Armazéns seguros são usados para armazenar itens valiosos.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "24 PR, 6 Madeira, 4 Minério, 6 Pedra",
+        "pr": 24,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Minério",
+            "quantidade": 4
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 6
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Indústria (especialista) CD 22",
+        "pericias": [
+          "Indústria"
+        ],
+        "graduacao": "especialista",
+        "cd": 22
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Manufaturar Luxos",
+      "ruina": null,
+      "efeitos": "Cada armazém seguro no seu reino aumenta sua capacidade máxima de Material de Luxo em 1.",
+      "linhaInicio": 3660,
+      "linhaFim": 3675
+    },
+    {
+      "id": "mercado-ilicito",
+      "slug": "mercado-ilicito",
+      "nome": "Mercado Ilícito",
+      "ancora": "mercado-ilicito",
+      "subtitulo": "Estrutura 6",
+      "nivel": 6,
+      "nivelTexto": "6",
+      "tracos": [
+        "imóvel",
+        "infame"
+      ],
+      "requerimentos": null,
+      "descricao": "Um mercado ilícito usa uma fachada de lojas, casas e outras construções aparentemente inocentes para encobrir o fato de que comércio não regulamentado e ilegal ocorre dentro de suas paredes.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "50 PR, 5 Madeira",
+        "pr": 50,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 5
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Intriga (treinado) CD 22",
+        "pericias": [
+          "Intriga"
+        ],
+        "graduacao": "treinado",
+        "cd": 22
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Negócios Clandestinos",
+      "ruina": "+1 Crime",
+      "efeitos": "Um assentamento com pelo menos um mercado ilícito trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens estão prontamente disponíveis para venda naquele assentamento. Este efeito se acumula com todos os outros bônus semelhantes no assentamento.",
+      "linhaInicio": 3677,
+      "linhaFim": 3694
+    },
+    {
+      "id": "rede-de-esgoto",
+      "slug": "rede-de-esgoto",
+      "nome": "Rede de Esgoto",
+      "ancora": "rede-de-esgoto",
+      "subtitulo": "Estrutura 7",
+      "nivel": 7,
+      "nivelTexto": "7",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": null,
+      "descricao": "Este sistema subterrâneo de saneamento ajuda a manter o assentamento limpo e livre de doenças.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "24 PR, 8 Madeira, 8 Pedra",
+        "pr": 24,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 8
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 8
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Engenharia (especialista) CD 23",
+        "pericias": [
+          "Engenharia"
+        ],
+        "graduacao": "especialista",
+        "cd": 23
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Negócios Clandestinos",
+      "ruina": null,
+      "efeitos": "Cada rede de esgoto em um assentamento reduz seu Consumo em 1. Ter uma rede de esgoto também pode afetar certos eventos de reino. Quando você construir uma rede de esgoto, marque a caixa de seleção de rede de esgoto no Mapa Urbano dele.",
+      "linhaInicio": 3698,
+      "linhaFim": 3713
+    },
+    {
+      "id": "embaixada",
+      "slug": "embaixada",
+      "nome": "Embaixada",
+      "ancora": "embaixada",
+      "subtitulo": "Estrutura 8",
+      "nivel": 8,
+      "nivelTexto": "8",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma embaixada fornece um local para visitantes diplomáticos do seu reino se hospedarem e fortalece as relações internacionais.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "26 PR, 10 Madeira, 6 Luxo, 4 Pedra",
+        "pr": 26,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 10
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 4
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Política CD 24",
+        "pericias": [
+          "Política"
+        ],
+        "graduacao": "destreinado",
+        "cd": 24
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Enviar Representante Diplomático e Requisitar Auxílio Estrangeiro",
+      "ruina": null,
+      "efeitos": null,
+      "linhaInicio": 3717,
+      "linhaFim": 3730
+    },
+    {
+      "id": "loja-de-luxo",
+      "slug": "loja-de-luxo",
+      "nome": "Loja de Luxo",
+      "ancora": "loja-de-luxo",
+      "subtitulo": "Estrutura 8",
+      "nivel": 8,
+      "nivelTexto": "8",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Este conjunto de lojas especializa-se em mercadorias caras, raras e exóticas voltadas para os ricos.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "28 PR, 10 Madeira, 6 Luxo",
+        "pr": 28,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 10
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 6
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (especialista) CD 24",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "especialista",
+        "cd": 24
+      },
+      "aprimoraDe": [
+        "loja"
+      ],
+      "aprimoraDeTexto": "loja",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Estabelecer Acordo Comercial",
+      "ruina": null,
+      "efeitos": "Uma loja de luxo deve ser construída em um bloco que tenha uma mansão ou uma vivenda nobre. Um assentamento com pelo menos 1 loja de luxo reduz o custo em PR ao usar Comprar Materiais para comprar Luxo de 8 para 6 PR. Um assentamento com pelo menos 1 loja de luxo também trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens Incomuns e Raros podem estar disponíveis para venda naquele assentamento. Como sempre, cabe ao MJ decidir se quaisquer itens Incomuns ou Raros estão disponíveis.",
+      "linhaInicio": 3734,
+      "linhaFim": 3751
+    },
+    {
+      "id": "loja-de-magia",
+      "slug": "loja-de-magia",
+      "nome": "Loja de Magia",
+      "ancora": "loja-de-magia",
+      "subtitulo": "Estrutura 8",
+      "nivel": 8,
+      "nivelTexto": "8",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Estas lojas especializam-se em itens mágicos e em conectar compradores a vendedores de produtos e serviços mágicos.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "44 PR, 8 Madeira, 6 Luxo, 6 Pedra",
+        "pr": 44,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 8
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 6
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Magia (especialista) CD 24",
+        "pericias": [
+          "Magia"
+        ],
+        "graduacao": "especialista",
+        "cd": 24
+      },
+      "aprimoraDe": [
+        "empório de curiosidades"
+      ],
+      "aprimoraDeTexto": "empório de curiosidades",
+      "aprimoraPara": [
+        "loja ocultista"
+      ],
+      "aprimoraParaTexto": "loja ocultista",
+      "bonusDeItem": "+1 de bônus de item em Prognosticar e Solução Sobrenatural",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos 1 loja de magia trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens mágicos comuns estão prontamente disponíveis para venda naquele assentamento.",
+      "linhaInicio": 3753,
+      "linhaFim": 3772
+    },
+    {
+      "id": "zona-portuaria",
+      "slug": "zona-portuaria",
+      "nome": "Zona Portuária",
+      "ancora": "zona-portuaria",
+      "subtitulo": "Estrutura 8",
+      "nivel": 8,
+      "nivelTexto": "8",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": "Uma zona portuária deve ser construída adjacente a uma Fronteira de Água.",
+      "descricao": "Uma zona portuária serve como um porto movimentado para passageiros e cargas aquaviárias. Ela conta com instalações para transporte marítimo e construção naval, mas também possui calçadões para pedestres e para pescadores exercerem seu ofício.",
+      "lotes": 4,
+      "lotesTexto": "4",
+      "custo": {
+        "texto": "90 PR, 10 Madeira",
+        "pr": 90,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 10
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Náutica (especialista) CD 24",
+        "pericias": [
+          "Náutica"
+        ],
+        "graduacao": "especialista",
+        "cd": 24
+      },
+      "aprimoraDe": [
+        "cais"
+      ],
+      "aprimoraDeTexto": "cais",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Pescar, e em Estabelecer Acordo Comercial e Descansar e Relaxar usando Náutica",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos uma zona portuária aumenta seu nível efetivo em 1 para fins de determinar qual nível de itens pode ser comprado naquele assentamento; este bônus se acumula com todos os outros bônus semelhantes no assentamento. O assentamento também reduz seu Consumo em 2 (este efeito não se acumula com a redução fornecida por um cais).",
+      "linhaInicio": 3774,
+      "linhaFim": 3792
+    },
+    {
+      "id": "arena",
+      "slug": "arena",
+      "nome": "Arena",
+      "ancora": "arena",
+      "subtitulo": "Estrutura 9",
+      "nivel": 9,
+      "nivelTexto": "9",
+      "tracos": [
+        "edifício",
+        "pátio"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma arena é uma grande estrutura pública, tradicionalmente a céu aberto, cercada por assentos e áreas de observação. Ela é usada para sediar competições, atletismo, combates de gladiadores e elaborados entretenimentos e espetáculos.",
+      "lotes": 4,
+      "lotesTexto": "4",
+      "custo": {
+        "texto": "40 PR, 6 Madeira, 12 Pedra",
+        "pr": 40,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 12
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Artes Bélicas (especialista) CD 26",
+        "pericias": [
+          "Artes Bélicas"
+        ],
+        "graduacao": "especialista",
+        "cd": 26
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+2 de bônus de item em Comemorar Feriado e em testes de Artes Bélicas feitos para Reprimir Desordem",
+      "ruina": null,
+      "efeitos": "Uma arena permite que você retreine talentos temáticos de combate com mais eficiência enquanto estiver no assentamento; fazer isso leva apenas 5 dias em vez de uma semana de recesso.",
+      "linhaInicio": 3800,
+      "linhaFim": 3815
+    },
+    {
+      "id": "castelo",
+      "slug": "castelo",
+      "nome": "Castelo",
+      "ancora": "castelo",
+      "subtitulo": "Estrutura 9",
+      "nivel": 9,
+      "nivelTexto": "9",
+      "tracos": [
+        "cívico",
+        "edifício",
+        "famoso",
+        "imóvel",
+        "infame"
+      ],
+      "requerimentos": null,
+      "descricao": "Um castelo é uma estrutura fortificada que frequentemente serve como sede de governo para um reino.",
+      "lotes": 4,
+      "lotesTexto": "4",
+      "custo": {
+        "texto": "54 PR, 12 Madeira, 12 Pedra",
+        "pr": 54,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 12
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 12
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Defesa (especialista), Governança (especialista), Indústria (especialista) ou Magia (especialista) CD 26",
+        "pericias": [
+          "Defesa",
+          "Governança",
+          "Indústria",
+          "Magia"
+        ],
+        "graduacao": "especialista",
+        "cd": 26
+      },
+      "aprimoraDe": [
+        "prefeitura"
+      ],
+      "aprimoraDeTexto": "prefeitura",
+      "aprimoraPara": [
+        "palácio"
+      ],
+      "aprimoraParaTexto": "palácio",
+      "bonusDeItem": "+2 de bônus de item em Administrar Acordos Comerciais, Nova Liderança, Juramento de Fidelidade, Realocar Capital, Retreinar e Enviar Representante Diplomático, e +2 de bônus de item em Guarnecer com Exército, Recuperar Exército ou Recrutar Exército (veja a seção iniciada na página 61 do *Guia do Jogador de Kingmaker*)",
+      "ruina": null,
+      "efeitos": "Um assentamento com um Castelo recebe duas ações de assentamento por turno e aumenta o limite de atividades Cívicas por turno naquele assentamento de uma para três.\n\nSe três atividades Construir Estrutura forem realizadas no assentamento em um turno (seja usando as ações do assentamento ou as ações de um líder), pelo menos uma das três deve ser usada para construir uma estrutura com o traço Infraestrutura.\n\nUma vila ou cidade contendo um castelo produz um Dado de Recursos por turno. Se o assentamento for uma metrópole, este número aumenta para dois. Estes Dados de Recursos são adicionais ao Dado de Recursos que uma cidade ou metrópole gera por conta própria. Na primeira vez em que você construir um castelo a cada turno de Reino, reduza a Desordem em 1d4.",
+      "linhaInicio": 3817,
+      "linhaFim": 3840
+    },
+    {
+      "id": "departamento-de-informacao",
+      "slug": "departamento-de-informacao",
+      "nome": "Departamento de Informação",
+      "ancora": "departamento-de-informacao",
+      "subtitulo": "Estrutura 9",
+      "nivel": 9,
+      "nivelTexto": "9",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": "O assentamento é uma cidade ou metrópole e possui uma estrutura com o traço Cívico.",
+      "descricao": "Um departamento de informação é um escritório maior dentro de uma estrutura Cívica reservado como espaço para o público conhecer os planos do governo.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "16 PR, 1 Madeira, 1 Pedra",
+        "pr": 16,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Intriga (especialista) CD 26",
+        "pericias": [
+          "Intriga"
+        ],
+        "graduacao": "especialista",
+        "cd": 26
+      },
+      "aprimoraDe": [
+        "escritório de publicidade"
+      ],
+      "aprimoraDeTexto": "escritório de publicidade",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+2 de bônus de item em Reparar Reputação (Conflito)",
+      "ruina": null,
+      "efeitos": "Na primeira vez em um turno em que Conflito seria adquirido devido a uma falha crítica, reduza o Conflito adquirido em 1. Para cada vez adicional em que Conflito seria adquirido devido a uma falha crítica, faça um teste simples CD 17. Em um sucesso, reduza o Conflito adquirido em 1. Estes efeitos aplicam-se apenas a atividades de Liderança realizadas no assentamento, atividades Cívicas no assentamento e atividades de Região dentro da influência do assentamento. Um assentamento só pode ter um único departamento de informação e não pode ter tanto um escritório de publicidade quanto um departamento de informação.",
+      "linhaInicio": 3842,
+      "linhaFim": 3860
+    },
+    {
+      "id": "departamento-de-planejamento",
+      "slug": "departamento-de-planejamento",
+      "nome": "Departamento de Planejamento",
+      "ancora": "departamento-de-planejamento",
+      "subtitulo": "Estrutura 9",
+      "nivel": 9,
+      "nivelTexto": "9",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": "O assentamento é uma cidade ou metrópole e possui uma estrutura com o traço Cívico.",
+      "descricao": "Um escritório maior dentro de uma estrutura Cívica reservado como espaço para planejar a expansão.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "16 PR, 1 Madeira, 1 Pedra",
+        "pr": 16,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Engenharia (especialista) CD 26",
+        "pericias": [
+          "Engenharia"
+        ],
+        "graduacao": "especialista",
+        "cd": 26
+      },
+      "aprimoraDe": [
+        "escritório de planejamento"
+      ],
+      "aprimoraDeTexto": "escritório de planejamento",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+2 de bônus de item em Acelerar Projeto e Reparar Reputação (Deterioração)",
+      "ruina": null,
+      "efeitos": "Na primeira vez em um turno em que Deterioração seria adquirida devido a uma falha crítica, reduza a Deterioração adquirida em 1. Para cada vez adicional em que Deterioração seria adquirida devido a uma falha crítica, faça um teste simples CD 17. Em um sucesso, reduza a Deterioração adquirida em 1. Estes efeitos aplicam-se apenas a atividades de Liderança realizadas no assentamento, atividades Cívicas no assentamento e atividades de Região dentro da influência do assentamento. Um assentamento só pode ter um único departamento de planejamento e não pode ter tanto um escritório de planejamento quanto um departamento de planejamento.",
+      "linhaInicio": 3864,
+      "linhaFim": 3882
+    },
+    {
+      "id": "forum-publico",
+      "slug": "forum-publico",
+      "nome": "Fórum Público",
+      "ancora": "forum-publico",
+      "subtitulo": "Estrutura 9",
+      "nivel": 9,
+      "nivelTexto": "9",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": "O assentamento é uma cidade ou metrópole e possui uma estrutura com o traço Cívico.",
+      "descricao": "Um fórum público é um espaço maior ao ar livre logo do lado de fora de uma construção Cívica que pode ser usado para reuniões, apresentações ou outros encontros.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "16 PR, 1 Madeira, 1 Pedra",
+        "pr": 16,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Artes (especialista) CD 26",
+        "pericias": [
+          "Artes"
+        ],
+        "graduacao": "especialista",
+        "cd": 26
+      },
+      "aprimoraDe": [
+        "praça central"
+      ],
+      "aprimoraDeTexto": "praça central",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+2 de bônus de item em Reparar Reputação (Corrupção)",
+      "ruina": null,
+      "efeitos": "Na primeira vez em um turno em que Corrupção seria adquirida devido a uma falha crítica, reduza a Corrupção adquirida em 1. Para cada vez adicional em que Corrupção seria adquirida devido a uma falha crítica, faça um teste simples CD 17. Em um sucesso, reduza a Corrupção adquirida em 1. Estes efeitos aplicam-se apenas a atividades de Liderança realizadas no assentamento, atividades Cívicas no assentamento e atividades de Região dentro da influência do assentamento. Um assentamento só pode ter um único fórum público e não pode ter tanto uma praça central quanto um fórum público.",
+      "linhaInicio": 3884,
+      "linhaFim": 3902
+    },
+    {
+      "id": "guarda-da-cidade",
+      "slug": "guarda-da-cidade",
+      "nome": "Guarda da Cidade",
+      "ancora": "guarda-da-cidade",
+      "subtitulo": "Estrutura 9",
+      "nivel": 9,
+      "nivelTexto": "9",
+      "tracos": [
+        "infraestrutura"
+      ],
+      "requerimentos": "O assentamento é uma cidade ou metrópole e possui uma estrutura com o traço Cívico.",
+      "descricao": "Uma guarda da cidade é uma ala maior de uma estrutura Cívica dedicada à organização da segurança.",
+      "lotes": null,
+      "lotesTexto": "—",
+      "custo": {
+        "texto": "16 PR, 1 Madeira, 1 Pedra",
+        "pr": 16,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 1
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 1
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (especialista) CD 26",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "especialista",
+        "cd": 26
+      },
+      "aprimoraDe": [
+        "guarda da vila"
+      ],
+      "aprimoraDeTexto": "guarda da vila",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+2 de bônus de item em Reparar Reputação (Crime)",
+      "ruina": null,
+      "efeitos": "Na primeira vez em um turno em que Crime seria adquirido devido a uma falha crítica, reduza o Crime adquirido em 1. Para cada vez adicional em que Crime seria adquirido devido a uma falha crítica, faça um teste simples CD 17. Em um sucesso, reduza o Crime adquirido em 1. Estes efeitos aplicam-se apenas a atividades de Liderança realizadas no assentamento, atividades Cívicas no assentamento e atividades de Região dentro da influência do assentamento. Um assentamento só pode ter uma única guarda da cidade e não pode ter tanto uma guarda da vila quanto uma guarda da cidade.",
+      "linhaInicio": 3904,
+      "linhaFim": 3922
+    },
+    {
+      "id": "hospital",
+      "slug": "hospital",
+      "nome": "Hospital",
+      "ancora": "hospital",
+      "subtitulo": "Estrutura 9",
+      "nivel": 9,
+      "nivelTexto": "9",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um hospital é uma construção dedicada a curar os doentes por meios mágicos e mundanos.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "30 PR, 10 Madeira, 6 Pedra",
+        "pr": 30,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 10
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 6
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Defesa (especialista) CD 26",
+        "pericias": [
+          "Defesa"
+        ],
+        "graduacao": "especialista",
+        "cd": 26
+      },
+      "aprimoraDe": [
+        "herbalista"
+      ],
+      "aprimoraDeTexto": "herbalista",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Prestar Cuidados e Reprimir Desordem",
+      "ruina": null,
+      "efeitos": "Enquanto estiver em um assentamento com um hospital, você recebe +2 de bônus de item em testes de Medicina para Tratar Doença e Tratar Ferimentos.",
+      "linhaInicio": 3928,
+      "linhaFim": 3945
+    },
+    {
+      "id": "taverna-ostentosa",
+      "slug": "taverna-ostentosa",
+      "nome": "Taverna Ostentosa",
+      "ancora": "taverna-ostentosa",
+      "subtitulo": "Estrutura 9",
+      "nivel": 9,
+      "nivelTexto": "9",
+      "tracos": [
+        "famoso",
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma taverna ostentosa é um estabelecimento de alto padrão para entretenimento, comida e bebida. Ela pode até incluir um palco integrado para artistas se apresentarem.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "48 PR, 10 Madeira, 8 Luxo, 8 Pedra",
+        "pr": 48,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 10
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 8
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 8
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (mestre) CD 26",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "mestre",
+        "cd": 26
+      },
+      "aprimoraDe": [
+        "taverna popular"
+      ],
+      "aprimoraDeTexto": "taverna popular",
+      "aprimoraPara": [
+        "taverna sublime"
+      ],
+      "aprimoraParaTexto": "taverna sublime",
+      "bonusDeItem": "+2 de bônus de item em Contratar Aventureiros, Reconhecer Hexágono e em Descansar e Relaxar usando Comércio",
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir uma taverna ostentosa em um turno de Reino, reduza a Desordem em 1d4+1. Se tentar um teste de Performance para Ganhar Proventos em um assentamento com uma taverna ostentosa, você recebe +2 de bônus de item no teste. Todos os testes feitos para Obter Informações em um assentamento com pelo menos uma taverna ostentosa recebem +2 de bônus de item.",
+      "linhaInicio": 3947,
+      "linhaFim": 3966
+    },
+    {
+      "id": "teatro",
+      "slug": "teatro",
+      "nome": "Teatro",
+      "ancora": "teatro",
+      "subtitulo": "Estrutura 9",
+      "nivel": 9,
+      "nivelTexto": "9",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um teatro é um local para concertos, peças e danças, podendo também servir como espaço para debates ou outros eventos.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "24 PR, 8 Madeira, 3 Pedra",
+        "pr": 24,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 8
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 3
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Artes (especialista) CD 26",
+        "pericias": [
+          "Artes"
+        ],
+        "graduacao": "especialista",
+        "cd": 26
+      },
+      "aprimoraDe": [
+        "casa de festivais"
+      ],
+      "aprimoraDeTexto": "casa de festivais",
+      "aprimoraPara": [
+        "casa de ópera"
+      ],
+      "aprimoraParaTexto": "casa de ópera",
+      "bonusDeItem": "+2 de bônus de item em Comemorar Feriado e em Descansar e Relaxar usando Artes",
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir um teatro a cada turno de Reino, reduza a Desordem em 1. Enquanto estiver em um assentamento com um teatro, você recebe +2 de bônus de item em testes de Performance feitos para Ganhar Proventos.",
+      "linhaInicio": 3968,
+      "linhaFim": 3987
+    },
+    {
+      "id": "vivenda-nobre",
+      "slug": "vivenda-nobre",
+      "nome": "Vivenda Nobre",
+      "ancora": "vivenda-nobre",
+      "subtitulo": "Estrutura 9",
+      "nivel": 9,
+      "nivelTexto": "9",
+      "tracos": [
+        "imóvel",
+        "residencial"
+      ],
+      "requerimentos": null,
+      "descricao": "Esta vasta propriedade senhorial possui terrenos luxuosos. Ela abriga uma família nobre e seus funcionários, e inclui diversas estruturas menores de apoio, como aposentos de servos, estábulos e casas de caseiros, além de uma mansão.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "24 PR, 10 Madeira, 6 Luxo, 8 Pedra",
+        "pr": 24,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 10
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 8
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Política (especialista) CD 19",
+        "pericias": [
+          "Política"
+        ],
+        "graduacao": "especialista",
+        "cd": 19
+      },
+      "aprimoraDe": [
+        "mansão"
+      ],
+      "aprimoraDeTexto": "mansão",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Melhorar Estilo de Vida e em Reprimir Desordem usando Política",
+      "ruina": null,
+      "efeitos": "Na primeira vez em que você construir uma vivenda nobre a cada turno de Reino, reduza a Desordem em 2.",
+      "linhaInicio": 3989,
+      "linhaFim": 4006
+    },
+    {
+      "id": "academia",
+      "slug": "academia",
+      "nome": "Academia",
+      "ancora": "academia",
+      "subtitulo": "Estrutura 10",
+      "nivel": 10,
+      "nivelTexto": "10",
+      "tracos": [
+        "edifício",
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma academia oferece aos seus cidadãos — e aos próprios PJs — uma instituição onde estudos avançados em diversas áreas podem ser conduzidos, pesquisados e consultados.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "52 PR, 12 Madeira, 6 Luxo, 12 Pedra",
+        "pr": 52,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 12
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 12
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Erudição (especialista) CD 27",
+        "pericias": [
+          "Erudição"
+        ],
+        "graduacao": "especialista",
+        "cd": 27
+      },
+      "aprimoraDe": [
+        "biblioteca"
+      ],
+      "aprimoraDeTexto": "biblioteca",
+      "aprimoraPara": [
+        "academia militar",
+        "universidade"
+      ],
+      "aprimoraParaTexto": "academia militar, universidade",
+      "bonusDeItem": "+2 de bônus de item em Solução Criativa",
+      "ruina": null,
+      "efeitos": "Enquanto estiver em um assentamento com uma Academia, você recebe +2 de bônus de item em testes de Saber feitos para Recordar Conhecimento enquanto Investiga, em todos os testes feitos enquanto Pesquisa (*Pathfinder Livro do Mestre*, página 190) e para Decifrar Escrita.",
+      "linhaInicio": 4012,
+      "linhaFim": 4031
+    },
+    {
+      "id": "canteiro-de-obras",
+      "slug": "canteiro-de-obras",
+      "nome": "Canteiro de Obras",
+      "ancora": "canteiro-de-obras",
+      "subtitulo": "Estrutura 10",
+      "nivel": 10,
+      "nivelTexto": "10",
+      "tracos": [
+        "pátio"
+      ],
+      "requerimentos": null,
+      "descricao": "Um canteiro de obras apoia a construção de estruturas fornecendo um local centralizado para reunir suprimentos e manufaturar componentes para projetos maiores.",
+      "lotes": 4,
+      "lotesTexto": "4",
+      "custo": {
+        "texto": "40 PR, 10 Madeira, 10 Pedra",
+        "pr": 40,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 10
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 10
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Engenharia CD 27",
+        "pericias": [
+          "Engenharia"
+        ],
+        "graduacao": "destreinado",
+        "cd": 27
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+1 de bônus de item em Acelerar Projeto, Construir Estradas, Construir Estrutura, Irrigação e Reparar Reputação (Deterioração)",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos um canteiro de obras aumenta o limite de PR gasto por turno em uma determinada estrutura em 2 para aquele assentamento. Para estruturas com o traço Residencial, o limite aumenta em 3. Para estruturas com o traço Edifício, o limite aumenta apenas em 1, não em 2 (veja a [Tabela de PR Máximo com Canteiro de Obras](#tabela-pr-maximo-com-canteiro-de-obras) para detalhes).",
+      "linhaInicio": 4033,
+      "linhaFim": 4048
+    },
+    {
+      "id": "academia-militar",
+      "slug": "academia-militar",
+      "nome": "Academia Militar",
+      "ancora": "academia-militar",
+      "subtitulo": "Estrutura 12",
+      "nivel": 12,
+      "nivelTexto": "12",
+      "tracos": [
+        "edifício",
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma academia militar é dedicada ao estudo da guerra e ao treinamento de soldados e oficiais de elite.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "36 PR, 12 Madeira, 6 Minério, 10 Pedra",
+        "pr": 36,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 12
+          },
+          {
+            "tipo": "Minério",
+            "quantidade": 6
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 10
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Artes Bélicas (especialista) CD 30",
+        "pericias": [
+          "Artes Bélicas"
+        ],
+        "graduacao": "especialista",
+        "cd": 30
+      },
+      "aprimoraDe": [
+        "academia"
+      ],
+      "aprimoraDeTexto": "academia",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+2 de bônus de item em Juramento de Fidelidade usando Artes Bélicas, +2 de bônus de item em Treinar Exército (veja a seção iniciada na página 61 do *Guia do Jogador de Kingmaker*)",
+      "ruina": null,
+      "efeitos": null,
+      "linhaInicio": 4052,
+      "linhaFim": 4067
+    },
+    {
+      "id": "viveiro",
+      "slug": "viveiro",
+      "nome": "Viveiro",
+      "ancora": "viveiro",
+      "subtitulo": "Estrutura 12",
+      "nivel": 12,
+      "nivelTexto": "12",
+      "tracos": [
+        "edifício",
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Um viveiro é um grande zoológico que contém vários recintos, exibições, tanques ou reservas abertas destinadas a exibir a vida selvagem.",
+      "lotes": 4,
+      "lotesTexto": "4",
+      "custo": {
+        "texto": "26 PR, 14 Madeira, 10 Minério, 10 Pedra",
+        "pr": 26,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 14
+          },
+          {
+            "tipo": "Minério",
+            "quantidade": 10
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 10
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Ecossistema (especialista) CD 30",
+        "pericias": [
+          "Ecossistema"
+        ],
+        "graduacao": "especialista",
+        "cd": 30
+      },
+      "aprimoraDe": [
+        "parque"
+      ],
+      "aprimoraDeTexto": "parque",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+2 de bônus de item em Descansar e Relaxar usando Ecossistema",
+      "ruina": null,
+      "efeitos": "Um viveiro normalmente contém uma seleção de animais de nível 5 ou inferior. Se o seu grupo capturar uma criatura viva de nível 6 ou superior e conseguir transportá-la de volta para um assentamento com um viveiro, você pode adicionar essa criatura ao viveiro contanto que o nível do seu reino seja pelo menos 4 níveis superior ao nível da criatura. Cada vez que tal criatura for adicionada a um viveiro, receba 1 ponto de Renome ou reduza uma Ruína à sua escolha em 1.\n\nApenas criaturas com modificadores de Inteligência de -4 ou -5 são apropriadas para colocar em um viveiro. Um reino adquire 1 de Desordem no início de um turno de Reino para cada criatura sapiente (qualquer criatura com modificador de Inteligência de -3 ou superior) em exibição em um viveiro.",
+      "linhaInicio": 4069,
+      "linhaFim": 4088
+    },
+    {
+      "id": "loja-ocultista",
+      "slug": "loja-ocultista",
+      "nome": "Loja Ocultista",
+      "ancora": "loja-ocultista",
+      "subtitulo": "Estrutura 13",
+      "nivel": 13,
+      "nivelTexto": "13",
+      "tracos": [
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma loja ocultista é geralmente um estabelecimento amplo e misterioso especializado em comprar e vender magia obscura e curiosidades estranhas. Ela frequentemente fornece acesso a serviços sobrenaturais, como adivinhação.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "68 PR, 12 Madeira, 12 Luxo, 6 Pedra",
+        "pr": 68,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 12
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 12
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 6
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Magia (mestre) CD 32",
+        "pericias": [
+          "Magia"
+        ],
+        "graduacao": "mestre",
+        "cd": 32
+      },
+      "aprimoraDe": [
+        "loja de magia"
+      ],
+      "aprimoraDeTexto": "loja de magia",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+2 de bônus de item em Solução Sobrenatural e Prognosticar",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos uma loja ocultista trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens mágicos comuns estão prontamente disponíveis para venda naquele assentamento. Um reino com pelo menos uma loja ocultista recebe uma Solução Sobrenatural gratuita no início da fase de Atividade de cada turno de Reino, como se o reino tivesse obtido sucesso (mas não sucesso crítico) na atividade de reino Solução Sobrenatural. O Reino não precisa pagar nenhum custo de PR por esta solução. Enquanto estiver em um assentamento com uma loja ocultista, você recebe +2 de bônus de item em todos os testes feitos para Pesquisar assuntos esotéricos ou para Recordar Conhecimento sobre o mesmo tema.",
+      "linhaInicio": 4096,
+      "linhaFim": 4113
+    },
+    {
+      "id": "casa-da-moeda",
+      "slug": "casa-da-moeda",
+      "nome": "Casa da Moeda",
+      "ancora": "casa-da-moeda",
+      "subtitulo": "Estrutura 15",
+      "nivel": 15,
+      "nivelTexto": "15",
+      "tracos": [
+        "edifício",
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma casa da moeda permite que o reino produza sua própria cunhagem para fortalecer a economia. Ela também pode incluir câmaras subterrâneas fortificadas para ajudar a funcionar como tesouraria.",
+      "lotes": 1,
+      "lotesTexto": "1",
+      "custo": {
+        "texto": "30 PR, 12 Madeira, 20 Minério, 16 Pedra",
+        "pr": 30,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 12
+          },
+          {
+            "tipo": "Minério",
+            "quantidade": 20
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 16
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (mestre) CD 34",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "mestre",
+        "cd": 34
+      },
+      "aprimoraDe": [],
+      "aprimoraDeTexto": null,
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+3 de bônus de item em Investimento de Capital, Coletar Impostos e em Reparar Reputação (Crime)",
+      "ruina": null,
+      "efeitos": "Um reino com pelo menos uma casa da moeda não sofre penalidades por ter usado a atividade Coletar Impostos no turno anterior.",
+      "linhaInicio": 4117,
+      "linhaFim": 4132
+    },
+    {
+      "id": "casa-de-opera",
+      "slug": "casa-de-opera",
+      "nome": "Casa de Ópera",
+      "ancora": "casa-de-opera",
+      "subtitulo": "Estrutura 15",
+      "nivel": 15,
+      "nivelTexto": "15",
+      "tracos": [
+        "edifício",
+        "famoso",
+        "imóvel",
+        "infame"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma casa de ópera funciona bem como espaço para óperas, peças e concertos, mas também inclui amplas instalações para auxiliar no treinamento de todo tipo de ofícios bárdicos. Frequentemente, uma casa de ópera torna-se um marco grandioso, seja pelas cores extravagantes ou pela arquitetura chamativa.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "40 PR, 20 Madeira, 18 Luxo, 16 Pedra",
+        "pr": 40,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 20
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 18
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 16
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Artes (mestre) CD 34",
+        "pericias": [
+          "Artes"
+        ],
+        "graduacao": "mestre",
+        "cd": 34
+      },
+      "aprimoraDe": [
+        "teatro"
+      ],
+      "aprimoraDeTexto": "teatro",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+3 de bônus de item em Comemorar Feriado, Criar uma Obra-Prima e em Descansar e Relaxar usando Artes",
+      "ruina": null,
+      "efeitos": "Um reino com pelo menos uma casa de ópera recebe 1 de Renome extra no início da fase de Atividade de cada turno de Reino, como se o reino tivesse obtido sucesso (mas não sucesso crítico) em um teste de Criar uma Obra-Prima. Isto não impede o reino de realizar a atividade de reino Criar uma Obra-Prima naquele turno. Na primeira vez em que você construir uma casa de ópera a cada turno de Reino, reduza a Desordem em 4. Enquanto estiver em um assentamento com uma casa de ópera, você recebe +3 de bônus de item em testes de Performance feitos para Ganhar Proventos.",
+      "linhaInicio": 4134,
+      "linhaFim": 4151
+    },
+    {
+      "id": "catedral",
+      "slug": "catedral",
+      "nome": "Catedral",
+      "ancora": "catedral",
+      "subtitulo": "Estrutura 15",
+      "nivel": 15,
+      "nivelTexto": "15",
+      "tracos": [
+        "edifício",
+        "famoso",
+        "imóvel",
+        "infame"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma catedral serve como ponto focal de adoração espiritual no assentamento e como sede de poder regional de uma religião. A maioria das catedrais são obras de arte estonteantes e maravilhas arquitetônicas impressionantes.",
+      "lotes": 4,
+      "lotesTexto": "4",
+      "custo": {
+        "texto": "58 PR, 20 Madeira, 20 Pedra",
+        "pr": 58,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 20
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 20
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Folclore (mestre) CD 34",
+        "pericias": [
+          "Folclore"
+        ],
+        "graduacao": "mestre",
+        "cd": 34
+      },
+      "aprimoraDe": [
+        "templo"
+      ],
+      "aprimoraDeTexto": "templo",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+3 de bônus de item em Solução Abençoada, Comemorar Feriado, Observar Costumes, Prestar Cuidados e Reparar Reputação (Corrupção)",
+      "ruina": null,
+      "efeitos": "Um assentamento com pelo menos uma catedral trata seu nível como um nível mais alto que seu nível real para fins de determinar quais itens mágicos divinos comuns estão prontamente disponíveis para venda naquele assentamento. Itens mágicos divinos incluem qualquer item com o traço divino, cajados e varinhas com magias da tradição divina e quaisquer itens mágicos com efeitos semelhantes a magias da tradição divina, sujeito ao critério do MJ. Isto aumenta para dois níveis mais alto para quaisquer itens mágicos consumíveis que atendam aos critérios listados.\n\nUm reino com pelo menos uma catedral recebe uma Solução Abençoada gratuita no início da fase de Atividade de cada turno de Reino, como se o reino tivesse obtido sucesso (mas não sucesso crítico) na atividade de reino Solução Abençoada. O reino não precisa pagar nenhum custo de PR por esta solução, mas deve designar uma atividade de reino específica à qual esta Solução Abençoada se aplica ao recebê-la.\n\nNa primeira vez em que você construir uma catedral a cada turno de Reino, reduza a Desordem em 4. Enquanto estiver em um assentamento com uma catedral, você recebe +3 de bônus de item em testes de Saber e Religião feitos para Recordar Conhecimento enquanto Investiga, e em todos os testes temáticos de fé feitos enquanto Pesquisa (*Pathfinder Livro do Mestre*, página 190).",
+      "linhaInicio": 4153,
+      "linhaFim": 4174
+    },
+    {
+      "id": "palacio",
+      "slug": "palacio",
+      "nome": "Palácio",
+      "ancora": "palacio",
+      "subtitulo": "Estrutura 15",
+      "nivel": 15,
+      "nivelTexto": "15",
+      "tracos": [
+        "cívico",
+        "edifício",
+        "famoso",
+        "imóvel",
+        "infame"
+      ],
+      "requerimentos": null,
+      "descricao": "Um palácio é uma grandiosa e esplêndida sede de governo para seus líderes e outros funcionários políticos.",
+      "lotes": 4,
+      "lotesTexto": "4",
+      "custo": {
+        "texto": "108 PR, 20 Madeira, 12 Luxo, 15 Minério, 20 Pedra",
+        "pr": 108,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 20
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 12
+          },
+          {
+            "tipo": "Minério",
+            "quantidade": 15
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 20
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Defesa (mestre), Governança (mestre), Indústria (mestre) ou Magia (mestre) CD 34",
+        "pericias": [
+          "Defesa",
+          "Governança",
+          "Indústria",
+          "Magia"
+        ],
+        "graduacao": "mestre",
+        "cd": 34
+      },
+      "aprimoraDe": [
+        "castelo"
+      ],
+      "aprimoraDeTexto": "castelo",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+3 de bônus de item em Administrar Acordos Comerciais, Nova Liderança, Juramento de Fidelidade, Realocar Capital, Retreinar e Enviar Representante Diplomático, e +3 de bônus de item em Guarnecer com Exército, Recuperar Exército ou Recrutar Exército (veja a seção iniciada na página 61 do *Guia do Jogador de Kingmaker*)",
+      "ruina": null,
+      "efeitos": "Um palácio só pode ser construído na sua capital. Se você Realocar sua Capital, um palácio deixado para trás na antiga capital funciona em vez disso como um castelo (anote o assentamento onde isso ocorrer, pois o castelo voltará a ser um palácio caso você retorne sua capital para aquele assentamento).\n\nUm assentamento com um palácio recebe duas ações de assentamento por turno e aumenta o limite de atividades Cívicas por turno naquele assentamento de uma para três.\n\nSe um líder usar uma atividade Construir Estrutura no assentamento com o palácio no seu turno, a atividade Construir Estrutura pode, em vez disso, ser usada para construir uma estrutura em qualquer outro assentamento, ignorando o limite de atividades Cívicas por turno do outro assentamento. Esta atividade conta, em vez disso, contra o limite de atividades Cívicas por turno da capital, e aplicam-se os bônus de item e o canteiro de obras (se presente) da capital.\n\nSe um líder usar Construir Estrutura para construir em outro assentamento no seu turno e duas atividades Construir Estrutura forem realizadas na capital naquele turno, pelo menos uma das duas deve ser usada para construir uma estrutura com o traço Infraestrutura. Se três atividades Construir Estrutura forem realizadas na capital em um turno (seja usando as ações do assentamento ou a ação de um líder), pelo menos uma das três deve ser usada para construir uma estrutura com o traço Infraestrutura.\n\nSe a capital for uma vila ou cidade, ela produz um Dado de Recursos por turno. Se for uma metrópole, este número aumenta para três. Estes Dados de Recursos são cumulativos com o Dado de Recursos que uma cidade ou metrópole gera por conta própria.\n\nPor fim, uma vez que seu reino possua um palácio, um PJ na função de liderança de Governante recebe +3 de bônus de item em testes feitos para resolver atividades de Liderança. Na primeira vez em que você construir um palácio, reduza a Desordem em 10.",
+      "linhaInicio": 4178,
+      "linhaFim": 4205
+    },
+    {
+      "id": "taverna-sublime",
+      "slug": "taverna-sublime",
+      "nome": "Taverna Sublime",
+      "ancora": "taverna-sublime",
+      "subtitulo": "Estrutura 15",
+      "nivel": 15,
+      "nivelTexto": "15",
+      "tracos": [
+        "edifício",
+        "famoso",
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma Taverna Sublime é um estabelecimento lendário para entretenimento, comida e bebida. Ela possui pelo menos um espaço para apresentações — talvez vários.",
+      "lotes": 2,
+      "lotesTexto": "2",
+      "custo": {
+        "texto": "64 PR, 18 Madeira, 15 Luxo, 15 Pedra",
+        "pr": 64,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 18
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 15
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 15
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Comércio (mestre) CD 34",
+        "pericias": [
+          "Comércio"
+        ],
+        "graduacao": "mestre",
+        "cd": 34
+      },
+      "aprimoraDe": [
+        "taverna ostentosa"
+      ],
+      "aprimoraDeTexto": "taverna ostentosa",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+3 de bônus de item em Contratar Aventureiros, em Descansar e Relaxar usando Comércio, em Reconhecer Hexágono e em Reparar Reputação (Conflito)",
+      "ruina": null,
+      "efeitos": "Um reino com pelo menos uma taverna sublime reduz a Desordem em 1 no início da fase de Atividade de cada turno de Reino, como se o reino tivesse obtido sucesso (mas não sucesso crítico) na atividade de reino Descansar e Relaxar. Isto não aumenta a CD para usar Descansar e Relaxar no próximo turno. Na primeira vez em que você construir uma taverna sublime em um turno, reduza a Desordem em 2d4. Se tentar um teste de Performance para Ganhar Proventos em um assentamento com uma taverna sublime, você recebe +3 de bônus de item no teste. Todos os testes feitos para Obter Informações em um assentamento com uma taverna sublime recebem +3 de bônus de item.",
+      "linhaInicio": 4207,
+      "linhaFim": 4224
+    },
+    {
+      "id": "universidade",
+      "slug": "universidade",
+      "nome": "Universidade",
+      "ancora": "universidade",
+      "subtitulo": "Estrutura 15",
+      "nivel": 15,
+      "nivelTexto": "15",
+      "tracos": [
+        "edifício",
+        "famoso",
+        "imóvel"
+      ],
+      "requerimentos": null,
+      "descricao": "Uma universidade é uma vasta instituição de ensino superior.",
+      "lotes": 4,
+      "lotesTexto": "4",
+      "custo": {
+        "texto": "78 PR, 18 Madeira, 18 Luxo, 18 Pedra",
+        "pr": 78,
+        "materiais": [
+          {
+            "tipo": "Madeira",
+            "quantidade": 18
+          },
+          {
+            "tipo": "Luxo",
+            "quantidade": 18
+          },
+          {
+            "tipo": "Pedra",
+            "quantidade": 18
+          }
+        ]
+      },
+      "construcao": {
+        "texto": "Erudição (mestre) CD 34",
+        "pericias": [
+          "Erudição"
+        ],
+        "graduacao": "mestre",
+        "cd": 34
+      },
+      "aprimoraDe": [
+        "academia"
+      ],
+      "aprimoraDeTexto": "academia",
+      "aprimoraPara": [],
+      "aprimoraParaTexto": null,
+      "bonusDeItem": "+3 de bônus de item em Solução Criativa",
+      "ruina": null,
+      "efeitos": "Um reino com pelo menos uma universidade em um assentamento recebe uma Solução Criativa gratuita no início da fase de Atividade de cada turno de Reino, como se o reino tivesse obtido sucesso (mas não sucesso crítico) na atividade de reino Solução Criativa. O reino não precisa pagar nenhum custo de PR por esta solução. Enquanto estiver em um assentamento com uma universidade, você recebe +3 de bônus de item em testes de Saber feitos para Recordar Conhecimento enquanto Investiga, em testes de Pesquisar (*Pathfinder Livro do Mestre*, página 190) e para Decifrar Escrita.",
+      "linhaInicio": 4226,
+      "linhaFim": 4243
+    }
+  ]
+}

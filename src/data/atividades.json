@@ -1,0 +1,2069 @@
+{
+  "tabelaPericiasAtividades": {
+    "id": "pericias-atributos-chave-e-atividades",
+    "titulo": "Perícias, Atributos Chave e Atividades de Reino",
+    "ancora": "pericias-atributos-chave-e-atividades",
+    "colunas": [
+      "Perícia",
+      "Atributo Chave",
+      "Atividades Destreinadas",
+      "Atividades Treinadas"
+    ],
+    "alinhamentos": [
+      "left",
+      "center",
+      "left",
+      "left"
+    ],
+    "linhas": [
+      [
+        "Agricultura",
+        "Estabilidade",
+        "Colher Plantações, Estabelecer Terra Agrícola",
+        "—"
+      ],
+      [
+        "Artes",
+        "Cultura",
+        "Descansar e Relaxar*, Manufaturar Luxos, Reprimir Desordem*",
+        "Criar uma Obra-Prima, Reparar Reputação* (Corrupção)"
+      ],
+      [
+        "Artes Bélicas",
+        "Lealdade",
+        "Nova Liderança*, Reprimir Desordem*",
+        "Juramento de Fidelidade*"
+      ],
+      [
+        "Comércio",
+        "Economia",
+        "Administrar Acordos Comerciais, Comprar Materiais, Descansar e Relaxar*, Estabelecer Acordo Comercial*, Investimento de Capital",
+        "Coletar Impostos, Reparar Reputação* (Crime)"
+      ],
+      [
+        "Defesa",
+        "Estabilidade",
+        "Fortificar Hexágono, Prestar Cuidados",
+        "—"
+      ],
+      [
+        "Ecossistema",
+        "Estabilidade",
+        "Abandonar Hexágono*, Descansar e Relaxar*, Juntar Gado, Reconhecer Hexágono*, Reivindicar Hexágono*",
+        "—"
+      ],
+      [
+        "Engenharia",
+        "Estabilidade",
+        "Construir Estradas, Demolir, Estabelecer Assentamento*, Estabelecer Local de Trabalho, Limpar Hexágono*",
+        "Irrigação, Reparar Reputação* (Deterioração)"
+      ],
+      [
+        "Erudição",
+        "Cultura",
+        "Descansar e Relaxar*, Estabelecer Assentamento*, Solução Criativa",
+        "—"
+      ],
+      [
+        "Exploração",
+        "Economia",
+        "Abandonar Hexágono*, Contratar Aventureiros, Limpar Hexágono*, Reconhecer Hexágono*, Reivindicar Hexágono*",
+        "—"
+      ],
+      [
+        "Folclore",
+        "Cultura",
+        "Comemorar Feriado*, Observar Costumes, Reprimir Desordem*, Solução Abençoada",
+        "—"
+      ],
+      [
+        "Governança",
+        "Lealdade",
+        "Nova Liderança*",
+        "Enviar Representante Diplomático, Juramento de Fidelidade*, Requisitar Auxílio Estrangeiro"
+      ],
+      [
+        "Indústria",
+        "Economia",
+        "Estabelecer Assentamento*, Negociar Materiais",
+        "Realocar Capital"
+      ],
+      [
+        "Intriga",
+        "Lealdade",
+        "Infiltração, Nova Liderança*, Reivindicar Hexágono*, Reprimir Desordem*",
+        "Juramento de Fidelidade*, Negócios Clandestinos, Reparar Reputação* (Conflito)"
+      ],
+      [
+        "Magia",
+        "Cultura",
+        "Reivindicar Hexágono*, Reprimir Desordem*, Solução Sobrenatural",
+        "Estabelecer Acordo Comercial* (mestre), Prognosticar"
+      ],
+      [
+        "Náutica",
+        "Economia",
+        "Descansar e Relaxar*, Estabelecer Acordo Comercial*, Pescar",
+        "—"
+      ],
+      [
+        "Política",
+        "Lealdade",
+        "Comemorar Feriado*, Estabelecer Assentamento*, Melhorar Estilo de Vida, Nova Liderança*, Reprimir Desordem*, Utilizar Tesouro Nacional",
+        "—"
+      ],
+      [
+        "Qualquer Perícia",
+        "Varia",
+        "Acelerar Projeto*, Atenção Focada*, Construir Estrutura*, Retreinar*",
+        "Assumir o Controle*"
+      ]
+    ],
+    "rodape": "* Esta é uma atividade geral de perícia; as descrições destas atividades aparecem em [Atividades Gerais de Perícia](#atividades-gerais-de-pericia).",
+    "linhaInicio": 750,
+    "linhaFim": 768
+  },
+  "titulo": "Perícias de Reino",
+  "ancora": "pericias-de-reino",
+  "introducao": [
+    {
+      "tipo": "paragrafo",
+      "texto": "Toda nação possui suas próprias áreas de especialização — as coisas nas quais investe tempo, talento e tesouro, e as atividades e características pelas quais a nação se torna reconhecida — e estas são registradas como perícias de Reino. No 1º nível, a quantidade máxima de perícias nas quais um reino pode ter proficiência treinada é dez: duas concedidas pela licença escolhida, duas determinadas pela escolha inicial de governo do reino (veja [Passo 4: Escolha um Governo](#passo-4-escolha-um-governo)), duas determinadas pela região central do reino e até quatro outras determinadas quando as funções de liderança ([Funções de Liderança](#funcoes-de-lideranca)) são escolhidas. Conforme o reino sobe de nível, ele pode adquirir treinamento em perícias adicionais e aumentar proficiências para especialista, mestre ou lendário. Escolhas de proficiência não podem ser alteradas depois de feitas, exceto conforme permitido pela atividade de reino [Retreinar](#retreinar)."
+    }
+  ],
+  "fazendoTestes": {
+    "titulo": "Fazendo Testes de Perícia de Reino",
+    "ancora": "fazendo-testes-de-pericia-de-reino",
+    "introducao": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Durante um turno de Reino, os PJs fazem testes de perícia de Reino. Estes testes determinam os efeitos de muitas coisas que afetam o reino, incluindo suportar dificuldades, completar tarefas, impressionar um grupo visitante de dignitários, combater monstros, construir estruturas ou expandir para um novo hexágono."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Um teste de perícia para um reino funciona exatamente como um teste de perícia para um PJ. Um dos jogadores — normalmente o que interpreta o PJ cujo atributo chave ou função seja mais apropriado — rola 1d20 e soma o modificador de perícia apropriado, que consiste no modificador de atributo do reino para o atributo associado à perícia mais quaisquer outros modificadores aplicáveis, incluindo o bônus de proficiência do reino naquela perícia e quaisquer outros bônus e penalidades situacionais que possam surgir."
+      }
+    ],
+    "formula": {
+      "id": "formula-2",
+      "expressoes": [
+        "Resultado do Teste = rolagem do d20 + modificador de perícia",
+        "Modificador de Perícia = modificador do atributo chave + bônus de proficiência + outros bônus - penalidades"
+      ],
+      "linhaInicio": 785,
+      "linhaFim": 789
+    },
+    "regrasSucesso": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Se o resultado do teste for igual ou superior à Classe de Dificuldade (CD) do teste, é um sucesso. Se exceder a CD em 10 ou mais, é um sucesso crítico. Se o resultado do teste for menor que a CD, é uma falha. Se ficar abaixo da CD por 10 ou mais, é uma falha crítica. Obter um sucesso crítico (ou falha crítica) ainda conta como sucesso (ou falha), mas, se a situação que exigiu o teste descrever resultados específicos para críticos, aplique apenas o resultado mais específico."
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Se um jogador rolar um 20 natural, o resultado melhora em um grau de sucesso; por exemplo, transformando uma falha em um sucesso ou um sucesso em um sucesso crítico. Além disso, se o jogador rolar um 1 natural, o resultado piora em um grau de sucesso, transformando um sucesso em uma falha ou uma falha em uma falha crítica. (O resultado não pode ser melhorado ou piorado além de crítico.)"
+      },
+      {
+        "tipo": "paragrafo",
+        "texto": "Sempre que um teste de perícia de Reino resultar em um sucesso crítico, o reino recebe 1 ponto de Renome ([Fama, Infâmia e Renome](#fama-infamia-e-renome)). Um reino não pode adquirir Renome além de sua cota máxima."
+      }
+    ],
+    "tabelaBonusProficiencia": {
+      "id": "bonus-de-proficiencia",
+      "titulo": "Bônus de Proficiência",
+      "ancora": "bonus-de-proficiencia",
+      "colunas": [
+        "Graduação de Proficiência",
+        "Bônus de Proficiência"
+      ],
+      "alinhamentos": [
+        "left",
+        "center"
+      ],
+      "linhas": [
+        [
+          "Destreinado",
+          "+0"
+        ],
+        [
+          "Treinado",
+          "nível do reino + 2"
+        ],
+        [
+          "Especialista",
+          "nível do reino + 4"
+        ],
+        [
+          "Mestre",
+          "nível do reino + 6"
+        ],
+        [
+          "Lendário",
+          "nível do reino + 8"
+        ]
+      ],
+      "rodape": null,
+      "linhaInicio": 800,
+      "linhaFim": 806
+    },
+    "modificadores": [
+      {
+        "tipo": "paragrafo",
+        "texto": "Os seis tipos diferentes de modificadores (bônus ou penalidades) que podem se aplicar a testes de perícia de Reino estão descritos abaixo. Quando diferentes tipos de modificadores se aplicam ao mesmo teste, adicione todos eles. Porém, quando vários modificadores do mesmo tipo se aplicam, use apenas o maior bônus e a pior penalidade daquele tipo — em outras palavras, modificadores do mesmo tipo (exceto bônus concedidos por estruturas; veja abaixo) não se acumulam. Por exemplo, se tanto um bônus de proficiência quanto um bônus de item puderem ser aplicados a um teste, adicione ambos ao resultado do dado, mas, se dois bônus de item puderem ser aplicados, adicione apenas o maior dos dois."
+      },
+      {
+        "tipo": "lista",
+        "itens": [
+          "**Bônus de proficiência** são modificadores determinados pela proficiência de um reino em uma perícia, usando a [Tabela de Bônus de Proficiência](#tabela-bonus-de-proficiencia).",
+          "**Bônus de liderança** provêm de líderes PJs treinados nas perícias relacionadas à sua função e de todos os líderes PdMs.",
+          "**Modificadores de circunstância** são resultado de algo que acontece durante um evento de reino, de uma atividade ou de uma habilidade concedida pelo nível do reino.",
+          "**Modificadores de item** são concedidos por estruturas de assentamento ou penalidades de Ruína. Bônus de item concedidos por estruturas geralmente têm aplicações muito específicas e se aplicam apenas a eventos que ocorram dentro da área de influência do assentamento no qual estão localizadas. Bônus de item concedidos por estruturas possuem regras especiais para acumulação; veja a [Tabela de Tipos de Assentamento](#tabela-tipos-de-assentamento) e [Descrição de Estruturas](#descricao-de-estruturas). [Ruína](#ruina) pode infligir penalidades de item duradouras a um reino.",
+          "**Modificadores de estado** provêm de talentos de Reino e de eventos de longo prazo. [Desordem](#desordem) é a penalidade de estado mais comum para um reino.",
+          "**Modificadores de desocupação** são sempre penalidades. Eles ocorrem quando funções de liderança são deixadas vagas ou quando líderes não passam o tempo necessário cumprindo seus deveres ([Funções de Liderança](#funcoes-de-lideranca))."
+        ]
+      }
+    ],
+    "testesBasicos": {
+      "titulo": "Testes Básicos de Perícia",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Muitas atividades exigem um **teste básico de perícia** — um teste de perícia no qual a CD é a CD de Controle do seu reino."
+        }
+      ]
+    },
+    "descricoesPericia": {
+      "titulo": "Descrições de Perícia",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "As entradas a seguir descrevem cada atividade de perícia de Reino. Atividades gerais de perícia (atividades associadas a múltiplas perícias) são listadas primeiro. Depois disso, as atividades são agrupadas pela perícia que utilizam. Cada agrupamento de perícia começa com o nome da perícia, seguido entre parênteses pelo atributo chave dessa perícia. Em seguida, é fornecida uma breve descrição da perícia. Dentro de cada agrupamento de perícia, atividades destreinadas (atividades que podem ser usadas mesmo que o reino não possua graduações de proficiência na perícia associada) são listadas antes das atividades treinadas (atividades que não podem ser usadas até que o reino tenha pelo menos a graduação de proficiência treinado na perícia associada)."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Em cada entrada, o nome de cada atividade é seguido por uma lista de seus traços, sendo os mais notáveis Cívico, Liderança, Manutenção, Mercantil e Região. As atividades listadas aqui podem ser realizadas apenas durante a etapa Atividades de Reino da fase de Atividade. A lista de traços é seguida por uma descrição da(s) ação(ões) que devem ser concluídas para realizar a atividade, incluindo (mas não se limitando a) um teste de perícia. Cada entrada termina com uma lista de resultados possíveis para o teste de perícia e quaisquer informações adicionais exclusivas daquela atividade."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Algumas destas atividades exigem o gasto ou a geração de recursos, usando os Dados de Recursos e os pontos de recursos (PR) do reino. Veja [Dado de Recursos](#dado-de-recursos) e [Pontos de Recursos](#pontos-de-recursos) para mais informações."
+        }
+      ]
+    }
+  },
+  "quadrosAuxiliares": [
+    {
+      "id": "construindo-em-terreno-acidentado",
+      "titulo": "Construindo em Terreno Acidentado",
+      "ancora": "construindo-em-terreno-acidentado",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Certas atividades de Região (Limpar Hexágono, Fortificar Hexágono, Construir Estradas, Estabelecer Local de Trabalho, Irrigação) exigem que os PJs gastem uma quantidade de PR determinada pela característica de terreno mais inóspita contida no hexágono. Use o custo de PR mais alto fornecido para os tipos de terreno do hexágono na lista abaixo (assim, se o hexágono contiver pântanos e florestas, use o custo para pântanos)."
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "**Montanhas:** 12 PR",
+            "**Pântanos:** 8 PR",
+            "**Florestas:** 4 PR",
+            "**Colinas:** 2 PR",
+            "**Planícies:** 1 PR"
+          ]
+        }
+      ],
+      "linhaInicio": 837,
+      "linhaFim": 846
+    },
+    {
+      "id": "cds-de-negociacao",
+      "titulo": "CDs de Negociação",
+      "ancora": "cds-de-negociacao",
+      "conteudo": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Certas atividades de Liderança (Estabelecer Acordo Comercial, Juramento de Fidelidade, Requisitar Auxílio Estrangeiro, Enviar Representante Diplomático) permitem que um reino faça testes para negociar com outros grupos. Seu MJ possui uma lista de todas as CDs para estes testes referentes aos grupos que você provavelmente encontrará."
+        }
+      ],
+      "linhaInicio": 848,
+      "linhaFim": 851
+    }
+  ],
+  "introducaoAtividadesGerais": [
+    {
+      "tipo": "paragrafo",
+      "texto": "A maioria das atividades de perícia está associada a apenas uma perícia; atividades gerais de perícia estão associadas a mais de uma. Cada uma indica quais perícias podem ser usadas com ela. Algumas perícias só podem ser usadas em circunstâncias específicas."
+    }
+  ],
+  "atividadesGerais": [
+    {
+      "id": "abandonar-hexagono",
+      "slug": "abandonar-hexagono",
+      "nome": "Abandonar Hexágono",
+      "nomeOriginal": "Abandonar Hexágono",
+      "ancora": "abandonar-hexagono",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "recesso",
+        "região"
+      ],
+      "requerimentos": "O hexágono a ser abandonado deve estar controlado.",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Após cuidadosa consideração, você decide que prefere não manter um hexágono específico como parte do seu território reivindicado. Você renuncia à sua reivindicação sobre ele e retira quaisquer colonos ou exploradores. Faça um teste básico de Ecossistema ou Exploração. Você pode abandonar mais de um hexágono de uma vez, mas cada hexágono adicional abandonado aumenta a CD deste teste em 1."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Você abandona o hexágono ou hexágonos, diminuindo o Tamanho do seu reino em 1 por hexágono abandonado (isto afeta todas as estatísticas determinadas por Tamanho; veja [Tamanho do Reino](#tamanho-do-reino)). Colonos e exploradores retornam e se reinstalam em outro lugar do seu reino, trazendo consigo restos aproveitáveis dos hexágonos abandonados. Adquira 1 PR por hexágono abandonado.",
+        "sucesso": "Como sucesso crítico, mas você não adquire PR e aumenta a Desordem em 1.",
+        "falha": "Você abandona o hexágono ou hexágonos, diminuindo o Tamanho do seu reino em 1 por hexágono abandonado (isto afeta todas as estatísticas determinadas por Tamanho; veja [Tamanho do Reino](#tamanho-do-reino)). Alguns cidadãos tornam-se refugiados descontentes que se recusam a deixar o hexágono. Aumente a Desordem em 2 e, em seguida, faça um teste simples CD 6. Se falhar, os refugiados se tornam bandidos e, durante a sua próxima fase de Evento, seu reino passa automaticamente por um evento de reino *Posseiros*, além de qualquer outro evento que possa ocorrer.",
+        "falhaCritica": "Como falha, mas aumente a Desordem em 3 e passe automaticamente por um evento de reino *Bandidagem* em vez de um evento *Posseiros*."
+      },
+      "especial": "A Desordem adquirida ao abandonar um hexágono dobra se ele incluir um assentamento. Um assentamento em um hexágono abandonado torna-se um Terreno Livre ([Características de Terreno](#caracteristicas-de-terreno)).",
+      "linhaInicio": 853,
+      "linhaFim": 870
+    },
+    {
+      "id": "acelerar-projeto",
+      "slug": "acelerar-projeto",
+      "nome": "Acelerar Projeto",
+      "nomeOriginal": "Acelerar Projeto",
+      "ancora": "acelerar-projeto",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você concentra tempo e recursos adicionais na tentativa de concluir um grande projeto de construção mais rapidamente que o normal. Escolha uma estrutura que tenha sido iniciada por meio de uma atividade bem-sucedida de Construir Estrutura, mas ainda não tenha sido concluída. Faça um teste usando a perícia utilizada para construir a estrutura escolhida com uma CD igual à CD necessária para construir aquela estrutura + 2. Independentemente do resultado, a mesma estrutura não pode ser escolhida para Acelerar Projeto até o próximo Turno de Reino."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Seus esforços são espetacularmente eficazes em acelerar o ritmo da construção. Você pode gastar imediatamente até uma vez e meia o tamanho do Dado de Recursos do reino em PR e aplicá-lo à conclusão da estrutura. Se este PR for suficiente para finalizar a construção, a estrutura é concluída imediatamente em vez de durante a etapa [Construção em Andamento](#construcao-em-andamento). Se a estrutura possuir o traço Edifício, você pode gastar apenas até o tamanho do Dado de Recursos do reino em vez de uma vez e meia.",
+        "sucesso": "Como sucesso crítico, mas você pode gastar apenas até o tamanho do Dado de Recursos do reino em PR, ou metade do tamanho do Dado de Recursos do reino se a estrutura possuir o traço Edifício.",
+        "falha": "Você não consegue acelerar a construção de forma eficaz.",
+        "falhaCritica": "Seus esforços não apenas falham, como causam mais atrasos. Reduza a quantidade de PR que você pode gastar nesta estrutura durante a etapa Construção em Andamento pelo tamanho do Dado de Recursos do Reino."
+      },
+      "especial": "Você ainda pode continuar construindo a Estrutura durante a etapa Construção em Andamento. Como de costume, se uma estrutura foi iniciada com uma atividade Construir Estrutura bem-sucedida neste turno, ela não é elegível para Construção em Andamento no mesmo turno.",
+      "linhaInicio": 874,
+      "linhaFim": 889
+    },
+    {
+      "id": "assumir-o-controle",
+      "slug": "assumir-o-controle",
+      "nome": "Assumir o Controle",
+      "nomeOriginal": "Assumir o Controle (Treinado)",
+      "ancora": "assumir-o-controle",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": true,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você dedica algum tempo envolvendo-se diretamente para ajudar o seu reino. Escolha uma perícia na qual seu reino seja pelo menos treinado e, em seguida, faça um teste básico. Você nunca pode usar a mesma perícia para esta atividade duas vezes no mesmo turno de Reino."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Adquira 1 PR. Além disso, você recebe +1 de bônus de circunstância no próximo teste que fizer neste turno com a perícia escolhida.",
+        "sucesso": "Adquira 1 PR.",
+        "falha": "Você não consegue gerar PR.",
+        "falhaCritica": "Você sofre -1 de penalidade de circunstância no próximo teste que fizer com a perícia escolhida neste turno."
+      },
+      "especial": null,
+      "linhaInicio": 891,
+      "linhaFim": 904
+    },
+    {
+      "id": "atencao-focada",
+      "slug": "atencao-focada",
+      "nome": "Atenção Focada",
+      "nomeOriginal": "Atenção Focada",
+      "ancora": "atencao-focada",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você reserva um tempo para focar sua atenção em auxiliar outro líder em uma atividade. Escolha outro líder e uma perícia de Reino e, em seguida, faça um teste CD 15 usando a perícia escolhida. Em um sucesso, você concede àquele líder +2 de bônus de circunstância em um teste de reino usando aquela perícia, contanto que o líder faça o teste de perícia durante o mesmo turno de Reino."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "O talento de Reino [Liderança Cooperativa](#lideranca-cooperativa) aumenta a eficiência desta atividade."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": null,
+        "sucesso": null,
+        "falha": null,
+        "falhaCritica": null
+      },
+      "especial": "Atenção Focada sempre custa uma única ação, independentemente de Perícias Especializadas, e falhar criticamente no teste nunca adiciona Desordem ou Ruína.",
+      "linhaInicio": 910,
+      "linhaFim": 919
+    },
+    {
+      "id": "comemorar-feriado",
+      "slug": "comemorar-feriado",
+      "nome": "Comemorar Feriado",
+      "nomeOriginal": "Comemorar Feriado",
+      "ancora": "comemorar-feriado",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você declara um dia de comemoração. Feriados podem ser religiosos, históricos, marciais ou simplesmente festivos, mas todos aliviam seus cidadãos de seus trabalhos e lhes dão a chance de se divertirem às custas do reino. Faça um teste básico de Folclore ou Política, mas, se seu reino Comemorou um Feriado no turno anterior, a CD aumenta em 4, pois seu reino ainda não teve a chance de se recuperar da festa anterior. Comemorar Feriado só pode ser usada uma vez por turno de Reino e se aplica a todos os feriados dentro do mês."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Seus feriados são um deleite para o seu povo. O evento é caro, mas a renda incidental dos participantes cobre o custo. Você recebe +2 de bônus de circunstância em testes baseados em Lealdade até o final do seu próximo turno de Reino.",
+        "sucesso": "Seus feriados são um sucesso, mas também são caros. Você recebe +1 de bônus de circunstância em testes baseados em Lealdade até o final do seu próximo turno de Reino. Role imediatamente 1 Dado de Recursos e gaste PR igual ao resultado. Se você não puder arcar com este custo, trate este resultado como uma Falha Crítica.",
+        "falha": "O feriado passa com pouco entusiasmo, mas ainda é caro. Role imediatamente 1 Dado de Recursos e gaste PR igual ao resultado. Se você não puder arcar com este custo, trate este resultado como uma Falha Crítica.",
+        "falhaCritica": "Seus dias festivos são mal organizados e os cidadãos zombam abertamente da sua tentativa fracassada de celebração. Durante o próximo turno, reduza o total de Dados de Recursos em 4. A falha também faz com que você sofra -1 de penalidade de circunstância em testes baseados em Lealdade até o final do próximo turno de Reino."
+      },
+      "especial": null,
+      "linhaInicio": 921,
+      "linhaFim": 934
+    },
+    {
+      "id": "construir-estrutura",
+      "slug": "construir-estrutura",
+      "nome": "Construir Estrutura",
+      "nomeOriginal": "Construir Estrutura",
+      "ancora": "construir-estrutura",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "cívico",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você tenta construir uma estrutura no assentamento que está concedendo a atividade Cívica. Você pode escolher qualquer estrutura para a qual atenda aos requerimentos. Selecione o número apropriado de lotes edificáveis contíguos em um único bloco, conforme especificado pela entrada da estrutura, e gaste o PR especificado até o seu máximo (veja [Fase de Construção](#fase-de-construcao)) e o custo integral de Material. Se o custo da estrutura exceder o máximo listado, você deve gastar o máximo de PR permitido. Depois, faça o teste de perícia da estrutura."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Você também pode usar esta atividade para tentar reparar uma estrutura que foi danificada como resultado de um evento, mas não foi substituída por Detrito. Para fazer isso, primeiro gaste metade do custo listado de PR e Material da estrutura e, em seguida, faça o teste especificado. A estrutura existente lhe concede +2 de bônus de item no teste."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Em um sucesso, registre a nova construção no Mapa Urbano. Se você pôde pagar o custo integral de PR, os efeitos dela são imediatos, a menos que a entrada da estrutura diga o contrário; se a estrutura ajustar o total de pontos de uma Ruína, ajuste-o no ato da construção."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Você repara ou inicia a construção da estrutura com grande eficiência e recebe de volta metade dos Materiais gastos na construção ou reparo.",
+        "sucesso": "Você repara ou inicia a construção da estrutura.",
+        "falha": "Você falha em construir ou reparar a estrutura. Você pode tentar novamente no próximo turno de Reino; se fizer isso, não precisa pagar novamente o custo de PR e Material.",
+        "falhaCritica": "Você falha em construir a estrutura; se estivesse tentando reparar uma estrutura danificada, ela é reduzida a Detrito. Em qualquer caso, Detrito agora preenche os lotes da estrutura, que devem ser limpos com a atividade [Demolir](#demolir) antes que você possa tentar Construir uma Estrutura neles novamente."
+      },
+      "especial": null,
+      "linhaInicio": 936,
+      "linhaFim": 953
+    },
+    {
+      "id": "descansar-e-relaxar",
+      "slug": "descansar-e-relaxar",
+      "nome": "Descansar e Relaxar",
+      "nomeOriginal": "Descansar e Relaxar",
+      "ancora": "descansar-e-relaxar",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Trabalhar sem parar pode esgotar até o indivíduo mais devotado e dedicado. Sendo assim, é importante reservar um tempo para si mesmo e, desse modo, dar um bom exemplo para a nação."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Você tira um tempo para relaxar e estende a oportunidade de espairecer também aos seus cidadãos. A perícia de Reino usada para determinar a eficácia do seu tempo livre depende de como você deseja aproveitá-lo: use um teste básico de Artes para passar o tempo envolvido em entretenimento ou na prática de um passatempo; use um teste básico de Náutica para desfrutar de passeios nos lagos e rios do seu reino; use um teste básico de Erudição para passar o tempo lendo ou estudando um tópico de interesse pessoal além de seus deveres diários; use um teste básico de Comércio para passar seu tempo fazendo compras ou banqueteando-se; use um teste básico de Ecossistema para fugir da agitação e relaxar na zona rural."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Se o seu reino Descansou e Relaxou no turno de Reino anterior, a CD aumenta em 4, pois a produção e o rendimento do seu reino ainda não tiveram a chance de compensar todos esses dias de folga."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Os cidadãos aproveitam o tempo livre e estão prontos para voltar ao trabalho. Reduza a Desordem em 1, e a próxima atividade de Liderança que você realizar recebe +2 de bônus de circunstância.",
+        "sucesso": "O tempo gasto relaxando acalmou os nervos; reduza a Desordem em 1.",
+        "falha": "O descanso é bem-vindo, mas não particularmente benéfico a longo prazo.",
+        "falhaCritica": "O tempo foi desperdiçado e, ao voltar ao trabalho, você precisa gastar tempo extra para compensar o atraso. A próxima atividade de Liderança que você realizar sofre -2 de penalidade de circunstância."
+      },
+      "especial": null,
+      "linhaInicio": 957,
+      "linhaFim": 974
+    },
+    {
+      "id": "estabelecer-acordo-comercial",
+      "slug": "estabelecer-acordo-comercial",
+      "nome": "Estabelecer Acordo Comercial",
+      "nomeOriginal": "Estabelecer Acordo Comercial",
+      "ancora": "estabelecer-acordo-comercial",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": "Você possui relações diplomáticas com o grupo com o qual deseja estabelecer um acordo.",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você envia um grupo de mercadores para estabelecer um acordo comercial entre o seu reino e um grupo com o qual você estabeleceu relações diplomáticas. Se um rio navegável conectar o seu reino ao território do outro grupo, você pode fazer um teste de Náutica para Estabelecer o Acordo Comercial. Se a graduação de proficiência do seu reino em Magia for Mestre ou superior, você pode fazer um teste de Magia. Caso contrário, faça um teste de Comércio. A CD do teste é a CD de Negociação do grupo (veja [CDs de Negociação](#cds-de-negociacao)) ou a CD de Controle do seu reino, o que for maior."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Você consegue estabelecer um acordo comercial com seu alvo e seus mercadores retornam com presentes! Role imediatamente 2 Dados de Recursos e, em seguida, adquira PR igual ao resultado da rolagem.",
+        "sucesso": "Você consegue estabelecer um acordo comercial.",
+        "falha": "Seus comerciantes chegam ao destino, mas precisam melhorar a oferta para garantir o acordo comercial. Role imediatamente 2 Dados de Recursos e, em seguida, gaste PR igual ao resultado desta rolagem. Se fizer isso, você consegue estabelecer um acordo comercial; caso contrário, a tentativa falha.",
+        "falhaCritica": "Seu acordo comercial é um prejuízo total e seus comerciantes não retornam. Adquira 1 de Desordem e, até o final do próximo turno de Reino, sofra -1 de penalidade de circunstância em todos os testes relacionados a Economia."
+      },
+      "especial": null,
+      "linhaInicio": 976,
+      "linhaFim": 991
+    },
+    {
+      "id": "estabelecer-assentamento",
+      "slug": "estabelecer-assentamento",
+      "nome": "Estabelecer Assentamento",
+      "nomeOriginal": "Estabelecer Assentamento",
+      "ancora": "estabelecer-assentamento",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "recesso",
+        "região"
+      ],
+      "requerimentos": "O hexágono no qual você está estabelecendo o assentamento foi limpo com a atividade de reino Limpar Hexágono em um turno anterior e atualmente não possui um assentamento (incluindo um Terreno Livre).",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você elabora planos, reúne recursos, atrai cidadãos e estabelece limites para fundar um novo assentamento no hexágono. Faça um teste básico de Engenharia, Erudição, Indústria ou Política. Se você não puder pagar o PR exigido pelo resultado deste teste, trate seu resultado como uma falha crítica. Um assentamento sempre começa como uma aldeia. Veja [Assentamentos](#assentamentos) para mais detalhes sobre a construção de assentamentos."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Você estabelece o assentamento em grande parte com a ajuda de voluntários entusiasmados. Gaste 1d6 PR.",
+        "sucesso": "Você estabelece o assentamento. Gaste 3d6 PR.",
+        "falha": "Você estabelece o assentamento, mas de forma ineficiente e a grande custo. Gaste 6d6 PR.",
+        "falhaCritica": "Você não consegue estabelecer o assentamento."
+      },
+      "especial": null,
+      "linhaInicio": 997,
+      "linhaFim": 1012
+    },
+    {
+      "id": "juramento-de-fidelidade",
+      "slug": "juramento-de-fidelidade",
+      "nome": "Juramento de Fidelidade",
+      "nomeOriginal": "Juramento de Fidelidade (Treinado)",
+      "ancora": "juramento-de-fidelidade",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": true,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Quando seus representantes encontram pessoas em terrenos livres, refugiados, grupos independentes ou outros bandos de indivíduos reunidos na natureza que ainda não façam parte de uma nação, você pode oferecer a eles um lugar no seu reino, concedendo os benefícios de proteção, segurança e prosperidade em troca da fidelidade deles. Os benefícios concedidos ao seu reino podem variar muito, mas frequentemente se manifestam como dádivas únicas de materiais ou bônus exclusivos contra certos tipos de eventos."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "O texto da aventura nesta campanha oferece numerosos exemplos de grupos que podem aceitar um Juramento de Fidelidade. Você pode tentar este teste de perícia com Artes Bélicas, Governança ou Intriga; no entanto, certos grupos reagirão melhor (ou pior) a perícias específicas. A CD é a CD de Negociação do grupo (veja [CDs de Negociação](#cds-de-negociacao))."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "O grupo torna-se parte do seu reino, concedendo a dádiva ou vantagem específica listada na entrada daquele grupo. Se você ainda não reivindicou o hexágono no qual o grupo habita, você o faz imediatamente, recebendo 10 XP de reino e aumentando o Tamanho do seu reino em 1 (isto afeta todas as estatísticas determinadas por Tamanho; veja [Tamanho do Reino](#tamanho-do-reino)). Se o hexágono não compartilhar fronteira com o seu reino, ele torna-se um território secundário e testes envolvendo este local sofrem uma penalidade de Controle.",
+        "sucesso": "Como sucesso crítico, mas você não reivindica o hexágono onde o grupo está. Role imediatamente 1 Dado de Recursos. Você deve gastar PR igual ao resultado para integrar o grupo ao seu reino.",
+        "falha": "O grupo recusa-se a jurar fidelidade a você neste momento. Você pode tentar fazer com que eles façam o Juramento de Fidelidade no próximo turno. Aumente a Desordem em 1.",
+        "falhaCritica": "O grupo recusa-se a jurar fidelidade a você — além disso, nunca fará o Juramento de Fidelidade ao seu reino, salvo mudanças ou ações significativas dos PJs em jogo (sujeito à aprovação do MJ). A recusa potencialmente violenta à sua oferta aumenta a Desordem em 2 e aumenta uma Ruína à sua escolha em 1."
+      },
+      "especial": null,
+      "linhaInicio": 1014,
+      "linhaFim": 1029
+    },
+    {
+      "id": "limpar-hexagono",
+      "slug": "limpar-hexagono",
+      "nome": "Limpar Hexágono",
+      "nomeOriginal": "Limpar Hexágono",
+      "ancora": "limpar-hexagono",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "recesso",
+        "região"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Engenheiros e mercenários tentam preparar um hexágono para servir de local para um assentamento, ou trabalham para remover uma melhoria existente, um perigo ameaçador ou um encontro. Se você estiver tentando preparar um hexágono para um assentamento ou demolir uma melhoria que construiu anteriormente (ou que já estava presente no hexágono), gaste PR conforme determinado pela característica de terreno mais inóspita do hexágono (veja [Construindo em Terreno Acidentado](#construindo-em-terreno-acidentado)). Depois, faça um teste básico de Engenharia."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Se você estiver tentando remover um perigo ou encontro, em vez disso faça um teste de Exploração. A CD deste teste é definida pela criatura ou perigo de maior nível no hexágono (conforme definido pela tabela CDs por Nível, na página 53 do *Pathfinder Livro do Mestre*)."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Se o hexágono que você está tentando Limpar possuir Ruínas existentes ou uma Estrutura existente, sua ação não remove fisicamente as construções da área e você pode incorporar estas construções (ou reparar as que estão em ruínas) em um Assentamento que construir lá posteriormente. Independentemente da perícia usada, aumente a CD básica em 2 se o hexágono a ser limpo ainda não fizer parte do seu reino."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Você consegue limpar o hexágono. Se gastou PR para tentar esta atividade, recebe de volta metade do custo de PR. Se você estava removendo criaturas perigosas (mas não perigos) do hexágono, seus exploradores e mercenários recuperam 2 Materiais de Luxo como tesouro.",
+        "sucesso": "Você consegue limpar o hexágono.",
+        "falha": "Você falha em limpar o hexágono.",
+        "falhaCritica": "Você falha catastroficamente em limpar o hexágono e vários trabalhadores perdem a vida. Adquira 1 de Desordem."
+      },
+      "especial": null,
+      "linhaInicio": 1031,
+      "linhaFim": 1048
+    },
+    {
+      "id": "nova-lideranca",
+      "slug": "nova-lideranca",
+      "nome": "Nova Liderança",
+      "nomeOriginal": "Nova Liderança",
+      "ancora": "nova-lideranca",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "manutenção",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você anuncia a promoção de um personagem para uma função de liderança, seja ele um líder recém-nomeado ou apenas mudando de uma função de liderança para outra."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Você normalmente realiza esta atividade no início de um turno de Reino, mas, se eventos inesperados (como a morte do personagem) removerem um líder de uma função de liderança, você pode usar imediatamente a atividade Nova Liderança para tentar designar um novo líder para aquela função, mesmo fora de um turno de Reino (aplicando a penalidade de desocupação para a função conforme apropriado)."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Faça um teste básico de perícia de Artes Bélicas, Governança, Intriga ou Política — embora qualquer uma destas perícias possa ser usada, cada perícia é particularmente adequada para designar duas funções específicas de liderança."
+        },
+        {
+          "tipo": "lista",
+          "itens": [
+            "**Artes Bélicas:** Concede +2 de bônus de circunstância em testes para designar Generais e Protetores.",
+            "**Governança:** Concede +2 de bônus de circunstância em testes para designar Magistas e Vice-Reis.",
+            "**Intriga:** Concede +2 de bônus de circunstância em testes para designar Emissários e Tesoureiros.",
+            "**Política:** Concede +2 de bônus de circunstância em testes para designar Conselheiros e Governantes."
+          ]
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Governantes são particularmente difíceis de designar; quando você realiza esta atividade para designar um novo Governante, sofre -4 de penalidade de circunstância no teste de perícia e, a menos que obtenha um sucesso crítico, adquire 1 de Desordem adicional."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Um líder recém-adicionado desta maneira recebe uma ação a menos durante a etapa Atividades de Reino da Fase de Atividade no turno de Reino em que for nomeado."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "O povo ama o novo líder. O líder imediatamente fornece os benefícios ligados à ocupação da nova função e recebe +1 de bônus de circunstância em todos os testes de perícia de Reino que tentar antes do final do próximo turno de Reino.",
+        "sucesso": "O povo aceita o novo líder. O líder imediatamente fornece os benefícios ligados à ocupação da nova função.",
+        "falha": "O povo está incerto quanto ao novo líder. O líder sofre -1 de penalidade de circunstância em todos os testes que tentar como parte de suas atividades durante a fase de Atividade de cada turno de Reino. No final do próximo turno de Reino, o líder pode tentar qualquer teste básico de perícia baseado em Lealdade para cair nas graças da população. O líder pode tentar este teste ao final de cada turno de Reino até ser bem-sucedido. Um sucesso remove esta penalidade, mas uma falha crítica resulta no desdobramento detalhado em Falha Crítica abaixo.",
+        "falhaCritica": "O povo rejeita o novo líder. A função de liderança é tratada como desocupada e você deve tentar reatribuí-la usando a atividade Nova Liderança no início do próximo turno de Reino. A Desordem aumenta em 1."
+      },
+      "especial": null,
+      "linhaInicio": 1052,
+      "linhaFim": 1078
+    },
+    {
+      "id": "reconhecer-hexagono",
+      "slug": "reconhecer-hexagono",
+      "nome": "Reconhecer Hexágono",
+      "nomeOriginal": "Reconhecer Hexágono",
+      "ancora": "reconhecer-hexagono",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você envia uma equipe para passar tempo levantando e explorando um hexágono específico, mapeando o terreno e procurando características incomuns e locais específicos. Gaste 1 PR e, em seguida, faça um teste básico de Ecossistema ou Exploração. A CD é igual à CD de Controle do seu reino mais o nível da zona que contém o hexágono, menos o nível do seu reino. Por exemplo, se um reino de 8º Nível com CD de Controle 26 desejasse reconhecer um hexágono no Atoleiro Linguancho (zona 10), a CD seria 28 (26 [CD de Controle] + 10 [nível da zona] - 8 [nível do reino])."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Sua equipe explora o hexágono com sucesso e ele agora está Reconhecido para fins de Reivindicar Hexágono. Sua equipe encontra automaticamente uma característica especial ou oculta se o hexágono contiver uma. Se o hexágono contiver múltiplas características especiais ou ocultas, o MJ escolhe uma. Se o hexágono contiver um encontro ou perigo, a equipe o evita e relata de volta informações úteis e detalhadas sobre ele. Você não recebe Renome por um sucesso crítico neste teste. Além disso, o reconhecimento do hexágono pela sua equipe ocorre de maneira tão tranquila que você pode tentar imediatamente uma atividade Reconhecer Hexágono adicional em um hexágono adjacente. Trate um sucesso crítico neste teste adicional como um sucesso.",
+        "sucesso": "Sua equipe explora o hexágono com sucesso e ele agora está Reconhecido para fins de Reivindicar Hexágono. Se o hexágono contiver uma característica Especial, sua equipe pode encontrá-la se o seu MJ desejar. Se o hexágono contiver um Encontro ou Perigo, a equipe o evita e relata informações básicas sobre ele.",
+        "falha": "Sua equipe falha em explorar o hexágono suficientemente. Se o hexágono contiver um Encontro ou Perigo, a equipe escapa dele e relata informações básicas sobre ele.",
+        "falhaCritica": "Sua equipe falha em explorar o hexágono suficientemente e vários membros da equipe se perdem, fazendo com que você sofra -1 de penalidade de circunstância em testes baseados em Lealdade até o final do seu próximo turno de Reino. Se o hexágono contiver um encontro ou perigo, a equipe não retorna e você adquire 1 de Desordem. O destino exato da equipe é determinado pelo MJ."
+      },
+      "especial": null,
+      "linhaInicio": 1084,
+      "linhaFim": 1097
+    },
+    {
+      "id": "reivindicar-hexagono",
+      "slug": "reivindicar-hexagono",
+      "nome": "Reivindicar Hexágono",
+      "nomeOriginal": "Reivindicar Hexágono",
+      "ancora": "reivindicar-hexagono",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "recesso",
+        "região"
+      ],
+      "requerimentos": "Você Reconheceu o hexágono a ser reivindicado durante a hexploração ou com um teste bem-sucedido de Reconhecer Hexágono. Este hexágono deve estar adjacente a pelo menos um hexágono que já faça parte do seu reino. Se o hexágono a ser reivindicado contiver perigos ou monstros ameaçadores, eles devem ser eliminados primeiro — seja por meio de aventura padrão ou pela atividade Limpar Hexágono.",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Seus agrimensores exploram completamente o hexágono e tentam adicioná-lo ao domínio do seu reino. Gaste 1 PR e, em seguida, faça um teste básico de Ecossistema, Exploração, Intriga ou Magia."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Você reivindica o hexágono e o adiciona imediatamente ao seu território, aumentando o Tamanho do seu reino em 1 (isto afeta todas as estatísticas determinadas por Tamanho; veja [Tamanho do Reino](#tamanho-do-reino)). Sua ocupação do hexágono ocorre tão tranquilamente que você pode tentar imediatamente outra atividade de Região.",
+        "sucesso": "Você reivindica o hexágono e o adiciona ao seu território, aumentando o Tamanho do seu reino em 1 (isto afeta todas as estatísticas determinadas por Tamanho; veja [Tamanho do Reino](#tamanho-do-reino)).",
+        "falha": "Você falha em reivindicar o hexágono.",
+        "falhaCritica": "Você falha em reivindicar o hexágono e vários dos primeiros colonos e exploradores se perdem, fazendo com que você sofra -1 de penalidade de circunstância em testes baseados em Estabilidade até o final do seu próximo turno de Reino."
+      },
+      "especial": "No 1º nível, o Reino pode selecionar esta atividade no máximo uma vez por turno. Assim que seu reino atingir o 4º nível, você poderá selecioná-la até duas vezes por turno e, após atingir o 9º nível, poderá selecioná-la até três vezes por turno.\n\nQuando você reivindica um hexágono com sucesso, recebe XP de reino de acordo com o tamanho do reino, conforme listado na tabela [Recompensas de XP por Hexágono Reivindicado](#tabela-recompensas-de-xp-por-hexagono-reivindicado). Muitos hexágonos possuem características de terreno que concedem benefícios ao seu reino quando reivindicados; veja [Características de Terreno](#caracteristicas-de-terreno).",
+      "linhaInicio": 1099,
+      "linhaFim": 1118
+    },
+    {
+      "id": "reparar-reputacao",
+      "slug": "reparar-reputacao",
+      "nome": "Reparar Reputação",
+      "nomeOriginal": "Reparar Reputação (Treinado)",
+      "ancora": "reparar-reputacao",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": true,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Quando as coisas saíram do controle no reino e a reputação da nação foi danificada, você pode concentrar esforços em uma campanha para tranquilizar os cidadãos e aproximá-los, combater o crime, organizar reparos e manutenção de estruturas públicas ou esforçar-se para melhorar opiniões públicas negativas. A perícia usada para Reparar Reputação depende de qual total de Ruína você deseja reduzir. Se quiser reduzir sua Corrupção, faça um teste de Artes. Se quiser reduzir seu Crime, faça um teste de Comércio. Se quiser reduzir sua Deterioração, faça um teste de Engenharia. Se quiser reduzir seu Conflito, faça um teste de Intriga. Em todos os casos, a CD é a sua CD de Controle + 2. Você só pode tentar Reparar qualquer Ruína específica uma vez por turno de Reino."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Você reduz a Ruína alvo em 2 e reduz sua penalidade de ruína atual em 1, até um mínimo de 0.",
+        "sucesso": "Você reduz a Ruína alvo em 1.",
+        "falha": "Você falha em reduzir a Ruína alvo. Você não pode tentar Reparar Reputação nesta Ruína por 1 turno de Reino.",
+        "falhaCritica": "Você falha em reduzir a Ruína alvo de uma maneira particularmente pública e vergonhosa. Aumente a Desordem em 1d4, e você não pode tentar Reparar Reputação nesta Ruína por 3 turnos de Reino."
+      },
+      "especial": null,
+      "linhaInicio": 1122,
+      "linhaFim": 1135
+    },
+    {
+      "id": "reprimir-desordem",
+      "slug": "reprimir-desordem",
+      "nome": "Reprimir Desordem",
+      "nomeOriginal": "Reprimir Desordem",
+      "ancora": "reprimir-desordem",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você envia seus agentes entre a população com a incumbência de suprimir a dissidência e acalmar a desordem. Você pode fazer um teste básico de Artes, Artes Bélicas, Folclore, Intriga, Magia ou Política para Reprimir Desordem, mas nunca pode usar a mesma perícia para esta atividade em turnos de Reino consecutivos. Esta atividade não pode ser tentada mais de uma vez por turno de Reino."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "Reduza a Desordem em 1d6.",
+        "sucesso": "Reduza a Desordem em 1.",
+        "falha": "Você falha em reduzir a Desordem.",
+        "falhaCritica": "Você não apenas falha em reduzir a Desordem, mas na verdade incita ainda mais raiva entre a população. Escolha um dos seguintes efeitos: aumente a Desordem em 1d4 ou aumente duas Ruínas à sua escolha em 1."
+      },
+      "especial": null,
+      "linhaInicio": 1137,
+      "linhaFim": 1150
+    },
+    {
+      "id": "retreinar",
+      "slug": "retreinar",
+      "nome": "Retreinar",
+      "nomeOriginal": "Retreinar",
+      "ancora": "retreinar",
+      "categoria": "Geral",
+      "geral": true,
+      "treinada": false,
+      "tracos": [
+        "liderança",
+        "recesso"
+      ],
+      "requerimentos": null,
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Você dedica tempo para reverter o foco do seu reino em uma área em favor de outra. Retreinar pode ser usada para trocar um talento de Reino, um incremento de perícia ou uma das Perícias Especializadas de um líder. Ao usar Retreinar, você geralmente não pode fazer escolhas que não poderia ter feito quando selecionou a opção original, normalmente conforme as regras de Retreinar (*Pathfinder Livro do Jogador*, página 440). A ação Retreinar só pode ser usada uma vez por turno de Reino."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Para retreinar um talento de Reino, faça um teste básico de Política. Em um sucesso, remova o talento antigo e substitua-o por outro talento de Reino cujos pré-requisitos o Reino atenda."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Para retreinar um incremento de perícia, faça um teste básico com Política ou com a perícia de Reino que receberá o aumento de proficiência. Em um sucesso, escolha uma perícia de Reino na qual reduzir a graduação de proficiência em um passo e aumente a graduação de proficiência em outra perícia de Reino em um passo. Retreinar não pode ser usada para reduzir uma perícia de Reino para Destreinado. Além disso, ao retreinar um incremento de perícia de Reino, uma perícia não pode ser reduzida se isso a deixar abaixo da proficiência mínima necessária para construir qualquer estrutura já existente em qualquer assentamento. Se uma estrutura puder ser construída com múltiplas perícias, uma determinada perícia pode ser reduzida desde que o Reino atenda ao mínimo de pelo menos uma das outras perícias."
+        },
+        {
+          "tipo": "paragrafo",
+          "texto": "Para retreinar a Perícia Especializada escolhida de um líder, faça um teste com a nova perícia de Reino a ser selecionada. Em um sucesso, escolha uma Perícia Especializada que você possui; esta perícia não é mais uma Perícia Especializada para você. Escolha outra perícia de Reino que ainda não seja uma Perícia Especializada para você; esta perícia de Reino agora é uma Perícia Especializada para você. Você não pode escolher perder uma Perícia Especializada que seja uma das cinco perícias que são automaticamente Perícias Especializadas para a sua função de liderança."
+        }
+      ],
+      "grausSucesso": {
+        "sucessoCritico": "O Retreinamento é bem-sucedido e ocorre com muita tranquilidade. Se o Retreinamento for para um talento ou incremento de perícia, gaste 1 PR. Se você não puder arcar com o custo de PR, trate este resultado como uma falha.",
+        "sucesso": "O Retreinamento é bem-sucedido. Se o Retreinamento for para um talento ou incremento de perícia, role imediatamente 1 Dado de Recursos e gaste PR igual ao resultado. Se for para uma Perícia Especializada, gaste 1 PR. Se você não puder arcar com o custo de PR, trate este resultado como uma falha.",
+        "falha": "O Retreinamento falha e o talento, incremento de perícia ou especialização de perícia antigos permanecem inalterados. Se o Retreinamento for para um talento ou incremento de perícia, role imediatamente 1 Dado de Recursos e gaste PR igual ao resultado. Se for para uma Perícia Especializada, gaste 1 PR.",
+        "falhaCritica": "O Retreinamento falha gravemente, com resultados custosos. O Reino não pode usar a atividade Retreinar no próximo turno. Se o Retreinamento for para um talento ou incremento de perícia, role imediatamente dois Dados de Recursos e gaste PR igual ao resultado. Se for para uma Perícia Especializada, role imediatamente um Dado de Recursos e gaste PR igual ao resultado."
+      },
+      "especial": null,
+      "linhaInicio": 1152,
+      "linhaFim": 1171
+    }
+  ],
+  "pericias": [
+    {
+      "id": "agricultura",
+      "slug": "agricultura",
+      "nome": "Agricultura",
+      "atributoChave": "Estabilidade",
+      "ancora": "agricultura",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Agricultura mede a habilidade do reino em cultivar a terra, trazendo à luz plantações, rebanhos e gado."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "colher-plantacoes",
+          "slug": "colher-plantacoes",
+          "nome": "Colher Plantações",
+          "nomeOriginal": "Colher Plantações",
+          "ancora": "colher-plantacoes",
+          "categoria": "Agricultura",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "recesso",
+            "região"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Faça um teste básico para procurar por alimentos silvestres comestíveis ou colher plantações excedentes das fazendas."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Adquira 1d4 Materiais de Alimentos.",
+            "sucesso": "Adquira 1 Material de Alimentos.",
+            "falha": "Não adquira nenhum Material de Alimentos.",
+            "falhaCritica": "Perca 1d4 Materiais de Alimentos por deterioração; se não tiver Alimentos para perder, você recebe 1 de Desordem."
+          },
+          "especial": null,
+          "linhaInicio": 1181,
+          "linhaFim": 1194
+        },
+        {
+          "id": "estabelecer-terra-agricola",
+          "slug": "estabelecer-terra-agricola",
+          "nome": "Estabelecer Terra Agrícola",
+          "nomeOriginal": "Estabelecer Terra Agrícola",
+          "ancora": "estabelecer-terra-agricola",
+          "categoria": "Agricultura",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "recesso",
+            "região"
+          ],
+          "requerimentos": "Planícies ou colinas são a característica de terreno predominante no hexágono; o hexágono está sob a influência de um dos seus assentamentos.",
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você planta cultivos e estabelece gado em fazendas, ranchos e outras operações de cultivo permanentes para criar Terra Agrícola ([Características de Terreno](#caracteristicas-de-terreno)). Se estiver tentando Estabelecer Terra Agrícola em um hexágono que é predominantemente de planícies, você deve gastar 1 PR e o teste é contra a sua CD de Controle. Se estiver visando um hexágono que é predominantemente de colinas, você deve gastar 2 PR e o teste é contra a sua CD de Controle + 5."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você estabelece dois hexágonos de Terra Agrícola adjacentes em vez de um. Se o seu hexágono alvo era um hexágono de colinas, o hexágono adicional pode ser um hexágono de colinas ou um hexágono de planícies; caso contrário, o hexágono adicional deve ser um hexágono de planícies. Se nenhum hexágono apropriado estiver disponível, trate este resultado como um sucesso comum.",
+            "sucesso": "Você estabelece um hexágono de Terra Agrícola.",
+            "falha": "Você falha em estabelecer um hexágono de Terra Agrícola.",
+            "falhaCritica": "Você falha em estabelecer um hexágono de Terra Agrícola e sua tentativa potencialmente causa a disseminação de uma praga. No início de cada uma das duas próximas fases de Evento, faça um teste simples CD 6; em uma falha, seu reino passa por um evento *Perda de Colheita* neste e em todos os hexágonos adjacentes."
+          },
+          "especial": null,
+          "linhaInicio": 1196,
+          "linhaFim": 1211
+        }
+      ],
+      "atividadesTreinadas": []
+    },
+    {
+      "id": "artes",
+      "slug": "artes",
+      "nome": "Artes",
+      "atributoChave": "Cultura",
+      "ancora": "artes",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Artes mede a devoção do reino ao entretenimento, trabalhos artísticos e obras públicas, como monumentos."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "manufaturar-luxos",
+          "slug": "manufaturar-luxos",
+          "nome": "Manufaturar Luxos",
+          "nomeOriginal": "Manufaturar Luxos",
+          "ancora": "manufaturar-luxos",
+          "categoria": "Artes",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você encoraja seus artesãos a manufaturar bens luxuosos e pode até auxiliá-los nesta busca. Role 1 Dado de Recursos e gaste PR igual ao resultado. Depois, faça um teste básico. Se você não puder arcar com o custo de PR, trate seu resultado como uma falha crítica."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Seus artesãos superam as expectativas e manufaturam produtos extravagantes. Adquira 1d4 Materiais de Luxo.",
+            "sucesso": "Seus artesãos produzem alguns produtos encantadores. Adquira 1 Material de Luxo.",
+            "falha": "Seus artesãos falham em produzir algo notável.",
+            "falhaCritica": "Seus artesãos não apenas falham em produzir algo notável, como alguns aproveitaram a oportunidade para promover seus próprios interesses ou lucrar mais vendendo para mercados clandestinos. Aumente uma das suas Ruínas em 1."
+          },
+          "especial": null,
+          "linhaInicio": 1219,
+          "linhaFim": 1232
+        }
+      ],
+      "atividadesTreinadas": [
+        {
+          "id": "criar-uma-obra-prima",
+          "slug": "criar-uma-obra-prima",
+          "nome": "Criar uma Obra-Prima",
+          "nomeOriginal": "Criar uma Obra-Prima",
+          "ancora": "criar-uma-obra-prima",
+          "categoria": "Artes",
+          "geral": false,
+          "treinada": true,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você encoraja os artistas do seu reino a criar e exibir uma obra de arte magistral para melhorar a reputação do seu reino. Faça um teste básico. Criar uma Obra-Prima só pode ser tentada uma vez por turno de Reino, independentemente da quantidade de líderes realizando atividades."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Adquira 1 ponto de Renome imediatamente e, no início do seu próximo turno de Reino, adquira 1 ponto de Renome adicional. Role imediatamente 2 Dados de Recursos. Adquira PR igual ao resultado.",
+            "sucesso": "Adquira 1 ponto de Renome imediatamente.",
+            "falha": "Sua tentativa de criar uma obra-prima falha.",
+            "falhaCritica": "Sua tentativa de criar uma obra-prima não apenas falha, como o faz de maneira dramática e humilhante. Perca 1 ponto de Renome; se não tiver pontos de Renome para perder, em vez disso adquira 1d4 de Desordem."
+          },
+          "especial": null,
+          "linhaInicio": 1236,
+          "linhaFim": 1249
+        }
+      ]
+    },
+    {
+      "id": "artes-belicas",
+      "slug": "artes-belicas",
+      "nome": "Artes Bélicas",
+      "atributoChave": "Lealdade",
+      "ancora": "artes-belicas",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Artes Bélicas reflete a prontidão de um reino em mobilizar suas forças militares contra seus inimigos — sejam monstros furiosos solitários ou exércitos inteiros empenhados em uma invasão. Artes Bélicas não possui atividades de perícia exclusivas conforme apresentadas neste documento, embora possa ser usada com algumas atividades gerais de perícia. Artes Bélicas é usada extensivamente para resolver combates em massa; veja o *Guia do Jogador de Kingmaker* para detalhes sobre suas opções para o uso da perícia Artes Bélicas."
+        }
+      ],
+      "atividadesDestreinadas": [],
+      "atividadesTreinadas": []
+    },
+    {
+      "id": "comercio",
+      "slug": "comercio",
+      "nome": "Comércio",
+      "atributoChave": "Economia",
+      "ancora": "comercio",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Comércio mede o envolvimento do reino em atividades mercantis de todos os tipos, mas especialmente na movimentação de mercadorias de um lugar para outro e na saúde do seu mercado. Você sofre -1 de penalidade de item cumulativa em testes de Comércio para cada assentamento no seu reino que não possua Fronteiras de Terra, a menos que possua pelo menos uma Fronteira de Água com uma Ponte."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "administrar-acordos-comerciais",
+          "slug": "administrar-acordos-comerciais",
+          "nome": "Administrar Acordos Comerciais",
+          "nomeOriginal": "Administrar Acordos Comerciais",
+          "ancora": "administrar-acordos-comerciais",
+          "categoria": "Comércio",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "mercantil",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você envia agentes para cuidar de acordos comerciais estabelecidos. Gaste 2 PR por Acordo Comercial que deseja administrar. Depois, faça um teste básico. Se você Administrou Acordos Comerciais no turno anterior, aumente esta CD em 5. A quantidade máxima de Acordos Comerciais que você pode administrar por turno é igual a 2, mais 2 por graduação de proficiência em Comércio que o reino possuir além de destreinado (4 se o reino for treinado em Comércio, 6 se for especialista, 8 se for mestre e 10 se for lendário)."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "No início do seu próximo turno de Reino, você recebe 1 Dado de Recursos bônus por acordo comercial e 1 Material à sua escolha por acordo comercial (no máximo metade destes Materiais pode ser de Luxo).",
+            "sucesso": "Como sucesso crítico, mas você deve escolher entre receber Dados de Recursos ou Materiais.",
+            "falha": "Você adquire 1 PR por acordo comercial no início do seu próximo turno.",
+            "falhaCritica": "Você não recebe benefício algum, pois seus negociadores e mercadores tiveram má sorte nas estradas. Você não pode Administrar Acordos Comerciais por 1 turno de Reino."
+          },
+          "especial": null,
+          "linhaInicio": 1263,
+          "linhaFim": 1276
+        },
+        {
+          "id": "comprar-materiais",
+          "slug": "comprar-materiais",
+          "nome": "Comprar Materiais",
+          "nomeOriginal": "Comprar Materiais",
+          "ancora": "comprar-materiais",
+          "categoria": "Comércio",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "mercantil",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você pode gastar PR para comprar materiais, mas fazê-lo é mais caro do que coletá-los ou depender de acordos comerciais. Quando você Comprar Materiais, selecione o Material que deseja comprar (Alimentos, Luxo, Madeira, Minério ou Pedra). Gaste 8 PR se estiver comprando Luxo, ou 4 PR se estiver comprando qualquer outro Material. Depois, faça um teste básico."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você adquire imediatamente 4 Materiais do tipo escolhido e 2 Materiais de qualquer outro tipo (exceto Luxo).",
+            "sucesso": "Você adquire 2 Materiais do tipo escolhido.",
+            "falha": "Você adquire 1 Material do tipo escolhido.",
+            "falhaCritica": "Você não adquire nenhum Material."
+          },
+          "especial": null,
+          "linhaInicio": 1278,
+          "linhaFim": 1291
+        },
+        {
+          "id": "investimento-de-capital",
+          "slug": "investimento-de-capital",
+          "nome": "Investimento de Capital",
+          "nomeOriginal": "Investimento de Capital",
+          "ancora": "investimento-de-capital",
+          "categoria": "Comércio",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": "Você deve estar na capital ou dentro da área de influência de um assentamento que contenha um Banco.",
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você contribui com fundos da sua riqueza pessoal para o bem do reino, incluindo moedas, gemas, joias, armas e armaduras recuperadas de inimigos, itens mágicos ou alquímicos e assim por diante. Sua contribuição gera atividade econômica na forma de PR que pode ser usado durante o seu turno de Reino atual ou no próximo turno de Reino (à sua escolha)."
+            },
+            {
+              "tipo": "paragrafo",
+              "texto": "Você pode usar Investimento de Capital para devolver fundos de [Utilizar Tesouro Nacional](#utilizar-tesouro-nacional). Neste caso, nenhuma rolagem é necessária e você simplesmente deduz a quantia apropriada de fundos da sua riqueza pessoal para pagar o que foi tomado emprestado."
+            },
+            {
+              "tipo": "paragrafo",
+              "texto": "Quando você usa Investimento de Capital para gerar PR, a quantia de po necessária para fazer um investimento é definida pelo nível do seu reino. Investimentos abaixo desta quantia fazem com que sua tentativa sofra uma falha crítica automática, enquanto investimentos acima desta quantia são perdidos."
+            },
+            {
+              "tipo": "paragrafo",
+              "texto": "O investimento necessário é igual ao valor listado na Tabela Tesouro do Grupo por Nível do *Pathfinder Livro do Mestre* (página 59); use o valor para o nível do seu reino na coluna Dinheiro por PJ Adicional como o valor de investimento exigido. Este é um teste básico."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Seu reino colhe os frutos do seu investimento. Escolha entre rolar imediatamente 4 Dados de Recursos e adquirir PR igual ao resultado ou receber 4 Dados de Recursos adicionais no próximo turno.",
+            "sucesso": "Seu investimento ajuda a economia. Como sucesso crítico, mas você recebe apenas 2 Dados de Recursos.",
+            "falha": "Seu investimento acaba sendo usado para cobrir déficits em outro lugar. Adquira 1d4 PR.",
+            "falhaCritica": "Seu investimento é desviado, perdido ou apropriado indevidamente. Escolha uma das opções a seguir: role 1 Dado de Recursos, adquira PR igual ao resultado e também aumente seu Crime em uma quantidade igual, ou adquira 0 PR e aumente Crime em 1."
+          },
+          "especial": null,
+          "linhaInicio": 1295,
+          "linhaFim": 1316
+        }
+      ],
+      "atividadesTreinadas": [
+        {
+          "id": "coletar-impostos",
+          "slug": "coletar-impostos",
+          "nome": "Coletar Impostos",
+          "nomeOriginal": "Coletar Impostos",
+          "ancora": "coletar-impostos",
+          "categoria": "Comércio",
+          "geral": false,
+          "treinada": true,
+          "tracos": [
+            "liderança",
+            "mercantil",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Coletores de impostos percorrem as terras para arrecadar fundos para a melhoria do reino. Faça um teste básico."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Seus coletores de impostos são extraordinariamente bem-sucedidos! Pelo restante do turno de Reino, receba +2 de bônus de circunstância em testes baseados em Economia.",
+            "sucesso": "Seus coletores de impostos arrecadam o suficiente para conceder +1 de bônus de circunstância em testes baseados em Economia pelo restante do turno de Reino. Se você tentou Coletar Impostos durante o turno anterior, aumente a Desordem em 1.",
+            "falha": "Como sucesso, mas o povo está insatisfeito com os impostos — aumente a Desordem em 1 (ou em 2 se você tentou Coletar Impostos no turno anterior).",
+            "falhaCritica": "Seus coletores de impostos encontram resistência dos cidadãos e suas tentativas de arrecadar impostos são rechaçadas. Embora os coletores ainda consigam arrecadar impostos suficientes para sustentar as necessidades essenciais do governo, eles enfureceram os cidadãos do reino e encorajaram atos rebeldes. Aumente a Desordem em 2 e escolha uma Ruína para aumentar em 1."
+          },
+          "especial": null,
+          "linhaInicio": 1320,
+          "linhaFim": 1333
+        }
+      ]
+    },
+    {
+      "id": "defesa",
+      "slug": "defesa",
+      "nome": "Defesa",
+      "atributoChave": "Estabilidade",
+      "ancora": "defesa",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Defesa mede a habilidade do reino em policiar e proteger a si mesmo e seus cidadãos contra bandidos, monstros, criminosos, incursões externas e pestilências ou pragas, mas não desastres naturais (veja [Ecossistema](#ecossistema)). Isto inclui tanto fortificações e barreiras físicas quanto indivíduos dedicados a guardar a região."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "fortificar-hexagono",
+          "slug": "fortificar-hexagono",
+          "nome": "Fortificar Hexágono",
+          "nomeOriginal": "Fortificar Hexágono",
+          "ancora": "fortificar-hexagono",
+          "categoria": "Defesa",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "recesso",
+            "região"
+          ],
+          "requerimentos": "O hexágono alvo deve estar reivindicado pelo seu reino e não deve ter um assentamento.",
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você ordena que seus engenheiros construam um acampamento protegido, como um forte ou barbacã, para servir como posto defensivo no hexágono. Gaste PR conforme determinado pelo terreno mais inóspito do hexágono (veja [Construindo em Terreno Acidentado](#construindo-em-terreno-acidentado)). Depois, faça um teste básico. Um hexágono fortificado concede um bônus adicional em artes bélicas (veja a seção iniciada na página 61 do *Guia do Jogador de Kingmaker*) e também concede ao hexágono a característica Refúgio."
+            },
+            {
+              "tipo": "paragrafo",
+              "texto": "A critério do MJ, um assentamento estabelecido posteriormente no local pode se qualificar para converter o Refúgio em uma estrutura apropriada, como um Quartel, a custo reduzido ou sem custo (tal desconto geralmente não deve exceder 1 Dado de Recursos e/ou 2 Materiais, e uma estrutura recebida gratuitamente não deve custar nenhum Material; qualquer custo restante deve ser pago antes que o assentamento receba a estrutura)."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você encontra uma posição defensável para sua fortificação e conclui a construção com eficiência. Receba o reembolso de metade do PR gasto para construir no hexágono e, em seguida, reduza a Desordem em 1.",
+            "sucesso": "Você estabelece sua fortificação no hexágono. Reduza a Desordem em 1.",
+            "falha": "Você falha em fortificar o hexágono.",
+            "falhaCritica": "Sua tentativa termina em desastre. Você não apenas falha em construir uma estrutura, como perde vários trabalhadores em um acidente, ataque de bandidos, monstro feroz ou algum outro acontecimento imprevisto. Adquira 1 de Desordem."
+          },
+          "especial": null,
+          "linhaInicio": 1343,
+          "linhaFim": 1360
+        },
+        {
+          "id": "prestar-cuidados",
+          "slug": "prestar-cuidados",
+          "nome": "Prestar Cuidados",
+          "nomeOriginal": "Prestar Cuidados",
+          "ancora": "prestar-cuidados",
+          "categoria": "Defesa",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Faça um teste básico para organizar e encorajar os curandeiros, apotecários, médicos e outros cuidadores dos seus assentamentos a prestar cuidados e apoio aos cidadãos necessitados."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você fornece um apoio inesperadamente compassivo ao povo. Reduza a Desordem em 1 e reduza uma Ruína à sua escolha em 1.",
+            "sucesso": "Seu cuidado acalma as preocupações e os medos da população; reduza a Desordem em 1.",
+            "falha": "Você não fornece nenhum cuidado notável aos cidadãos, mas pelo menos não piora as coisas.",
+            "falhaCritica": "Sua tentativa de prestar cuidados sai pela culatra. Aumente sua Desordem ou uma Ruína à sua escolha em 1."
+          },
+          "especial": null,
+          "linhaInicio": 1362,
+          "linhaFim": 1375
+        }
+      ],
+      "atividadesTreinadas": []
+    },
+    {
+      "id": "ecossistema",
+      "slug": "ecossistema",
+      "nome": "Ecossistema",
+      "atributoChave": "Estabilidade",
+      "ancora": "ecossistema",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Ecossistema mede o quão bem o reino administra seus recursos naturais, integra-se ao ecossistema natural e lida com a vida selvagem perigosa. Ele também reflete a habilidade do reino de antecipar, prevenir e se recuperar de desastres naturais, da mesma forma que a perícia Defesa protege contra outras ameaças."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "juntar-gado",
+          "slug": "juntar-gado",
+          "nome": "Juntar Gado",
+          "nomeOriginal": "Juntar Gado",
+          "ancora": "juntar-gado",
+          "categoria": "Ecossistema",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Faça um teste básico para reunir o excesso de gado da fauna local, ranchos e fazendas. Isto gera uma quantidade de Materiais de Alimentos."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Adquira 1d4 Materiais de Alimentos.",
+            "sucesso": "Adquira 1 Material de Alimentos.",
+            "falha": "Não adquira nenhum Material de Alimentos.",
+            "falhaCritica": "Perca 1d4 Materiais de Alimentos por deterioração; se não tiver Alimentos para perder, você recebe 1 de Desordem."
+          },
+          "especial": null,
+          "linhaInicio": 1383,
+          "linhaFim": 1396
+        }
+      ],
+      "atividadesTreinadas": []
+    },
+    {
+      "id": "engenharia",
+      "slug": "engenharia",
+      "nome": "Engenharia",
+      "atributoChave": "Estabilidade",
+      "ancora": "engenharia",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Engenharia mede a habilidade do reino em alterar a paisagem física de seu território."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "construir-estradas",
+          "slug": "construir-estradas",
+          "nome": "Construir Estradas",
+          "nomeOriginal": "Construir Estradas",
+          "ancora": "construir-estradas",
+          "categoria": "Engenharia",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "recesso",
+            "região"
+          ],
+          "requerimentos": "O hexágono no qual você procura construir estradas deve estar reivindicado pelo seu reino.",
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você ordena que seus engenheiros construam uma rede de estradas resistentes através do hexágono. Viagens ao longo de estradas usam um tipo de terreno um passo melhor do que o terreno ao redor; por exemplo, estradas através de hexágonos de floresta — normalmente terreno difícil — permitem viajar como se fosse terreno aberto."
+            },
+            {
+              "tipo": "paragrafo",
+              "texto": "Gaste PR conforme determinado pelo terreno mais inóspito do hexágono (veja [Construindo em Terreno Acidentado](#construindo-em-terreno-acidentado); se o hexágono incluir quaisquer rios que cruzem o hexágono de uma borda a outra, você deve gastar o dobro do custo normal de PR para construir pontes também; isto adiciona a característica de terreno Ponte àquele hexágono). Depois, faça um teste básico. Trabalhe com o MJ para determinar onde suas estradas aparecem no mapa."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você constrói estradas no hexágono alvo e em um hexágono reivindicado adjacente que ainda não possua estradas e cujas características de terreno sejam pelo menos tão hospitaleiras quanto as do hexágono alvo. Se nenhum hexágono adjacente for apropriado, trate este resultado como um Sucesso.",
+            "sucesso": "Você constrói estradas no hexágono.",
+            "falha": "Você falha em construir estradas no hexágono.",
+            "falhaCritica": "Sua tentativa de construir estradas termina em desastre. Você não apenas falha em construir estradas, como perde vários trabalhadores em um acidente, ataque de bandidos, monstro feroz ou algum outro acontecimento imprevisto. Adquira 1 de Desordem."
+          },
+          "especial": null,
+          "linhaInicio": 1402,
+          "linhaFim": 1419
+        },
+        {
+          "id": "demolir",
+          "slug": "demolir",
+          "nome": "Demolir",
+          "nomeOriginal": "Demolir",
+          "ancora": "demolir",
+          "categoria": "Engenharia",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "cívico",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Escolha um único lote ocupado em um dos seus assentamentos e faça um teste básico para reduzi-lo a Detrito e depois limpar o Detrito para deixá-lo pronto para uma nova estrutura. Para estruturas de múltiplos lotes, você precisará realizar múltiplas atividades Demolir (ou obter sucesso crítico na atividade) para limpar completamente todos os lotes. Assim que você começa a Demolir uma estrutura de múltiplos lotes, todos os lotes ocupados por aquela estrutura deixam de funcionar."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Escolha um dos efeitos a seguir: você demole uma estrutura inteira de múltiplos lotes de uma só vez e limpa todos os lotes que ela ocupava, ou recupera 1d6 Materiais (escolhidos entre madeira, minério e pedra) dos Detritos de uma demolição de lote único.",
+            "sucesso": "Você demole o lote com sucesso.",
+            "falha": "Você falha em demolir o lote. Ele permanece em Detrito e não pode ser usado para novas construções até que você consiga Demoli-lo com sucesso.",
+            "falhaCritica": "Como falha, mas acidentes durante a demolição custam a vida de alguns dos seus trabalhadores. Adquira 1 de Desordem."
+          },
+          "especial": null,
+          "linhaInicio": 1425,
+          "linhaFim": 1438
+        },
+        {
+          "id": "estabelecer-local-de-trabalho",
+          "slug": "estabelecer-local-de-trabalho",
+          "nome": "Estabelecer Local de Trabalho",
+          "nomeOriginal": "Estabelecer Local de Trabalho",
+          "ancora": "estabelecer-local-de-trabalho",
+          "categoria": "Engenharia",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "recesso",
+            "região"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você contrata uma equipe de trabalhadores para viajar até um hexágono que contenha Madeira, Minério ou Pedra para ser extraído. Gaste PR conforme determinado pelo terreno mais inóspito do hexágono (veja [Construindo em Terreno Acidentado](#construindo-em-terreno-acidentado)). Depois, faça um teste básico. Acampamentos madeireiros podem ser estabelecidos em qualquer hexágono que contenha uma quantidade significativa de terreno de floresta. Minas e pedreiras podem ser estabelecidas em qualquer hexágono que contenha uma quantidade significativa de terreno de colina ou montanha."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você estabelece um Local de Trabalho no hexágono e descobre um suprimento inesperadamente rico de Materiais de alta qualidade. Todos os rendimentos de Materiais concedidos por este local são dobrados até o final do próximo turno de Reino.",
+            "sucesso": "Você estabelece um Local de Trabalho no hexágono.",
+            "falha": "Você falha em estabelecer um Local de Trabalho no hexágono.",
+            "falhaCritica": "Você não apenas falha em estabelecer um Local de Trabalho, como perde vários trabalhadores em um acidente, ataque de bandidos, monstro feroz ou algum outro acontecimento imprevisto. Adquira 1 de Desordem."
+          },
+          "especial": null,
+          "linhaInicio": 1440,
+          "linhaFim": 1453
+        }
+      ],
+      "atividadesTreinadas": [
+        {
+          "id": "irrigacao",
+          "slug": "irrigacao",
+          "nome": "Irrigação",
+          "nomeOriginal": "Irrigação",
+          "ancora": "irrigacao",
+          "categoria": "Engenharia",
+          "geral": false,
+          "treinada": true,
+          "tracos": [
+            "recesso",
+            "região"
+          ],
+          "requerimentos": "Você controla um hexágono adjacente a um rio ou lago que não contenha ele próprio um rio ou lago.",
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você envia escavadores para construir hidrovias, canais ou sistemas de drenagem para levar água de áreas que possuem acesso natural a um rio ou lago. Gaste PR conforme determinado pela característica de terreno mais inóspita do hexágono (veja [Construindo em Terreno Acidentado](#construindo-em-terreno-acidentado)). Depois, faça um teste básico."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "O hexágono adquire a característica de terreno rio ou lago (ou você converte os efeitos de uma falha crítica anterior em Irrigação neste hexágono em uma falha); trabalhe com seu MJ para determinar onde estas características aparecem no hexágono. Além disso, seus trabalhadores foram eficientes e rápidos, e você recupera metade do PR gasto na construção das hidrovias.",
+            "sucesso": "Como sucesso crítico, mas sem recuperar nenhum PR.",
+            "falha": "Você falha em construir sistemas viáveis ou em restaurar uma falha crítica anterior, e o hexágono não adquire a característica de terreno rio ou lago.",
+            "falhaCritica": "Como falha, mas suas tentativas de Irrigação são tão completamente inúteis que se tornam criadouros de doenças. Adquira 1 de Desordem. A partir deste ponto, no início da fase de Evento do seu turno de Reino, faça um teste simples CD 4. A CD deste teste simples aumenta em 1 para cada hexágono no seu reino que contenha uma tentativa com falha crítica de Irrigação. Se falhar neste teste simples, seu reino sofre um evento *Praga*, além de qualquer outro evento que possa ter. Você pode tentar esta atividade novamente em um turno de Reino posterior para desfazer uma tentativa de Irrigação com falha crítica."
+          },
+          "especial": null,
+          "linhaInicio": 1457,
+          "linhaFim": 1472
+        }
+      ]
+    },
+    {
+      "id": "erudicao",
+      "slug": "erudicao",
+      "nome": "Erudição",
+      "atributoChave": "Cultura",
+      "ancora": "erudicao",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Erudição mede o interesse do reino em ensinar e treinar seus cidadãos para aprender sobre o mundo ao seu redor. Ela também inclui pesquisar respostas para problemas em todas as áreas, desde história e medicina até alquimia e filosofia."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "solucao-criativa",
+          "slug": "solucao-criativa",
+          "nome": "Solução Criativa",
+          "nomeOriginal": "Solução Criativa",
+          "ancora": "solucao-criativa",
+          "categoria": "Erudição",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "fortuna",
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você trabalha com os estudiosos, pensadores e praticantes de experimentação mágica e mundana do seu reino para conceber novas maneiras de resolver problemas quando os métodos habituais simplesmente não estão funcionando. Faça um teste básico."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você pode invocar a solução para auxiliar na resolução de qualquer teste de perícia de Reino feito durante o restante deste turno de Reino. Faça isso quando um teste de perícia de Reino for rolado, mas antes de saber o resultado. Role imediatamente aquele teste novamente com +2 de bônus de circunstância; você deve ficar com o novo resultado. Se você não usar sua Solução Criativa até o final deste turno, perde este benefício e recebe 10 XP de reino.",
+            "sucesso": "Como sucesso crítico, mas a Solução Criativa custa 1d4 PR ao reino para ser pesquisada. Este custo é pago agora, quer você use ou não sua solução criativa.",
+            "falha": "Sua tentativa de pesquisar uma Solução Criativa custa 2d6 PR ao reino, mas acaba sendo um fracasso, não fornecendo nenhuma vantagem.",
+            "falhaCritica": "Como falha, mas seus estudiosos e pensadores ficam tão frustrados que você sofre -1 de penalidade de circunstância em testes baseados em Cultura até o final do seu próximo turno de Reino."
+          },
+          "especial": "Você não pode influenciar um teste com Solução Sobrenatural e Solução Criativa simultaneamente.",
+          "linhaInicio": 1480,
+          "linhaFim": 1495
+        }
+      ],
+      "atividadesTreinadas": []
+    },
+    {
+      "id": "exploracao",
+      "slug": "exploracao",
+      "nome": "Exploração",
+      "atributoChave": "Economia",
+      "ancora": "exploracao",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Exploração mede a habilidade do reino em olhar para fora e ver o que existe além de suas próprias fronteiras, e em examinar de perto território reivindicado para descobrir segredos."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "contratar-aventureiros",
+          "slug": "contratar-aventureiros",
+          "nome": "Contratar Aventureiros",
+          "nomeOriginal": "Contratar Aventureiros",
+          "ancora": "contratar-aventureiros",
+          "categoria": "Exploração",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Embora os PJs possam partir pessoalmente para lidar com eventos contínuos, muitas vezes é mais eficiente Contratar Aventureiros. Quando você Contrata Aventureiros, escolha um evento contínuo. A CD do teste para Contratar Aventureiros é igual à sua CD de Controle ajustada pelo modificador de nível do evento. Role 1 Dado de Recursos e gaste PR igual ao resultado cada vez que tentar esta atividade."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você encerra o evento contínuo.",
+            "sucesso": "O evento contínuo não termina, mas você recebe +2 de bônus de circunstância para resolver o evento durante a próxima fase de Evento.",
+            "falha": "Você falha em encerrar o evento contínuo. Se tentar encerrar o evento contínuo novamente, o custo em PR aumenta para 2 Dados de Recursos.",
+            "falhaCritica": "Como falha, mas a notícia se espalha rapidamente pela região — você não pode mais tentar encerrar este evento contínuo Contratando Aventureiros."
+          },
+          "especial": null,
+          "linhaInicio": 1501,
+          "linhaFim": 1514
+        }
+      ],
+      "atividadesTreinadas": []
+    },
+    {
+      "id": "folclore",
+      "slug": "folclore",
+      "nome": "Folclore",
+      "atributoChave": "Cultura",
+      "ancora": "folclore",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Folclore mede a conexão do reino com crenças e costumes de todos os tipos. Ele também indica quão profundamente a tradição afeta a vida pública e a proeminência da fé, da adoração e das atividades culturalmente tradicionais."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "observar-costumes",
+          "slug": "observar-costumes",
+          "nome": "Observar Costumes",
+          "nomeOriginal": "Observar Costumes",
+          "ancora": "observar-costumes",
+          "categoria": "Folclore",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você encoraja e organiza tanto o clero quanto os leigos para realizar ritos tradicionais a fim de abençoar as terras, a população e as obras dentro das fronteiras do seu Reino. Faça um teste básico. Esta atividade não pode ser tentada mais de uma vez por turno de Reino."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Seu povo realiza toda a gama de ritos com entusiasmo e fervor, e seus esforços são bem recebidos. Pelo restante do turno de Reino, você recebe +2 de bônus de circunstância em testes baseados em Estabilidade.",
+            "sucesso": "Seu povo realiza os ritos mais importantes diligentemente e seus esforços são recompensados. Pelo restante do turno de Reino, você recebe +1 de bônus de circunstância em testes baseados em Estabilidade.",
+            "falha": "Como sucesso, mas a prosperidade aumentada agora vem com um custo posterior. Durante o próximo turno de Reino, reduza seus Dados de Recursos em 1.",
+            "falhaCritica": "Suas tentativas de atrair favor falham miseravelmente, trazendo ruína para o seu Reino. Durante o próximo turno de Reino, reduza seus Dados de Recursos em 1, adquira 1 de Desordem e adicione 1 a uma Ruína à sua escolha."
+          },
+          "especial": null,
+          "linhaInicio": 1524,
+          "linhaFim": 1537
+        },
+        {
+          "id": "solucao-abencoada",
+          "slug": "solucao-abencoada",
+          "nome": "Solução Abençoada",
+          "nomeOriginal": "Solução Abençoada",
+          "ancora": "solucao-abencoada",
+          "categoria": "Folclore",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "fortuna",
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você suplica a espíritos, deuses ou outras forças para abençoar um empreendimento específico. Escolha uma atividade de perícia de Reino específica. Se selecionar a atividade Construir Estrutura, você também deve especificar a estrutura. Faça um teste básico."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Se você tentar a atividade de perícia de Reino especificada antes do final do turno de Reino atual, a tentativa é abençoada. Você recebe +2 de bônus de estado no teste para a atividade escolhida e, depois que o resultado for conhecido, pode escolher rerrolar o teste usando Folclore em vez da perícia de Reino normal. O teste é contra a mesma CD, mas o teste de Folclore não recebe o bônus de estado de +2 e, em vez disso, sofre -2 de penalidade de estado. Após rerrolar, você pode escolher usar qualquer um dos resultados. Se não realizar a atividade escolhida neste turno, receba 10 XP de reino. Como é normal para efeitos de fortuna, Solução Abençoada não pode ser aplicada a uma rolagem que seria alterada por outro efeito de fortuna, e vice-versa.",
+            "sucesso": "Como sucesso crítico, mas as bênçãos custam 1d4 PR ao Reino em oferendas. Este custo é pago agora, mesmo que você não realize a atividade escolhida neste turno.",
+            "falha": "O reino gasta 2d6 PR em oferendas, mas não recebe nenhuma bênção.",
+            "falhaCritica": "Como falha, mas suas súplicas enfureceram as forças de tal maneira que você não pode tentar uma Solução Abençoada novamente por 2 turnos de Reino."
+          },
+          "especial": null,
+          "linhaInicio": 1539,
+          "linhaFim": 1552
+        }
+      ],
+      "atividadesTreinadas": []
+    },
+    {
+      "id": "governanca",
+      "slug": "governanca",
+      "nome": "Governança",
+      "atributoChave": "Lealdade",
+      "ancora": "governanca",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Governança mede a capacidade do reino em engajar e interagir com outras nações, Terrenos Livres e potências políticas de maneira franca e aberta, incluindo sua confiabilidade aos olhos de outras nações e dos próprios cidadãos."
+        }
+      ],
+      "atividadesDestreinadas": [],
+      "atividadesTreinadas": [
+        {
+          "id": "enviar-representante-diplomatico",
+          "slug": "enviar-representante-diplomatico",
+          "nome": "Enviar Representante Diplomático",
+          "nomeOriginal": "Enviar Representante Diplomático",
+          "ancora": "enviar-representante-diplomatico",
+          "categoria": "Governança",
+          "geral": false,
+          "treinada": true,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você envia emissários a outro grupo para promover relações positivas e comunicação. A CD deste teste é a CD de Negociação do grupo (veja [CDs de Negociação](#cds-de-negociacao)). Tentativas de Enviar um Representante Diplomático para uma nação com a qual seu reino está em guerra sofrem -4 de penalidade de circunstância no teste e têm o resultado piorado em um grau de sucesso. A critério do MJ, algumas guerras podem estar tão acirradas que esta atividade não tem chance de sucesso."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Seus representantes são recebidos muito calorosamente e causam uma boa primeira impressão. Você estabelece relações diplomáticas com o grupo e recebe +2 de bônus de circunstância em todos os testes feitos com aquele grupo até o próximo turno de Reino.",
+            "sucesso": "Você estabelece relações diplomáticas.",
+            "falha": "Seus representantes são recebidos, mas a organização alvo não está pronta para firmar relações diplomáticas. Se você tentar Enviar um Representante Diplomático ao grupo no próximo turno de Reino, recebe +2 de bônus de circunstância naquele teste.",
+            "falhaCritica": "Desastre! Seu representante falha em chegar ao destino, é mandado de volta na fronteira ou é feito prisioneiro ou executado, a critério do MJ. As repercussões sobre o moral e a reputação do seu reino são significativas. Escolha um dos resultados a seguir: adquira 1d4 de Desordem, adicione 1 a uma Ruína à sua escolha ou role imediatamente 2 Dados de Recursos e gaste PR igual ao resultado. Em qualquer caso, você não pode tentar Enviar um Representante Diplomático para este mesmo alvo pelos próximos 3 turnos de Reino. Na primeira vez em que seu reino obtiver sucesso em estabelecer relações diplomáticas na campanha, receba 60 XP de reino como uma recompensa de conquista."
+          },
+          "especial": null,
+          "linhaInicio": 1562,
+          "linhaFim": 1575
+        },
+        {
+          "id": "requisitar-auxilio-estrangeiro",
+          "slug": "requisitar-auxilio-estrangeiro",
+          "nome": "Requisitar Auxílio Estrangeiro",
+          "nomeOriginal": "Requisitar Auxílio Estrangeiro",
+          "ancora": "requisitar-auxilio-estrangeiro",
+          "categoria": "Governança",
+          "geral": false,
+          "treinada": true,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": "Você possui relações diplomáticas com o grupo do qual está requisitando auxílio.",
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Quando o desastre ataca, você envia um pedido de ajuda a outra nação com a qual possui relações diplomáticas. A CD deste teste é igual à CD de Negociação do outro grupo + 2 (veja [CDs de Negociação](#cds-de-negociacao)), mas a cada turno de Reino subsequente em que você Requisitar Auxílio Estrangeiro do mesmo grupo, a CD aumenta em 2. Cada turno de Reino que passar sem Requisitar Auxílio Estrangeiro daquele grupo reduz a CD em 1 (até atingir a CD de Negociação do outro grupo + 2). Você só pode tentar Requisitar Auxílio Estrangeiro com um determinado grupo uma vez por turno de Reino, independentemente da quantidade de líderes realizando atividades."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "O auxílio do seu aliado concede +4 de bônus de circunstância a qualquer um teste de perícia de Reino tentado durante o restante deste turno de Reino. Você pode escolher aplicar este bônus a qualquer teste de perícia de Reino depois que o dado for rolado, mas deve fazê-lo antes de saber o resultado. Além disso, role imediatamente 2 Dados de Recursos e adquira PR igual ao resultado; este PR não se converte em XP no final do turno caso você não o gaste.",
+            "sucesso": "Como sucesso crítico, mas escolha o benefício fornecido pelo auxílio: role 1 Dado de Recursos e adquira PR igual ao resultado, ou receba +2 de bônus de circunstância em um teste.",
+            "falha": "Seu aliado mobiliza seus recursos, mas não consegue fazer o auxílio chegar até você a tempo de lidar com a situação atual. No início do seu próximo turno de Reino, adquira 1d4 PR.",
+            "falhaCritica": "Seu aliado está envolvido nos próprios problemas e incapaz de ajudá-lo, fica insultado pelo seu pedido de auxílio ou pode até ter interesse em ver seu reino passar dificuldades contra um dos seus eventos contínuos. Seja qual for o caso, seus apelos por ajuda fazem seu reino parecer desesperado. Você não recebe auxílio, mas aumenta a Desordem em 1d4."
+          },
+          "especial": null,
+          "linhaInicio": 1577,
+          "linhaFim": 1592
+        }
+      ]
+    },
+    {
+      "id": "industria",
+      "slug": "industria",
+      "nome": "Indústria",
+      "atributoChave": "Economia",
+      "ancora": "industria",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Indústria mede a devoção do reino ao negócio de construir e fabricar coisas, desde necessidades básicas até bens luxuosos para comércio. Ela coloca o povo para trabalhar criando um futuro próspero."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "negociar-materiais",
+          "slug": "negociar-materiais",
+          "nome": "Negociar Materiais",
+          "nomeOriginal": "Negociar Materiais",
+          "ancora": "negociar-materiais",
+          "categoria": "Indústria",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "mercantil",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Existem cinco categorias diferentes de Materiais: Alimentos, Luxo, Madeira, Minério e Pedra. Quando você Negocia Materiais, selecione um Material que seu reino armazena atualmente e reduza o estoque daquele Material em até 4. Depois, faça um teste básico. Se você negociar com um grupo com o qual estabeleceu relações diplomáticas, recebe +1 de bônus de circunstância no teste."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "No início do próximo turno de Reino, você recebe 2 Dados de Recursos bônus por ponto de estoque gasto do seu Material agora.",
+            "sucesso": "Como sucesso crítico, mas você recebe apenas 1 Dado de Recursos bônus por ponto de estoque gasto do seu Material agora.",
+            "falha": "Você recebe 1 Dado de Recursos bônus no início do seu próximo turno de Reino.",
+            "falhaCritica": "Você não recebe Dados de Recursos bônus (embora o Material permaneça esgotado). Se você Negociou Materiais no turno anterior, adquira 1 de Desordem."
+          },
+          "especial": null,
+          "linhaInicio": 1602,
+          "linhaFim": 1615
+        }
+      ],
+      "atividadesTreinadas": [
+        {
+          "id": "realocar-capital",
+          "slug": "realocar-capital",
+          "nome": "Realocar Capital",
+          "nomeOriginal": "Realocar Capital",
+          "ancora": "realocar-capital",
+          "categoria": "Indústria",
+          "geral": false,
+          "treinada": true,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": "Um dos seus assentamentos que não seja a sua capital atual deve conter um Castelo, Palácio ou Prefeitura. Todos os líderes devem gastar duas de suas atividades de liderança durante a fase de Atividade de um turno de Reino nesta atividade.",
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Os líderes do reino anunciam que estão removendo a sede do governo de seu lar atual e restabelecendo-a em outro assentamento. Escolha um líder para fazer um teste com CD igual à CD de Controle do reino + 5. Você não pode Realocar sua Capital novamente por pelo menos 3 turnos de Reino. Após tentar Realocar Capital, líderes PJs podem tentar apenas atividades de reino com os traços Cívico, Mercantil ou Região até o próximo turno de Reino."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "A mudança ocorre esplendidamente, com o povo animado com a nova capital e celebrando a sabedoria da liderança.",
+            "sucesso": "A mudança ocorre tranquilamente e com o mínimo de transtornos, mas algumas pessoas ficam chateadas ou saudosistas. Aumente a Desordem em 1.",
+            "falha": "A mudança causa infelicidade. Adquira 1 de Desordem e aumente duas Ruínas à sua escolha em 1.",
+            "falhaCritica": "O povo rejeita a ideia da nova capital e exige que você a leve de volta. A mudança falha e sua capital permanece inalterada. Adquira 1d4 de Desordem. Aumente três Ruínas à sua escolha em 1 e a quarta Ruína em 3."
+          },
+          "especial": null,
+          "linhaInicio": 1619,
+          "linhaFim": 1634
+        }
+      ]
+    },
+    {
+      "id": "intriga",
+      "slug": "intriga",
+      "nome": "Intriga",
+      "atributoChave": "Lealdade",
+      "ancora": "intriga",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Intriga mede o domínio do reino sobre as forças ocultas da política. Isto inclui a manipulação de facções dentro de um país e a espionagem além de suas fronteiras, bem como investigações sobre atividades criminosas."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "infiltracao",
+          "slug": "infiltracao",
+          "nome": "Infiltração",
+          "nomeOriginal": "Infiltração",
+          "ancora": "infiltracao",
+          "categoria": "Intriga",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você envia espiões para coletar informações sobre uma nação vizinha, um culto ou guilda de ladrões dentro das suas fronteiras, um Terreno Livre não reivindicado ou até mesmo um local de aventura inexplorado. Alternativamente, você pode simplesmente enviar seus espiões para investigar a saúde atual do seu reino. Faça um teste básico."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você descobre algo valioso ou útil. Se estava infiltrando um alvo específico, o MJ decide o que foi descoberto, mas a informação é exata e precisa. Por exemplo, se estava infiltrando uma ruína inexplorada, você pode descobrir que o local está infestado por espreitadores de teia e enxames de aranhas. Se estava investigando a saúde do seu reino, seus espiões revelam métodos fáceis de lidar com a insatisfação dos cidadãos, permitindo escolher uma das seguintes opções: reduzir a Desordem em 1d4 ou reduzir uma Ruína à sua escolha em 1.",
+            "sucesso": "Você descobre algo útil sobre o alvo, mas a informação é vaga e imprecisa. Por exemplo, se estava infiltrando a mesma ruína mencionada no sucesso crítico acima, você pode descobrir que algum tipo de aberração usa as ruínas como covil. Se estava investigando a saúde do seu reino, seus espiões descobrem o suficiente para que você possa agir. Reduza a Desordem do seu reino em 1.",
+            "falha": "Seus espiões falham em descobrir qualquer coisa importante, mas eles próprios não ficam comprometidos.",
+            "falhaCritica": "Você nunca mais tem notícias dos seus espiões, mas alguém certamente teve! Você sofre -2 de penalidade de circunstância em todos os testes de reino até o final do próximo turno de Reino, pois a contrainfiltração de um inimigo desconhecido sabota o funcionamento interno do seu reino."
+          },
+          "especial": null,
+          "linhaInicio": 1642,
+          "linhaFim": 1655
+        }
+      ],
+      "atividadesTreinadas": [
+        {
+          "id": "negocios-clandestinos",
+          "slug": "negocios-clandestinos",
+          "nome": "Negócios Clandestinos",
+          "nomeOriginal": "Negócios Clandestinos",
+          "ancora": "negocios-clandestinos",
+          "categoria": "Intriga",
+          "geral": false,
+          "treinada": true,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você sabe que existem criminosos no seu reino, e eles sabem que você sabe. Você os encoraja a enviar propinas na forma de recursos e Materiais para o governo, mas os cidadãos comuns ficarão mais do que revoltados se descobrirem! Isto começa como um teste básico contra a sua CD de Controle, mas a cada turno de Reino subsequente em que você realizar Negócios Clandestinos, a CD aumenta em 2. Cada turno de Reino que passar sem Negócios Clandestinos reduz a CD em 1 (até atingir a sua CD de Controle)."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Role imediatamente 2 Dados de Recursos. Adquira PR igual ao resultado. Além disso, você adquire 1d4 Materiais de Luxo. O público não suspeita de nada.",
+            "sucesso": "Role imediatamente 2 Dados de Recursos e adquira PR igual ao resultado, ou adquira 1d4 Materiais de Luxo. Independentemente da sua escolha, rumores se espalham sobre de onde o governo está conseguindo estes \"presentes\". Aumente a Desordem em 1.",
+            "falha": "Role imediatamente 1 Dado de Recursos e adquira PR igual ao resultado. Os rumores são reforçados por relatos de testemunhas oculares. Aumente a Desordem em 1 e a Corrupção em 1.",
+            "falhaCritica": "Você não ganha nada com os Negócios Clandestinos além de cidadãos enfurecidos. Aumente a Desordem em 1d6, a Corrupção em 2 e uma outra Ruína à sua escolha em 1."
+          },
+          "especial": null,
+          "linhaInicio": 1659,
+          "linhaFim": 1672
+        }
+      ]
+    },
+    {
+      "id": "magia",
+      "slug": "magia",
+      "nome": "Magia",
+      "atributoChave": "Cultura",
+      "ancora": "magia",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Magia mede a afinidade do reino com as artes místicas, sejam arcana, divina, ocultista ou primal. Ela pode refletir a amplitude do talento mágico natural entre o povo ou pode representar o estudo de segredos antigos e teoria mágica."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "solucao-sobrenatural",
+          "slug": "solucao-sobrenatural",
+          "nome": "Solução Sobrenatural",
+          "nomeOriginal": "Solução Sobrenatural",
+          "ancora": "solucao-sobrenatural",
+          "categoria": "Magia",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "fortuna",
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Seus conjuradores tentam resolver problemas quando soluções mundanas simplesmente não bastam. Faça um teste básico."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você pode invocar a solução sobrenatural dos seus conjuradores para auxiliar na resolução de qualquer teste de perícia de Reino feito durante o restante deste turno de Reino. Faça isso logo antes de um teste de perícia de Reino ser rolado (por você ou por qualquer outro PJ). Faça um teste de Magia contra a mesma CD em adição ao teste de perícia de Reino e fique com qual dos dois resultados preferir. Se não usar sua Solução Sobrenatural até o final deste turno de Reino, este benefício termina e você recebe 10 XP de reino.",
+            "sucesso": "Como sucesso crítico, mas a solução custa 1d4 PR ao reino para ser pesquisada. Este custo é pago agora, quer você use ou não sua solução sobrenatural.",
+            "falha": "Sua tentativa de pesquisar uma solução sobrenatural custa 2d6 PR ao reino, mas acaba sendo um fracasso, não fornecendo nenhuma vantagem.",
+            "falhaCritica": "Como falha, mas os recursos e o moral dos seus conjuradores ficam tão abalados que você não pode tentar uma Solução Sobrenatural novamente por 2 turnos de Reino."
+          },
+          "especial": "Você não pode influenciar um teste com Solução Sobrenatural e Solução Criativa simultaneamente.",
+          "linhaInicio": 1682,
+          "linhaFim": 1697
+        }
+      ],
+      "atividadesTreinadas": [
+        {
+          "id": "prognosticar",
+          "slug": "prognosticar",
+          "nome": "Prognosticar",
+          "nomeOriginal": "Prognosticar",
+          "ancora": "prognosticar",
+          "categoria": "Magia",
+          "geral": false,
+          "treinada": true,
+          "tracos": [
+            "liderança",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Os conjuradores do seu reino leem os presságios e fornecem conselhos sobre a melhor forma de se preparar para eventos no futuro próximo. Faça um teste básico."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Se você tiver um evento aleatório de reino neste turno, role duas vezes para determinar o evento que acontece. Os jogadores escolhem qual dos dois resultados ocorre e o reino recebe +2 de bônus de circunstância no teste para resolver o evento.",
+            "sucesso": "Receba +1 de bônus de circunstância em testes feitos para resolver eventos aleatórios de reino neste turno.",
+            "falha": "Seus conjuradores não adivinham nenhuma ajuda.",
+            "falhaCritica": "Seus conjuradores fornecem leituras imprecisas do futuro. Você automaticamente tem um evento aleatório de reino neste turno. Role duas vezes para determinar o evento que acontece; o MJ decide qual dos dois resultados ocorre."
+          },
+          "especial": null,
+          "linhaInicio": 1701,
+          "linhaFim": 1714
+        }
+      ]
+    },
+    {
+      "id": "nautica",
+      "slug": "nautica",
+      "nome": "Náutica",
+      "atributoChave": "Economia",
+      "ancora": "nautica",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Náutica reflete a afinidade do reino em navegar rios e lagos, ou em usar hidrovias para impulsionar o comércio, a exploração ou até mesmo a conquista."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "pescar",
+          "slug": "pescar",
+          "nome": "Pescar",
+          "nomeOriginal": "Pescar",
+          "ancora": "pescar",
+          "categoria": "Náutica",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "recesso",
+            "região"
+          ],
+          "requerimentos": "Deve possuir pelo menos um hexágono reivindicado que inclua terreno de rio ou lago.",
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Faça um teste básico para pescar alimentos nos rios e lagos do seu reino."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Adquira 1d4 Materiais de Alimentos.",
+            "sucesso": "Adquira 1 Material de Alimentos.",
+            "falha": "Não adquira nenhum Material de Alimentos.",
+            "falhaCritica": "Você perde alguns pescadores em acidentes trágicos; adquira 1 de Desordem."
+          },
+          "especial": null,
+          "linhaInicio": 1722,
+          "linhaFim": 1737
+        }
+      ],
+      "atividadesTreinadas": []
+    },
+    {
+      "id": "politica",
+      "slug": "politica",
+      "nome": "Política",
+      "atributoChave": "Lealdade",
+      "ancora": "politica",
+      "descricao": [
+        {
+          "tipo": "paragrafo",
+          "texto": "Política mede o envolvimento de um reino com a vida cívica de todos os tipos, desde tradições locais profundamente enraizadas até conexões interculturais cosmopolitas. Ela também reflete a importância dos valores compartilhados pela população, quer sejam dedicados à liberdade e justiça ou a éticas mais desagradáveis."
+        }
+      ],
+      "atividadesDestreinadas": [
+        {
+          "id": "melhorar-estilo-de-vida",
+          "slug": "melhorar-estilo-de-vida",
+          "nome": "Melhorar Estilo de Vida",
+          "nomeOriginal": "Melhorar Estilo de Vida",
+          "ancora": "melhorar-estilo-de-vida",
+          "categoria": "Política",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "mercantil",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Faça um teste básico para recorrer ao tesouro do seu reino a fim de melhorar a qualidade de vida dos seus cidadãos."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Seu esforço para Melhorar Estilo de Vida proporciona aos seus cidadãos tempo livre significativo para realizar atividades recreativas. Pelo restante do turno de Reino, você recebe +2 de bônus de circunstância em testes baseados em Cultura.",
+            "sucesso": "Seu esforço para Melhorar Estilo de Vida ajuda seus cidadãos a aproveitar a vida. Pelo restante do turno de Reino, você recebe +2 de bônus de circunstância em testes baseados em Cultura.",
+            "falha": "Como sucesso, mas você sobrecarregou o tesouro. Sofra -1 de penalidade de circunstância em testes baseados em Economia pelo restante deste turno de Reino.",
+            "falhaCritica": "Sua tentativa de Melhorar Estilo de Vida sai terrivelmente pela culatra, pois elementos criminosos no seu reino abusam da sua generosidade. Você sofre -1 de penalidade de circunstância em testes baseados em Economia pelo restante do turno de Reino, adquire 1 de Desordem e adiciona 1 a uma Ruína à sua escolha."
+          },
+          "especial": null,
+          "linhaInicio": 1743,
+          "linhaFim": 1756
+        },
+        {
+          "id": "utilizar-tesouro-nacional",
+          "slug": "utilizar-tesouro-nacional",
+          "nome": "Utilizar Tesouro Nacional",
+          "nomeOriginal": "Utilizar Tesouro Nacional",
+          "ancora": "utilizar-tesouro-nacional",
+          "categoria": "Política",
+          "geral": false,
+          "treinada": false,
+          "tracos": [
+            "liderança",
+            "mercantil",
+            "recesso"
+          ],
+          "requerimentos": null,
+          "descricao": [
+            {
+              "tipo": "paragrafo",
+              "texto": "Você recorre às reservas monetárias do seu reino para uso pessoal dos PJs ou para fornecer financiamento emergencial para um evento. Este é um teste básico, mas, depois que você obtiver sucesso ou sucesso crítico nesta atividade, todas as tentativas futuras de Utilizar Tesouro Nacional terão seus resultados piorados em dois graus de sucesso. Esta penalidade persiste até que fundos iguais aos retirados do tesouro sejam reembolsados por meio de [Investimento de Capital](#investimento-de-capital)."
+            }
+          ],
+          "grausSucesso": {
+            "sucessoCritico": "Você retira fundos iguais à coluna Dinheiro por PJ Adicional da Tabela Tesouro do Grupo por Nível na página 59 do *Pathfinder Livro do Mestre* (usando o nível do seu reino para definir a quantia), ou financia com sucesso o evento inesperado que exigiu que você Utilizasse o Tesouro Nacional.",
+            "sucesso": "Como sucesso crítico, mas você excede o limite do tesouro na tentativa. Você sofre -1 de penalidade de circunstância em todos os testes baseados em Economia até o final do seu próximo turno de Reino.",
+            "falha": "Você falha em conseguir os fundos de que precisa, e rumores sobre o possível déficit de caixa do reino fazem você sofrer -1 de penalidade de circunstância em todos os testes baseados em Lealdade e Economia até o final do seu próximo turno de Reino.",
+            "falhaCritica": "Como falha, mas os rumores saem do controle. Aumente a Desordem em 1 e adicione 1 a uma Ruína à sua escolha."
+          },
+          "especial": null,
+          "linhaInicio": 1758,
+          "linhaFim": 1771
+        }
+      ],
+      "atividadesTreinadas": []
+    }
+  ]
+}
